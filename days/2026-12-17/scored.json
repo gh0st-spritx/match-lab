@@ -1,0 +1,1428 @@
+[
+ {
+  "id": "FC Midtjylland v Hajduk Split | totals 2.5 | Over 2.5",
+  "match": "FC Midtjylland v Hajduk Split",
+  "competition": "soccer_uefa_europa_conference_league",
+  "kickoff_utc": "2026-12-17T20:00:00Z",
+  "market": "totals 2.5",
+  "selection": "Over 2.5",
+  "books": [
+   {
+    "book": "betsson",
+    "odds": {
+     "Over 2.5": 1.62,
+     "Under 2.5": 2.24
+    },
+    "seen_utc": "2026-12-17T08:29:12Z"
+   },
+   {
+    "book": "onexbet",
+    "odds": {
+     "Over 2.5": 1.77,
+     "Under 2.5": 2.13
+    },
+    "seen_utc": "2026-12-17T08:29:50Z"
+   },
+   {
+    "book": "marathonbet",
+    "odds": {
+     "Over 2.5": 1.71,
+     "Under 2.5": 2.06
+    },
+    "seen_utc": "2026-12-17T08:29:50Z"
+   },
+   {
+    "book": "nordicbet",
+    "odds": {
+     "Over 2.5": 1.62,
+     "Under 2.5": 2.22
+    },
+    "seen_utc": "2026-12-17T08:29:12Z"
+   },
+   {
+    "book": "unibet_nl",
+    "odds": {
+     "Over 2.5": 1.57,
+     "Under 2.5": 2.2
+    },
+    "seen_utc": "2026-12-17T08:29:38Z"
+   },
+   {
+    "book": "leovegas_se",
+    "odds": {
+     "Over 2.5": 1.63,
+     "Under 2.5": 2.23
+    },
+    "seen_utc": "2026-12-17T08:29:15Z"
+   },
+   {
+    "book": "matchbook",
+    "odds": {
+     "Over 2.5": 1.73,
+     "Under 2.5": 2.3
+    },
+    "seen_utc": "2026-12-17T08:29:30Z"
+   }
+  ],
+  "screen_prob": 0.5746,
+  "screen_odds": 1.77,
+  "screen_ev": 0.017,
+  "implied_goals": [
+   2.06,
+   0.93
+  ],
+  "sim_prob": null,
+  "news_adjust": {},
+  "research": {
+   "sources": [
+    "https://www.uefa.com/uefaconferenceleague/news/02a8-217779a8ad3a-b4c75bb82a48-1000--conference-league-league-phase-fixtures-and-results-by-team/",
+    "https://www.tipsbladet.dk/nyhed/conference-league/fc-midtjylland-hajduk-split",
+    "https://sportklub.hr/nogomet/uefa-conference-league/danci-pucaju-od-samopouzdanja-uoci-hajduka-odigrali-smo-sedam-utakmica-i-primili-samo-jedan-gol/",
+    "https://www.tportal.hr/sport/clanak/hajduk-ispada-cak-i-ako-osvoji-bod-u-danskoj-objavljene-nove-projekcije-konferencijske-lige-20261211",
+    "https://www.germanijak.hr/nekategorizirano/vijesti/najava-dana-sirom-europe-bitke-za-proljece-u-konferencijskoj-ligi-hajduk-moze-proci-i-porazom-u-danskoj/170864",
+    "https://sports.yahoo.com/soccer/articles/preview-midtjylland-vs-hajduk-split-194000679.html",
+    "https://www.flashscore.com/news/unsung-danes-nordsjaelland-run-riot-against-ten-man-hajduk-split/CQKb6UGj/",
+    "https://www.timeanddate.com/weather/denmark/herning"
+   ],
+   "team_news": "predicted",
+   "dossier": "dossiers/midtjylland-hajduk.md"
+  },
+  "red_team": {},
+  "analyst_drop": "Stage 4 stress test: Hajduk attack weakened gives 53.3% vs break-even 56.5%",
+  "market_prob": 0.5746,
+  "news_applied": 0.0,
+  "final_prob": 0.5746,
+  "best_odds": 1.77,
+  "best_book": "onexbet",
+  "books_used": 7,
+  "ev": 0.017,
+  "passed": false,
+  "fails": [
+   "red team: no verdict yet"
+  ],
+  "flags": []
+ },
+ {
+  "id": "FK Kauno \u017dalgiris v SC Freiburg | h2h | SC Freiburg",
+  "match": "FK Kauno \u017dalgiris v SC Freiburg",
+  "competition": "soccer_uefa_europa_conference_league",
+  "kickoff_utc": "2026-12-17T20:00:00Z",
+  "market": "h2h",
+  "selection": "SC Freiburg",
+  "books": [
+   {
+    "book": "unibet_fr",
+    "odds": {
+     "FK Kauno \u017dalgiris": 11.0,
+     "SC Freiburg": 1.19,
+     "Draw": 5.4
+    },
+    "seen_utc": "2026-12-17T08:29:37Z"
+   },
+   {
+    "book": "nordicbet",
+    "odds": {
+     "FK Kauno \u017dalgiris": 15.5,
+     "SC Freiburg": 1.21,
+     "Draw": 6.4
+    },
+    "seen_utc": "2026-12-17T08:29:12Z"
+   },
+   {
+    "book": "betsson",
+    "odds": {
+     "FK Kauno \u017dalgiris": 15.0,
+     "SC Freiburg": 1.2,
+     "Draw": 6.3
+    },
+    "seen_utc": "2026-12-17T08:29:12Z"
+   },
+   {
+    "book": "marathonbet",
+    "odds": {
+     "FK Kauno \u017dalgiris": 14.0,
+     "SC Freiburg": 1.19,
+     "Draw": 6.15
+    },
+    "seen_utc": "2026-12-17T08:29:50Z"
+   },
+   {
+    "book": "onexbet",
+    "odds": {
+     "FK Kauno \u017dalgiris": 15.5,
+     "SC Freiburg": 1.21,
+     "Draw": 6.93
+    },
+    "seen_utc": "2026-12-17T08:29:50Z"
+   },
+   {
+    "book": "betclic_fr",
+    "odds": {
+     "FK Kauno \u017dalgiris": 11.75,
+     "SC Freiburg": 1.22,
+     "Draw": 5.75
+    },
+    "seen_utc": "2026-12-17T08:29:41Z"
+   },
+   {
+    "book": "leovegas_se",
+    "odds": {
+     "FK Kauno \u017dalgiris": 11.5,
+     "SC Freiburg": 1.2,
+     "Draw": 5.5
+    },
+    "seen_utc": "2026-12-17T08:29:15Z"
+   },
+   {
+    "book": "unibet_nl",
+    "odds": {
+     "FK Kauno \u017dalgiris": 14.0,
+     "SC Freiburg": 1.25,
+     "Draw": 6.25
+    },
+    "seen_utc": "2026-12-17T08:29:38Z"
+   },
+   {
+    "book": "coolbet",
+    "odds": {
+     "FK Kauno \u017dalgiris": 14.0,
+     "SC Freiburg": 1.22,
+     "Draw": 6.75
+    },
+    "seen_utc": "2026-12-17T08:29:00Z"
+   },
+   {
+    "book": "betfair_ex_eu",
+    "odds": {
+     "FK Kauno \u017dalgiris": 18.0,
+     "SC Freiburg": 1.23,
+     "Draw": 6.8
+    },
+    "seen_utc": "2026-12-17T08:29:38Z"
+   },
+   {
+    "book": "sport888",
+    "odds": {
+     "FK Kauno \u017dalgiris": 12.0,
+     "SC Freiburg": 1.18,
+     "Draw": 5.75
+    },
+    "seen_utc": "2026-12-17T08:29:21Z"
+   },
+   {
+    "book": "williamhill",
+    "odds": {
+     "FK Kauno \u017dalgiris": 13.0,
+     "SC Freiburg": 1.2,
+     "Draw": 5.8
+    },
+    "seen_utc": "2026-12-17T08:29:38Z"
+   },
+   {
+    "book": "pinnacle",
+    "odds": {
+     "FK Kauno \u017dalgiris": 13.83,
+     "SC Freiburg": 1.22,
+     "Draw": 6.41
+    },
+    "seen_utc": "2026-12-17T08:29:49Z"
+   },
+   {
+    "book": "betonlineag",
+    "odds": {
+     "FK Kauno \u017dalgiris": 13.0,
+     "SC Freiburg": 1.22,
+     "Draw": 6.4
+    },
+    "seen_utc": "2026-12-17T08:29:28Z"
+   },
+   {
+    "book": "matchbook",
+    "odds": {
+     "FK Kauno \u017dalgiris": 18.5,
+     "SC Freiburg": 1.24,
+     "Draw": 6.8
+    },
+    "seen_utc": "2026-12-17T08:29:30Z"
+   }
+  ],
+  "screen_prob": 0.8089,
+  "screen_odds": 1.25,
+  "screen_ev": 0.0111,
+  "implied_goals": [
+   0.49,
+   2.48
+  ],
+  "sim_prob": null,
+  "news_adjust": {},
+  "research": {
+   "sources": [
+    "https://www.bundesliga.com/en/bundesliga/news/kauno-zalgiris-freiburg-live-conference-league-blog-preview-report-matanovic-ginter-40371",
+    "https://www.bundesliga.com/de/bundesliga/news/fk-kauno-zalgiris-sport-club-freiburg-conference-league-6-spieltag-40424",
+    "https://sport.sky.de/fussball/artikel/sc-freiburg-matanovic-faellt-in-conference-league-aus-schuster-hofft-auf-stuttgart-spiel/13624601/34942",
+    "https://www.schwaebische.de/regional/baden-wuerttemberg/sc-freiburg-will-in-litauen-direkt-ins-achtelfinale-5092268",
+    "https://starting11.com/fixtures/kauno-zalgiris-vs-sc-freiburg",
+    "https://www.timeanddate.com/weather/lithuania/kaunas/hourly",
+    "https://www.oddscalendar.com/football/europe/conference-league/kauno-z-algiris-vs-sc-freiburg/1636436"
+   ],
+   "team_news": "predicted",
+   "dossier": "dossiers/kauno-zalgiris-freiburg.md"
+  },
+  "red_team": {},
+  "analyst_drop": "Stage 4 stress test: rotation, Matanovi\u0107 out gives 74.9% vs break-even 80.0%",
+  "market_prob": 0.8089,
+  "news_applied": 0.0,
+  "final_prob": 0.8089,
+  "best_odds": 1.25,
+  "best_book": "unibet_nl",
+  "books_used": 15,
+  "ev": 0.0111,
+  "passed": false,
+  "fails": [
+   "red team: no verdict yet"
+  ],
+  "flags": []
+ },
+ {
+  "id": "Washington Capitals v Detroit Red Wings | h2h regulation | Washington Capitals",
+  "match": "Washington Capitals v Detroit Red Wings",
+  "competition": "icehockey_nhl",
+  "kickoff_utc": "2026-12-18T00:10:00Z",
+  "market": "h2h regulation",
+  "selection": "Washington Capitals",
+  "books": [
+   {
+    "book": "onexbet",
+    "odds": {
+     "Detroit Red Wings": 3.52,
+     "Washington Capitals": 1.91,
+     "Draw": 4.49
+    },
+    "seen_utc": "2026-12-17T08:29:32Z"
+   },
+   {
+    "book": "marathonbet",
+    "odds": {
+     "Detroit Red Wings": 3.45,
+     "Washington Capitals": 1.87,
+     "Draw": 4.4
+    },
+    "seen_utc": "2026-12-17T08:29:41Z"
+   },
+   {
+    "book": "betclic_fr",
+    "odds": {
+     "Detroit Red Wings": 3.35,
+     "Washington Capitals": 1.8,
+     "Draw": 4.15
+    },
+    "seen_utc": "2026-12-17T08:23:04Z"
+   },
+   {
+    "book": "unibet_fr",
+    "odds": {
+     "Detroit Red Wings": 3.3,
+     "Washington Capitals": 1.78,
+     "Draw": 4.05
+    },
+    "seen_utc": "2026-12-17T08:29:32Z"
+   },
+   {
+    "book": "codere_it",
+    "odds": {
+     "Detroit Red Wings": 3.35,
+     "Washington Capitals": 1.81,
+     "Draw": 4.2
+    },
+    "seen_utc": "2026-12-17T08:29:32Z"
+   },
+   {
+    "book": "unibet_nl",
+    "odds": {
+     "Detroit Red Wings": 3.7,
+     "Washington Capitals": 1.78,
+     "Draw": 4.6
+    },
+    "seen_utc": "2026-12-17T08:29:00Z"
+   },
+   {
+    "book": "unibet_se",
+    "odds": {
+     "Detroit Red Wings": 3.8,
+     "Washington Capitals": 1.81,
+     "Draw": 4.7
+    },
+    "seen_utc": "2026-12-17T08:29:15Z"
+   },
+   {
+    "book": "leovegas_se",
+    "odds": {
+     "Detroit Red Wings": 3.8,
+     "Washington Capitals": 1.81,
+     "Draw": 4.7
+    },
+    "seen_utc": "2026-12-17T08:28:53Z"
+   },
+   {
+    "book": "tipico_de",
+    "odds": {
+     "Detroit Red Wings": 3.5,
+     "Washington Capitals": 1.8,
+     "Draw": 4.4
+    },
+    "seen_utc": "2026-12-17T08:29:41Z"
+   },
+   {
+    "book": "winamax_fr",
+    "odds": {
+     "Detroit Red Wings": 3.15,
+     "Washington Capitals": 1.74,
+     "Draw": 4.1
+    },
+    "seen_utc": "2026-12-17T08:29:42Z"
+   },
+   {
+    "book": "winamax_de",
+    "odds": {
+     "Detroit Red Wings": 3.3,
+     "Washington Capitals": 1.8,
+     "Draw": 4.3
+    },
+    "seen_utc": "2026-12-17T08:28:55Z"
+   },
+   {
+    "book": "coolbet",
+    "odds": {
+     "Detroit Red Wings": 3.58,
+     "Washington Capitals": 1.85,
+     "Draw": 4.4
+    },
+    "seen_utc": "2026-12-17T08:28:56Z"
+   }
+  ],
+  "screen_prob": 0.5294,
+  "screen_odds": 1.91,
+  "screen_ev": 0.0111,
+  "implied_goals": null,
+  "sim_prob": null,
+  "news_adjust": {},
+  "research": {
+   "sources": [
+    "https://www.nhl.com/capitals/news/caps-look-to-keep-rolling-vs-red-wings",
+    "https://www.foxsports.com/articles/nhl/washington-looks-to-keep-win-streak-going-hosts-detroit",
+    "https://www.dailyfaceoff.com/starting-goalies",
+    "https://insidetherink.com/stats/nhl/games/2026-12-17-red-wings-at-capitals-2026020555/",
+    "https://insidetherink.com/samuel-montembeault-red-wings-goalie-picture-postava/",
+    "https://www.covers.com/sport/hockey/nhl/odds"
+   ],
+   "team_news": "predicted",
+   "dossier": "dossiers/washington-detroit.md"
+  },
+  "red_team": {},
+  "analyst_drop": "Stage 4 stress test: WSH goalie unconfirmed, DET +8% gives 49.6% vs break-even 52.4%",
+  "market_prob": 0.5294,
+  "news_applied": 0.0,
+  "final_prob": 0.5294,
+  "best_odds": 1.91,
+  "best_book": "onexbet",
+  "books_used": 12,
+  "ev": 0.0111,
+  "passed": false,
+  "fails": [
+   "red team: no verdict yet"
+  ],
+  "flags": []
+ },
+ {
+  "id": "Atalanta BC v Mj\u00e4llby AIF | h2h | Atalanta BC",
+  "match": "Atalanta BC v Mj\u00e4llby AIF",
+  "competition": "soccer_uefa_europa_conference_league",
+  "kickoff_utc": "2026-12-17T20:00:00Z",
+  "market": "h2h",
+  "selection": "Atalanta BC",
+  "books": [
+   {
+    "book": "unibet_nl",
+    "odds": {
+     "Atalanta BC": 1.18,
+     "Mj\u00e4llby AIF": 16.0,
+     "Draw": 8.0
+    },
+    "seen_utc": "2026-12-17T08:29:38Z"
+   },
+   {
+    "book": "leovegas_se",
+    "odds": {
+     "Atalanta BC": 1.15,
+     "Mj\u00e4llby AIF": 13.0,
+     "Draw": 6.75
+    },
+    "seen_utc": "2026-12-17T08:29:15Z"
+   },
+   {
+    "book": "betsson",
+    "odds": {
+     "Atalanta BC": 1.15,
+     "Mj\u00e4llby AIF": 17.5,
+     "Draw": 7.3
+    },
+    "seen_utc": "2026-12-17T08:29:12Z"
+   },
+   {
+    "book": "betclic_fr",
+    "odds": {
+     "Atalanta BC": 1.16,
+     "Mj\u00e4llby AIF": 12.75,
+     "Draw": 7.5
+    },
+    "seen_utc": "2026-12-17T08:29:41Z"
+   },
+   {
+    "book": "onexbet",
+    "odds": {
+     "Atalanta BC": 1.17,
+     "Mj\u00e4llby AIF": 16.0,
+     "Draw": 8.3
+    },
+    "seen_utc": "2026-12-17T08:29:50Z"
+   },
+   {
+    "book": "nordicbet",
+    "odds": {
+     "Atalanta BC": 1.16,
+     "Mj\u00e4llby AIF": 18.0,
+     "Draw": 7.4
+    },
+    "seen_utc": "2026-12-17T08:29:12Z"
+   },
+   {
+    "book": "unibet_fr",
+    "odds": {
+     "Atalanta BC": 1.13,
+     "Mj\u00e4llby AIF": 12.0,
+     "Draw": 6.8
+    },
+    "seen_utc": "2026-12-17T08:29:37Z"
+   },
+   {
+    "book": "marathonbet",
+    "odds": {
+     "Atalanta BC": 1.15,
+     "Mj\u00e4llby AIF": 14.25,
+     "Draw": 7.2
+    },
+    "seen_utc": "2026-12-17T08:29:50Z"
+   },
+   {
+    "book": "coolbet",
+    "odds": {
+     "Atalanta BC": 1.2,
+     "Mj\u00e4llby AIF": 14.0,
+     "Draw": 7.3
+    },
+    "seen_utc": "2026-12-17T08:29:00Z"
+   },
+   {
+    "book": "betfair_ex_eu",
+    "odds": {
+     "Atalanta BC": 1.19,
+     "Mj\u00e4llby AIF": 17.0,
+     "Draw": 8.8
+    },
+    "seen_utc": "2026-12-17T08:29:38Z"
+   },
+   {
+    "book": "sport888",
+    "odds": {
+     "Atalanta BC": 1.17,
+     "Mj\u00e4llby AIF": 12.0,
+     "Draw": 6.5
+    },
+    "seen_utc": "2026-12-17T08:29:21Z"
+   },
+   {
+    "book": "williamhill",
+    "odds": {
+     "Atalanta BC": 1.17,
+     "Mj\u00e4llby AIF": 13.0,
+     "Draw": 6.5
+    },
+    "seen_utc": "2026-12-17T08:29:38Z"
+   },
+   {
+    "book": "pinnacle",
+    "odds": {
+     "Atalanta BC": 1.17,
+     "Mj\u00e4llby AIF": 14.82,
+     "Draw": 8.0
+    },
+    "seen_utc": "2026-12-17T08:29:49Z"
+   },
+   {
+    "book": "betonlineag",
+    "odds": {
+     "Atalanta BC": 1.17,
+     "Mj\u00e4llby AIF": 14.5,
+     "Draw": 7.95
+    },
+    "seen_utc": "2026-12-17T08:29:28Z"
+   },
+   {
+    "book": "matchbook",
+    "odds": {
+     "Atalanta BC": 1.19,
+     "Mj\u00e4llby AIF": 17.0,
+     "Draw": 8.8
+    },
+    "seen_utc": "2026-12-17T08:29:30Z"
+   }
+  ],
+  "screen_prob": 0.8415,
+  "screen_odds": 1.2,
+  "screen_ev": 0.0098,
+  "implied_goals": [
+   3.1,
+   0.7
+  ],
+  "sim_prob": null,
+  "news_adjust": {},
+  "research": {
+   "sources": [
+    "https://en.atalanta.it/news/mjallby-await-in-the-bergamo-finale-uecl-league-phase-md6",
+    "https://atalanta.it/news/verso-atalanta-mjallby-la-conferenza-stampa-di-mister-sarri-e-zalewski",
+    "https://sportsmole.co.uk/football/atalanta-bc/preview/atalanta-vs-mjallby-aif-prediction-team-news-lineups_611263.html",
+    "https://www.tuttomercatoweb.com/serie-a/atalanta-convocati-sarri-gara-odierna-genoa-out-raspadori-2303712",
+    "https://www.fotmob.com/teams/8127/overview/mjllby",
+    "https://www.fotmob.com/teams/8524/overview/atalanta",
+    "https://www.flashscore.com/news/soccer-conference-league-early-strike-enough-for-kairat-as-mjallby-fall-to-first-league-phase-loss/0Y3Xdh0S/"
+   ],
+   "team_news": "predicted",
+   "dossier": "dossiers/atalanta-mjallby.md"
+  },
+  "red_team": {},
+  "analyst_drop": "Stage 4 stress test: rotation before Napoli gives 79.7% vs break-even 83.3%",
+  "market_prob": 0.8415,
+  "news_applied": 0.0,
+  "final_prob": 0.8415,
+  "best_odds": 1.2,
+  "best_book": "coolbet",
+  "books_used": 15,
+  "ev": 0.0098,
+  "passed": false,
+  "fails": [
+   "red team: no verdict yet"
+  ],
+  "flags": []
+ },
+ {
+  "id": "C\u00e1diz CF v Sporting Gij\u00f3n | totals 2.5 | Over 2.5",
+  "match": "C\u00e1diz CF v Sporting Gij\u00f3n",
+  "competition": "soccer_spain_copa_del_rey",
+  "kickoff_utc": "2026-12-17T18:00:00Z",
+  "market": "totals 2.5",
+  "selection": "Over 2.5",
+  "books": [
+   {
+    "book": "pinnacle",
+    "odds": {
+     "Over 2.5": 2.08,
+     "Under 2.5": 1.81
+    },
+    "seen_utc": "2026-12-17T08:29:33Z"
+   },
+   {
+    "book": "tipico_de",
+    "odds": {
+     "Over 2.5": 1.87,
+     "Under 2.5": 1.77
+    },
+    "seen_utc": "2026-12-17T08:29:23Z"
+   },
+   {
+    "book": "onexbet",
+    "odds": {
+     "Over 2.5": 1.98,
+     "Under 2.5": 1.84
+    },
+    "seen_utc": "2026-12-17T08:29:23Z"
+   },
+   {
+    "book": "codere_it",
+    "odds": {
+     "Over 2.5": 1.96,
+     "Under 2.5": 1.75
+    },
+    "seen_utc": "2026-12-17T08:29:42Z"
+   },
+   {
+    "book": "unibet_nl",
+    "odds": {
+     "Over 2.5": 1.82,
+     "Under 2.5": 1.85
+    },
+    "seen_utc": "2026-12-17T08:29:17Z"
+   },
+   {
+    "book": "leovegas_se",
+    "odds": {
+     "Over 2.5": 1.82,
+     "Under 2.5": 1.85
+    },
+    "seen_utc": "2026-12-17T08:29:08Z"
+   },
+   {
+    "book": "unibet_se",
+    "odds": {
+     "Over 2.5": 1.82,
+     "Under 2.5": 1.85
+    },
+    "seen_utc": "2026-12-17T08:29:53Z"
+   },
+   {
+    "book": "pmu_fr",
+    "odds": {
+     "Over 2.5": 1.74,
+     "Under 2.5": 1.78
+    },
+    "seen_utc": "2026-12-17T08:29:43Z"
+   }
+  ],
+  "screen_prob": 0.4844,
+  "screen_odds": 2.08,
+  "screen_ev": 0.0076,
+  "implied_goals": [
+   1.3,
+   1.31
+  ],
+  "sim_prob": null,
+  "news_adjust": {},
+  "research": {
+   "sources": [
+    "https://www.soysportinguista.com/2026/12/el-dia-dia-del-sporting-previa-del_0441875983.html",
+    "https://www.realsporting.com/noticias/cadiz-cf-sporting-en-la-copa",
+    "https://www.cadizcf.com/partidos/temporada-2026-2027-copa-del-rey-5-cadiz-cf-vs-real-sporting-5259",
+    "https://cadiznoticias.es/el-cadiz-prepara-una-semana-con-la-copa-ante-el-sporting-y-la-visita-liguera-al-andorra/",
+    "https://www.infobae.com/espana/agencias/2026/12/15/larcamon-confia-en-su-proyecto-en-el-sporting-este-recorrido-acabara-muy-bien/",
+    "https://www.infobae.com/espana/agencias/2026/12/16/jimenez-dice-que-tendran-opciones-en-un-duelo-especial-por-su-pasado-sportinguista/",
+    "https://www.elgoldigital.com/futbol/eibar/eibar-sporting-resultado-cronica-ferrari-arbilla-expulsados-jornada-18/",
+    "https://www.fotmob.com/teams/8385/overview/cadiz",
+    "https://www.aemet.es/es/eltiempo/prediccion/municipios/horas/cadiz-id11012"
+   ],
+   "team_news": "predicted",
+   "dossier": "dossiers/cadiz-sporting-gijon.md"
+  },
+  "red_team": {},
+  "analyst_drop": "Stage 4 stress test: Sporting scoreless in 4, rotation gives 44.4% vs break-even 48.1%",
+  "market_prob": 0.4844,
+  "news_applied": 0.0,
+  "final_prob": 0.4844,
+  "best_odds": 2.08,
+  "best_book": "pinnacle",
+  "books_used": 8,
+  "ev": 0.0076,
+  "passed": false,
+  "fails": [
+   "red team: no verdict yet"
+  ],
+  "flags": []
+ },
+ {
+  "id": "Inter Club d'Escaldes v AGF Aarhus | h2h | AGF Aarhus",
+  "match": "Inter Club d'Escaldes v AGF Aarhus",
+  "competition": "soccer_uefa_europa_conference_league",
+  "kickoff_utc": "2026-12-17T20:00:00Z",
+  "market": "h2h",
+  "selection": "AGF Aarhus",
+  "books": [
+   {
+    "book": "betsson",
+    "odds": {
+     "AGF Aarhus": 1.45,
+     "Inter Club d'Escaldes": 6.5,
+     "Draw": 4.6
+    },
+    "seen_utc": "2026-12-17T08:29:12Z"
+   },
+   {
+    "book": "onexbet",
+    "odds": {
+     "AGF Aarhus": 1.48,
+     "Inter Club d'Escaldes": 6.53,
+     "Draw": 4.77
+    },
+    "seen_utc": "2026-12-17T08:29:50Z"
+   },
+   {
+    "book": "marathonbet",
+    "odds": {
+     "AGF Aarhus": 1.43,
+     "Inter Club d'Escaldes": 6.3,
+     "Draw": 4.6
+    },
+    "seen_utc": "2026-12-17T08:29:50Z"
+   },
+   {
+    "book": "nordicbet",
+    "odds": {
+     "AGF Aarhus": 1.46,
+     "Inter Club d'Escaldes": 6.6,
+     "Draw": 4.7
+    },
+    "seen_utc": "2026-12-17T08:29:12Z"
+   },
+   {
+    "book": "unibet_fr",
+    "odds": {
+     "AGF Aarhus": 1.43,
+     "Inter Club d'Escaldes": 5.2,
+     "Draw": 4.4
+    },
+    "seen_utc": "2026-12-17T08:29:37Z"
+   },
+   {
+    "book": "coolbet",
+    "odds": {
+     "AGF Aarhus": 1.48,
+     "Inter Club d'Escaldes": 6.5,
+     "Draw": 4.75
+    },
+    "seen_utc": "2026-12-17T08:29:00Z"
+   },
+   {
+    "book": "betclic_fr",
+    "odds": {
+     "AGF Aarhus": 1.45,
+     "Inter Club d'Escaldes": 5.9,
+     "Draw": 4.55
+    },
+    "seen_utc": "2026-12-17T08:29:41Z"
+   },
+   {
+    "book": "unibet_nl",
+    "odds": {
+     "AGF Aarhus": 1.5,
+     "Inter Club d'Escaldes": 6.25,
+     "Draw": 4.7
+    },
+    "seen_utc": "2026-12-17T08:29:38Z"
+   },
+   {
+    "book": "leovegas_se",
+    "odds": {
+     "AGF Aarhus": 1.44,
+     "Inter Club d'Escaldes": 5.6,
+     "Draw": 4.25
+    },
+    "seen_utc": "2026-12-17T08:29:15Z"
+   },
+   {
+    "book": "betfair_ex_eu",
+    "odds": {
+     "AGF Aarhus": 1.51,
+     "Inter Club d'Escaldes": 6.6,
+     "Draw": 4.9
+    },
+    "seen_utc": "2026-12-17T08:29:38Z"
+   },
+   {
+    "book": "sport888",
+    "odds": {
+     "AGF Aarhus": 1.44,
+     "Inter Club d'Escaldes": 5.5,
+     "Draw": 4.2
+    },
+    "seen_utc": "2026-12-17T08:29:21Z"
+   },
+   {
+    "book": "williamhill",
+    "odds": {
+     "AGF Aarhus": 1.44,
+     "Inter Club d'Escaldes": 5.8,
+     "Draw": 4.2
+    },
+    "seen_utc": "2026-12-17T08:29:38Z"
+   },
+   {
+    "book": "pinnacle",
+    "odds": {
+     "AGF Aarhus": 1.5,
+     "Inter Club d'Escaldes": 6.08,
+     "Draw": 4.81
+    },
+    "seen_utc": "2026-12-17T08:29:49Z"
+   },
+   {
+    "book": "betonlineag",
+    "odds": {
+     "AGF Aarhus": 1.52,
+     "Inter Club d'Escaldes": 5.5,
+     "Draw": 4.75
+    },
+    "seen_utc": "2026-12-17T08:29:28Z"
+   },
+   {
+    "book": "matchbook",
+    "odds": {
+     "AGF Aarhus": 1.51,
+     "Inter Club d'Escaldes": 6.6,
+     "Draw": 4.9
+    },
+    "seen_utc": "2026-12-17T08:29:30Z"
+   }
+  ],
+  "screen_prob": 0.6601,
+  "screen_odds": 1.52,
+  "screen_ev": 0.0034,
+  "implied_goals": [
+   0.94,
+   2.21
+  ],
+  "sim_prob": null,
+  "news_adjust": {},
+  "research": {
+   "sources": [
+    "https://agf.dk/nyheder/2026/december/turen-gar-til-andorra",
+    "https://stiften.dk/agf/forsvarsspiller-er-skadet-og-er-ikke-taget-med-agf-til-andorra",
+    "https://ksdh.dk/nyheder/inter-descaldes-agf-optakt-de-hviie-jagter-top-8-i-europaeisk-skaebnekamp/",
+    "https://ksdh.dk/nyheder/jakob-poulsen-jagter-tre-sejre-inden-vinterpausen-giver-nyt-om-skadessituationen/",
+    "https://www.goal.com/en-us/news/live-stream-online-tv-where-to-watch-inter-club-d-escaldes-v-agf/bltf592133b5e485ada",
+    "https://sport.sky.de/fussball/inter-club-descaldes-vs-agf-aarhus/tabelle/577981",
+    "https://www.meteoblue.com/en/weather/week/encamp_andorra_3040684",
+    "https://www.alto.ad/sports/2026/06/nou-estadi-pitch-renovation-andorran-clubs-reloc"
+   ],
+   "team_news": "predicted",
+   "dossier": "dossiers/escaldes-agf.md"
+  },
+  "red_team": {},
+  "analyst_drop": "Stage 4 stress test: qualified, snow, GK out gives 58.9% vs break-even 65.8%",
+  "market_prob": 0.6601,
+  "news_applied": 0.0,
+  "final_prob": 0.6601,
+  "best_odds": 1.52,
+  "best_book": "betonlineag",
+  "books_used": 15,
+  "ev": 0.0034,
+  "passed": false,
+  "fails": [
+   "red team: no verdict yet"
+  ],
+  "flags": []
+ },
+ {
+  "id": "FC Midtjylland v Hajduk Split | h2h | FC Midtjylland",
+  "match": "FC Midtjylland v Hajduk Split",
+  "competition": "soccer_uefa_europa_conference_league",
+  "kickoff_utc": "2026-12-17T20:00:00Z",
+  "market": "h2h",
+  "selection": "FC Midtjylland",
+  "books": [
+   {
+    "book": "betsson",
+    "odds": {
+     "FC Midtjylland": 1.52,
+     "Hajduk Split": 5.55,
+     "Draw": 4.4
+    },
+    "seen_utc": "2026-12-17T08:29:12Z"
+   },
+   {
+    "book": "onexbet",
+    "odds": {
+     "FC Midtjylland": 1.59,
+     "Hajduk Split": 5.8,
+     "Draw": 4.25
+    },
+    "seen_utc": "2026-12-17T08:29:50Z"
+   },
+   {
+    "book": "marathonbet",
+    "odds": {
+     "FC Midtjylland": 1.53,
+     "Hajduk Split": 5.6,
+     "Draw": 4.1
+    },
+    "seen_utc": "2026-12-17T08:29:50Z"
+   },
+   {
+    "book": "nordicbet",
+    "odds": {
+     "FC Midtjylland": 1.55,
+     "Hajduk Split": 5.6,
+     "Draw": 4.5
+    },
+    "seen_utc": "2026-12-17T08:29:12Z"
+   },
+   {
+    "book": "unibet_fr",
+    "odds": {
+     "FC Midtjylland": 1.48,
+     "Hajduk Split": 5.0,
+     "Draw": 4.1
+    },
+    "seen_utc": "2026-12-17T08:29:38Z"
+   },
+   {
+    "book": "coolbet",
+    "odds": {
+     "FC Midtjylland": 1.53,
+     "Hajduk Split": 6.0,
+     "Draw": 4.5
+    },
+    "seen_utc": "2026-12-17T08:29:00Z"
+   },
+   {
+    "book": "betclic_fr",
+    "odds": {
+     "FC Midtjylland": 1.5,
+     "Hajduk Split": 5.5,
+     "Draw": 4.25
+    },
+    "seen_utc": "2026-12-17T08:29:40Z"
+   },
+   {
+    "book": "unibet_nl",
+    "odds": {
+     "FC Midtjylland": 1.55,
+     "Hajduk Split": 6.25,
+     "Draw": 4.4
+    },
+    "seen_utc": "2026-12-17T08:29:38Z"
+   },
+   {
+    "book": "leovegas_se",
+    "odds": {
+     "FC Midtjylland": 1.48,
+     "Hajduk Split": 5.5,
+     "Draw": 4.1
+    },
+    "seen_utc": "2026-12-17T08:29:15Z"
+   },
+   {
+    "book": "betfair_ex_eu",
+    "odds": {
+     "FC Midtjylland": 1.58,
+     "Hajduk Split": 6.2,
+     "Draw": 4.6
+    },
+    "seen_utc": "2026-12-17T08:29:38Z"
+   },
+   {
+    "book": "sport888",
+    "odds": {
+     "FC Midtjylland": 1.53,
+     "Hajduk Split": 5.0,
+     "Draw": 3.9
+    },
+    "seen_utc": "2026-12-17T08:29:21Z"
+   },
+   {
+    "book": "williamhill",
+    "odds": {
+     "FC Midtjylland": 1.53,
+     "Hajduk Split": 5.0,
+     "Draw": 3.9
+    },
+    "seen_utc": "2026-12-17T08:29:38Z"
+   },
+   {
+    "book": "pinnacle",
+    "odds": {
+     "FC Midtjylland": 1.55,
+     "Hajduk Split": 5.8,
+     "Draw": 4.48
+    },
+    "seen_utc": "2026-12-17T08:29:49Z"
+   },
+   {
+    "book": "betonlineag",
+    "odds": {
+     "FC Midtjylland": 1.57,
+     "Hajduk Split": 5.48,
+     "Draw": 4.3
+    },
+    "seen_utc": "2026-12-17T08:29:28Z"
+   },
+   {
+    "book": "matchbook",
+    "odds": {
+     "FC Midtjylland": 1.58,
+     "Hajduk Split": 6.2,
+     "Draw": 4.6
+    },
+    "seen_utc": "2026-12-17T08:29:30Z"
+   }
+  ],
+  "screen_prob": 0.631,
+  "screen_odds": 1.59,
+  "screen_ev": 0.0032,
+  "implied_goals": [
+   2.06,
+   0.93
+  ],
+  "sim_prob": null,
+  "news_adjust": {},
+  "research": {
+   "sources": [
+    "https://www.uefa.com/uefaconferenceleague/news/02a8-217779a8ad3a-b4c75bb82a48-1000--conference-league-league-phase-fixtures-and-results-by-team/",
+    "https://www.tipsbladet.dk/nyhed/conference-league/fc-midtjylland-hajduk-split",
+    "https://sportklub.hr/nogomet/uefa-conference-league/danci-pucaju-od-samopouzdanja-uoci-hajduka-odigrali-smo-sedam-utakmica-i-primili-samo-jedan-gol/",
+    "https://www.tportal.hr/sport/clanak/hajduk-ispada-cak-i-ako-osvoji-bod-u-danskoj-objavljene-nove-projekcije-konferencijske-lige-20261211",
+    "https://www.germanijak.hr/nekategorizirano/vijesti/najava-dana-sirom-europe-bitke-za-proljece-u-konferencijskoj-ligi-hajduk-moze-proci-i-porazom-u-danskoj/170864",
+    "https://sports.yahoo.com/soccer/articles/preview-midtjylland-vs-hajduk-split-194000679.html",
+    "https://www.flashscore.com/news/unsung-danes-nordsjaelland-run-riot-against-ten-man-hajduk-split/CQKb6UGj/",
+    "https://www.timeanddate.com/weather/denmark/herning"
+   ],
+   "team_news": "predicted",
+   "dossier": "dossiers/midtjylland-hajduk.md"
+  },
+  "red_team": {},
+  "analyst_drop": "Stage 4 stress test: FCM weakened gives 60.7% vs break-even 62.9%",
+  "market_prob": 0.631,
+  "news_applied": 0.0,
+  "final_prob": 0.631,
+  "best_odds": 1.59,
+  "best_book": "onexbet",
+  "books_used": 15,
+  "ev": 0.0032,
+  "passed": false,
+  "fails": [
+   "red team: no verdict yet"
+  ],
+  "flags": []
+ },
+ {
+  "id": "Utah Mammoth v Carolina Hurricanes | h2h regulation | Carolina Hurricanes",
+  "match": "Utah Mammoth v Carolina Hurricanes",
+  "competition": "icehockey_nhl",
+  "kickoff_utc": "2026-12-18T02:10:00Z",
+  "market": "h2h regulation",
+  "selection": "Carolina Hurricanes",
+  "books": [
+   {
+    "book": "onexbet",
+    "odds": {
+     "Carolina Hurricanes": 1.89,
+     "Utah Mammoth": 3.55,
+     "Draw": 4.54
+    },
+    "seen_utc": "2026-12-17T08:29:32Z"
+   },
+   {
+    "book": "marathonbet",
+    "odds": {
+     "Carolina Hurricanes": 1.85,
+     "Utah Mammoth": 3.48,
+     "Draw": 4.45
+    },
+    "seen_utc": "2026-12-17T08:29:42Z"
+   },
+   {
+    "book": "betclic_fr",
+    "odds": {
+     "Carolina Hurricanes": 1.82,
+     "Utah Mammoth": 3.3,
+     "Draw": 4.25
+    },
+    "seen_utc": "2026-12-17T08:23:04Z"
+   },
+   {
+    "book": "unibet_fr",
+    "odds": {
+     "Carolina Hurricanes": 1.79,
+     "Utah Mammoth": 3.25,
+     "Draw": 4.15
+    },
+    "seen_utc": "2026-12-17T08:29:33Z"
+   },
+   {
+    "book": "codere_it",
+    "odds": {
+     "Carolina Hurricanes": 1.81,
+     "Utah Mammoth": 3.3,
+     "Draw": 4.2
+    },
+    "seen_utc": "2026-12-17T08:29:32Z"
+   },
+   {
+    "book": "tipico_de",
+    "odds": {
+     "Carolina Hurricanes": 1.8,
+     "Utah Mammoth": 3.5,
+     "Draw": 4.4
+    },
+    "seen_utc": "2026-12-17T08:29:41Z"
+   },
+   {
+    "book": "unibet_nl",
+    "odds": {
+     "Carolina Hurricanes": 1.77,
+     "Utah Mammoth": 3.7,
+     "Draw": 4.6
+    },
+    "seen_utc": "2026-12-17T08:29:00Z"
+   },
+   {
+    "book": "leovegas_se",
+    "odds": {
+     "Carolina Hurricanes": 1.8,
+     "Utah Mammoth": 3.8,
+     "Draw": 4.7
+    },
+    "seen_utc": "2026-12-17T08:28:53Z"
+   },
+   {
+    "book": "unibet_se",
+    "odds": {
+     "Carolina Hurricanes": 1.8,
+     "Utah Mammoth": 3.8,
+     "Draw": 4.7
+    },
+    "seen_utc": "2026-12-17T08:29:15Z"
+   },
+   {
+    "book": "winamax_fr",
+    "odds": {
+     "Carolina Hurricanes": 1.74,
+     "Utah Mammoth": 3.1,
+     "Draw": 4.1
+    },
+    "seen_utc": "2026-12-17T08:29:42Z"
+   },
+   {
+    "book": "winamax_de",
+    "odds": {
+     "Carolina Hurricanes": 1.8,
+     "Utah Mammoth": 3.25,
+     "Draw": 4.4
+    },
+    "seen_utc": "2026-12-17T08:28:55Z"
+   },
+   {
+    "book": "coolbet",
+    "odds": {
+     "Carolina Hurricanes": 1.82,
+     "Utah Mammoth": 3.58,
+     "Draw": 4.5
+    },
+    "seen_utc": "2026-12-17T08:28:56Z"
+   }
+  ],
+  "screen_prob": 0.5307,
+  "screen_odds": 1.89,
+  "screen_ev": 0.0031,
+  "implied_goals": null,
+  "sim_prob": null,
+  "news_adjust": {},
+  "research": {},
+  "red_team": {},
+  "analyst_drop": "not researched: value below the 1% slip minimum and no accumulator partner left",
+  "market_prob": 0.5307,
+  "news_applied": 0.0,
+  "final_prob": 0.5307,
+  "best_odds": 1.89,
+  "best_book": "onexbet",
+  "books_used": 12,
+  "ev": 0.0031,
+  "passed": false,
+  "fails": [
+   "fewer than 2 sources",
+   "team news not checked",
+   "red team: no verdict yet"
+  ],
+  "flags": []
+ },
+ {
+  "id": "UAB Blazers v Middle Tennessee Blue Raiders | h2h | UAB Blazers",
+  "match": "UAB Blazers v Middle Tennessee Blue Raiders",
+  "competition": "basketball_ncaab",
+  "kickoff_utc": "2026-12-18T00:30:00Z",
+  "market": "h2h",
+  "selection": "UAB Blazers",
+  "books": [
+   {
+    "book": "betonlineag",
+    "odds": {
+     "Middle Tennessee Blue Raiders": 2.79,
+     "UAB Blazers": 1.48
+    },
+    "seen_utc": "2026-12-17T08:29:01Z"
+   },
+   {
+    "book": "sport888",
+    "odds": {
+     "Middle Tennessee Blue Raiders": 2.75,
+     "UAB Blazers": 1.4
+    },
+    "seen_utc": "2026-12-17T08:29:31Z"
+   },
+   {
+    "book": "onexbet",
+    "odds": {
+     "Middle Tennessee Blue Raiders": 2.62,
+     "UAB Blazers": 1.45
+    },
+    "seen_utc": "2026-12-17T08:29:15Z"
+   },
+   {
+    "book": "gtbets",
+    "odds": {
+     "Middle Tennessee Blue Raiders": 2.8,
+     "UAB Blazers": 1.45
+    },
+    "seen_utc": "2026-12-17T08:29:08Z"
+   },
+   {
+    "book": "leovegas_se",
+    "odds": {
+     "Middle Tennessee Blue Raiders": 2.8,
+     "UAB Blazers": 1.42
+    },
+    "seen_utc": "2026-12-17T08:29:32Z"
+   },
+   {
+    "book": "unibet_se",
+    "odds": {
+     "Middle Tennessee Blue Raiders": 2.8,
+     "UAB Blazers": 1.42
+    },
+    "seen_utc": "2026-12-17T08:29:41Z"
+   },
+   {
+    "book": "unibet_nl",
+    "odds": {
+     "Middle Tennessee Blue Raiders": 2.85,
+     "UAB Blazers": 1.43
+    },
+    "seen_utc": "2026-12-17T08:29:16Z"
+   },
+   {
+    "book": "betsson",
+    "odds": {
+     "Middle Tennessee Blue Raiders": 2.75,
+     "UAB Blazers": 1.4
+    },
+    "seen_utc": "2026-12-17T08:29:41Z"
+   },
+   {
+    "book": "nordicbet",
+    "odds": {
+     "Middle Tennessee Blue Raiders": 2.75,
+     "UAB Blazers": 1.4
+    },
+    "seen_utc": "2026-12-17T08:29:25Z"
+   },
+   {
+    "book": "mybookieag",
+    "odds": {
+     "Middle Tennessee Blue Raiders": 2.87,
+     "UAB Blazers": 1.42
+    },
+    "seen_utc": "2026-12-17T08:29:23Z"
+   },
+   {
+    "book": "williamhill",
+    "odds": {
+     "Middle Tennessee Blue Raiders": 2.75,
+     "UAB Blazers": 1.4
+    },
+    "seen_utc": "2026-12-17T08:28:59Z"
+   }
+  ],
+  "screen_prob": 0.6765,
+  "screen_odds": 1.48,
+  "screen_ev": 0.0012,
+  "implied_goals": null,
+  "sim_prob": null,
+  "news_adjust": {},
+  "research": {
+   "sources": [
+    "https://abc3340.com/sports/uab/uab-announces-tip-times-tv-schedule-for-2026-27-season",
+    "https://www.thescore.com/ncaab/teams/664-middle-tennessee-blue-raiders/schedule",
+    "https://fantasydata.com/ncaa-basketball/uab-blazers-schedule",
+    "https://www.cbssports.com/college-basketball/gametracker/NCAAB_20261215_MTSU@AUBURN/"
+   ],
+   "team_news": "unknown",
+   "dossier": "dossiers/uab-middle-tennessee.md"
+  },
+  "red_team": {},
+  "analyst_drop": "team news unknown; value +0.1% below slip minimum, no accumulator partner",
+  "market_prob": 0.6765,
+  "news_applied": 0.0,
+  "final_prob": 0.6765,
+  "best_odds": 1.48,
+  "best_book": "betonlineag",
+  "books_used": 11,
+  "ev": 0.0012,
+  "passed": false,
+  "fails": [
+   "team news not checked",
+   "red team: no verdict yet"
+  ],
+  "flags": []
+ },
+ {
+  "id": "Boston Bruins v St Louis Blues | totals 5.5 regulation | Over 5.5",
+  "match": "Boston Bruins v St Louis Blues",
+  "competition": "icehockey_nhl",
+  "kickoff_utc": "2026-12-18T00:10:00Z",
+  "market": "totals 5.5 regulation",
+  "selection": "Over 5.5",
+  "books": [
+   {
+    "book": "onexbet",
+    "odds": {
+     "Over 5.5": 1.7,
+     "Under 5.5": 2.26
+    },
+    "seen_utc": "2026-12-17T08:29:32Z"
+   },
+   {
+    "book": "marathonbet",
+    "odds": {
+     "Over 5.5": 1.64,
+     "Under 5.5": 2.27
+    },
+    "seen_utc": "2026-12-17T08:29:41Z"
+   },
+   {
+    "book": "tipico_de",
+    "odds": {
+     "Over 5.5": 1.55,
+     "Under 5.5": 2.25
+    },
+    "seen_utc": "2026-12-17T08:29:41Z"
+   },
+   {
+    "book": "coolbet",
+    "odds": {
+     "Over 5.5": 1.64,
+     "Under 5.5": 2.28
+    },
+    "seen_utc": "2026-12-17T08:28:56Z"
+   }
+  ],
+  "screen_prob": 0.5884,
+  "screen_odds": 1.7,
+  "screen_ev": 0.0002,
+  "implied_goals": null,
+  "sim_prob": null,
+  "news_adjust": {},
+  "research": {},
+  "red_team": {},
+  "analyst_drop": "not researched: value below the 1% slip minimum and no accumulator partner left",
+  "market_prob": 0.5884,
+  "news_applied": 0.0,
+  "final_prob": 0.5884,
+  "best_odds": 1.7,
+  "best_book": "onexbet",
+  "books_used": 4,
+  "ev": 0.0002,
+  "passed": false,
+  "fails": [
+   "fewer than 2 sources",
+   "team news not checked",
+   "red team: no verdict yet"
+  ],
+  "flags": []
+ }
+]

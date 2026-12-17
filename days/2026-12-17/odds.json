@@ -1,0 +1,9373 @@
+[
+ {
+  "competition": "soccer_uefa_europa_conference_league",
+  "home": "Inter Club d'Escaldes",
+  "away": "AGF Aarhus",
+  "kickoff_utc": "2026-12-17T20:00:00Z",
+  "markets": {
+   "h2h": [
+    {
+     "book": "betsson",
+     "odds": {
+      "AGF Aarhus": 1.45,
+      "Inter Club d'Escaldes": 6.5,
+      "Draw": 4.6
+     },
+     "seen_utc": "2026-12-17T08:29:12Z"
+    },
+    {
+     "book": "onexbet",
+     "odds": {
+      "AGF Aarhus": 1.48,
+      "Inter Club d'Escaldes": 6.53,
+      "Draw": 4.77
+     },
+     "seen_utc": "2026-12-17T08:29:50Z"
+    },
+    {
+     "book": "marathonbet",
+     "odds": {
+      "AGF Aarhus": 1.43,
+      "Inter Club d'Escaldes": 6.3,
+      "Draw": 4.6
+     },
+     "seen_utc": "2026-12-17T08:29:50Z"
+    },
+    {
+     "book": "nordicbet",
+     "odds": {
+      "AGF Aarhus": 1.46,
+      "Inter Club d'Escaldes": 6.6,
+      "Draw": 4.7
+     },
+     "seen_utc": "2026-12-17T08:29:12Z"
+    },
+    {
+     "book": "unibet_fr",
+     "odds": {
+      "AGF Aarhus": 1.43,
+      "Inter Club d'Escaldes": 5.2,
+      "Draw": 4.4
+     },
+     "seen_utc": "2026-12-17T08:29:37Z"
+    },
+    {
+     "book": "coolbet",
+     "odds": {
+      "AGF Aarhus": 1.48,
+      "Inter Club d'Escaldes": 6.5,
+      "Draw": 4.75
+     },
+     "seen_utc": "2026-12-17T08:29:00Z"
+    },
+    {
+     "book": "betclic_fr",
+     "odds": {
+      "AGF Aarhus": 1.45,
+      "Inter Club d'Escaldes": 5.9,
+      "Draw": 4.55
+     },
+     "seen_utc": "2026-12-17T08:29:41Z"
+    },
+    {
+     "book": "unibet_nl",
+     "odds": {
+      "AGF Aarhus": 1.5,
+      "Inter Club d'Escaldes": 6.25,
+      "Draw": 4.7
+     },
+     "seen_utc": "2026-12-17T08:29:38Z"
+    },
+    {
+     "book": "leovegas_se",
+     "odds": {
+      "AGF Aarhus": 1.44,
+      "Inter Club d'Escaldes": 5.6,
+      "Draw": 4.25
+     },
+     "seen_utc": "2026-12-17T08:29:15Z"
+    },
+    {
+     "book": "betfair_ex_eu",
+     "odds": {
+      "AGF Aarhus": 1.51,
+      "Inter Club d'Escaldes": 6.6,
+      "Draw": 4.9
+     },
+     "seen_utc": "2026-12-17T08:29:38Z"
+    },
+    {
+     "book": "sport888",
+     "odds": {
+      "AGF Aarhus": 1.44,
+      "Inter Club d'Escaldes": 5.5,
+      "Draw": 4.2
+     },
+     "seen_utc": "2026-12-17T08:29:21Z"
+    },
+    {
+     "book": "williamhill",
+     "odds": {
+      "AGF Aarhus": 1.44,
+      "Inter Club d'Escaldes": 5.8,
+      "Draw": 4.2
+     },
+     "seen_utc": "2026-12-17T08:29:38Z"
+    },
+    {
+     "book": "pinnacle",
+     "odds": {
+      "AGF Aarhus": 1.5,
+      "Inter Club d'Escaldes": 6.08,
+      "Draw": 4.81
+     },
+     "seen_utc": "2026-12-17T08:29:49Z"
+    },
+    {
+     "book": "betonlineag",
+     "odds": {
+      "AGF Aarhus": 1.52,
+      "Inter Club d'Escaldes": 5.5,
+      "Draw": 4.75
+     },
+     "seen_utc": "2026-12-17T08:29:28Z"
+    },
+    {
+     "book": "matchbook",
+     "odds": {
+      "AGF Aarhus": 1.51,
+      "Inter Club d'Escaldes": 6.6,
+      "Draw": 4.9
+     },
+     "seen_utc": "2026-12-17T08:29:30Z"
+    }
+   ],
+   "totals 2.5": [
+    {
+     "book": "betsson",
+     "odds": {
+      "Over 2.5": 1.55,
+      "Under 2.5": 2.4
+     },
+     "seen_utc": "2026-12-17T08:29:12Z"
+    },
+    {
+     "book": "onexbet",
+     "odds": {
+      "Over 2.5": 1.6,
+      "Under 2.5": 2.43
+     },
+     "seen_utc": "2026-12-17T08:29:50Z"
+    },
+    {
+     "book": "marathonbet",
+     "odds": {
+      "Over 2.5": 1.55,
+      "Under 2.5": 2.35
+     },
+     "seen_utc": "2026-12-17T08:29:50Z"
+    },
+    {
+     "book": "nordicbet",
+     "odds": {
+      "Over 2.5": 1.52,
+      "Under 2.5": 2.38
+     },
+     "seen_utc": "2026-12-17T08:29:12Z"
+    },
+    {
+     "book": "unibet_nl",
+     "odds": {
+      "Over 2.5": 1.56,
+      "Under 2.5": 2.23
+     },
+     "seen_utc": "2026-12-17T08:29:38Z"
+    },
+    {
+     "book": "leovegas_se",
+     "odds": {
+      "Over 2.5": 1.6,
+      "Under 2.5": 2.28
+     },
+     "seen_utc": "2026-12-17T08:29:15Z"
+    },
+    {
+     "book": "matchbook",
+     "odds": {
+      "Over 2.5": 1.62,
+      "Under 2.5": 2.54
+     },
+     "seen_utc": "2026-12-17T08:29:30Z"
+    }
+   ],
+   "totals 3": [
+    {
+     "book": "coolbet",
+     "odds": {
+      "Over 3": 1.9,
+      "Under 3": 1.87
+     },
+     "seen_utc": "2026-12-17T08:29:00Z"
+    },
+    {
+     "book": "pinnacle",
+     "odds": {
+      "Over 3": 1.93,
+      "Under 3": 1.93
+     },
+     "seen_utc": "2026-12-17T08:29:49Z"
+    },
+    {
+     "book": "betonlineag",
+     "odds": {
+      "Over 3": 1.91,
+      "Under 3": 1.86
+     },
+     "seen_utc": "2026-12-17T08:29:28Z"
+    }
+   ]
+  }
+ },
+ {
+  "competition": "soccer_uefa_europa_conference_league",
+  "home": "AS Monaco",
+  "away": "Lincoln Red Imps FC",
+  "kickoff_utc": "2026-12-17T20:00:00Z",
+  "markets": {
+   "h2h": [
+    {
+     "book": "betclic_fr",
+     "odds": {
+      "AS Monaco": 1.04,
+      "Lincoln Red Imps FC": 33.0,
+      "Draw": 11.0
+     },
+     "seen_utc": "2026-12-17T08:29:41Z"
+    },
+    {
+     "book": "coolbet",
+     "odds": {
+      "AS Monaco": 1.04,
+      "Lincoln Red Imps FC": 45.0,
+      "Draw": 18.0
+     },
+     "seen_utc": "2026-12-17T08:29:00Z"
+    },
+    {
+     "book": "unibet_nl",
+     "odds": {
+      "AS Monaco": 1.04,
+      "Lincoln Red Imps FC": 46.0,
+      "Draw": 21.0
+     },
+     "seen_utc": "2026-12-17T08:29:38Z"
+    },
+    {
+     "book": "betsson",
+     "odds": {
+      "AS Monaco": 1.02,
+      "Lincoln Red Imps FC": 50.0,
+      "Draw": 19.0
+     },
+     "seen_utc": "2026-12-17T08:29:12Z"
+    },
+    {
+     "book": "leovegas_se",
+     "odds": {
+      "AS Monaco": 1.01,
+      "Lincoln Red Imps FC": 34.0,
+      "Draw": 16.0
+     },
+     "seen_utc": "2026-12-17T08:29:15Z"
+    },
+    {
+     "book": "onexbet",
+     "odds": {
+      "AS Monaco": 1.01,
+      "Lincoln Red Imps FC": 85.0,
+      "Draw": 27.0
+     },
+     "seen_utc": "2026-12-17T08:29:50Z"
+    },
+    {
+     "book": "unibet_fr",
+     "odds": {
+      "AS Monaco": 1.05,
+      "Lincoln Red Imps FC": 28.0,
+      "Draw": 11.0
+     },
+     "seen_utc": "2026-12-17T08:29:38Z"
+    },
+    {
+     "book": "nordicbet",
+     "odds": {
+      "AS Monaco": 1.02,
+      "Lincoln Red Imps FC": 50.0,
+      "Draw": 19.0
+     },
+     "seen_utc": "2026-12-17T08:29:12Z"
+    },
+    {
+     "book": "marathonbet",
+     "odds": {
+      "AS Monaco": 1.01,
+      "Lincoln Red Imps FC": 48.0,
+      "Draw": 15.25
+     },
+     "seen_utc": "2026-12-17T08:29:50Z"
+    },
+    {
+     "book": "betfair_ex_eu",
+     "odds": {
+      "AS Monaco": 1.06,
+      "Lincoln Red Imps FC": 50.0,
+      "Draw": 22.0
+     },
+     "seen_utc": "2026-12-17T08:29:38Z"
+    },
+    {
+     "book": "sport888",
+     "odds": {
+      "AS Monaco": 1.03,
+      "Lincoln Red Imps FC": 46.0,
+      "Draw": 19.0
+     },
+     "seen_utc": "2026-12-17T08:29:21Z"
+    },
+    {
+     "book": "williamhill",
+     "odds": {
+      "AS Monaco": 1.03,
+      "Lincoln Red Imps FC": 46.0,
+      "Draw": 19.0
+     },
+     "seen_utc": "2026-12-17T08:29:38Z"
+    },
+    {
+     "book": "matchbook",
+     "odds": {
+      "AS Monaco": 1.06,
+      "Lincoln Red Imps FC": 55.0,
+      "Draw": 22.0
+     },
+     "seen_utc": "2026-12-17T08:29:30Z"
+    }
+   ],
+   "totals 4.5": [
+    {
+     "book": "coolbet",
+     "odds": {
+      "Over 4.5": 1.98,
+      "Under 4.5": 1.8
+     },
+     "seen_utc": "2026-12-17T08:29:00Z"
+    },
+    {
+     "book": "unibet_nl",
+     "odds": {
+      "Over 4.5": 1.91,
+      "Under 4.5": 1.78
+     },
+     "seen_utc": "2026-12-17T08:29:38Z"
+    },
+    {
+     "book": "leovegas_se",
+     "odds": {
+      "Over 4.5": 1.94,
+      "Under 4.5": 1.82
+     },
+     "seen_utc": "2026-12-17T08:29:15Z"
+    },
+    {
+     "book": "onexbet",
+     "odds": {
+      "Over 4.5": 2.03,
+      "Under 4.5": 1.84
+     },
+     "seen_utc": "2026-12-17T08:29:50Z"
+    },
+    {
+     "book": "marathonbet",
+     "odds": {
+      "Over 4.5": 1.97,
+      "Under 4.5": 1.78
+     },
+     "seen_utc": "2026-12-17T08:29:50Z"
+    },
+    {
+     "book": "pinnacle",
+     "odds": {
+      "Over 4.5": 1.92,
+      "Under 4.5": 1.77
+     },
+     "seen_utc": "2026-12-17T08:29:49Z"
+    },
+    {
+     "book": "matchbook",
+     "odds": {
+      "Over 4.5": 2.14,
+      "Under 4.5": 1.84
+     },
+     "seen_utc": "2026-12-17T08:29:30Z"
+    },
+    {
+     "book": "betonlineag",
+     "odds": {
+      "Over 4.5": 1.94,
+      "Under 4.5": 1.74
+     },
+     "seen_utc": "2026-12-17T08:29:28Z"
+    }
+   ],
+   "totals 2.5": [
+    {
+     "book": "betsson",
+     "odds": {
+      "Over 2.5": 1.16,
+      "Under 2.5": 4.99
+     },
+     "seen_utc": "2026-12-17T08:29:12Z"
+    },
+    {
+     "book": "nordicbet",
+     "odds": {
+      "Over 2.5": 1.15,
+      "Under 2.5": 4.9
+     },
+     "seen_utc": "2026-12-17T08:29:12Z"
+    }
+   ]
+  }
+ },
+ {
+  "competition": "soccer_uefa_europa_conference_league",
+  "home": "Ajax",
+  "away": "Getafe",
+  "kickoff_utc": "2026-12-17T20:00:00Z",
+  "markets": {
+   "h2h": [
+    {
+     "book": "coolbet",
+     "odds": {
+      "Ajax": 1.47,
+      "Getafe": 6.75,
+      "Draw": 5.0
+     },
+     "seen_utc": "2026-12-17T08:29:00Z"
+    },
+    {
+     "book": "betclic_fr",
+     "odds": {
+      "Ajax": 1.43,
+      "Getafe": 6.25,
+      "Draw": 4.55
+     },
+     "seen_utc": "2026-12-17T08:29:41Z"
+    },
+    {
+     "book": "unibet_nl",
+     "odds": {
+      "Ajax": 1.43,
+      "Getafe": 7.5,
+      "Draw": 5.0
+     },
+     "seen_utc": "2026-12-17T08:29:38Z"
+    },
+    {
+     "book": "betsson",
+     "odds": {
+      "Ajax": 1.44,
+      "Getafe": 6.5,
+      "Draw": 4.65
+     },
+     "seen_utc": "2026-12-17T08:29:12Z"
+    },
+    {
+     "book": "leovegas_se",
+     "odds": {
+      "Ajax": 1.38,
+      "Getafe": 6.4,
+      "Draw": 4.5
+     },
+     "seen_utc": "2026-12-17T08:29:15Z"
+    },
+    {
+     "book": "onexbet",
+     "odds": {
+      "Ajax": 1.45,
+      "Getafe": 7.14,
+      "Draw": 5.07
+     },
+     "seen_utc": "2026-12-17T08:29:50Z"
+    },
+    {
+     "book": "nordicbet",
+     "odds": {
+      "Ajax": 1.45,
+      "Getafe": 6.6,
+      "Draw": 4.7
+     },
+     "seen_utc": "2026-12-17T08:29:12Z"
+    },
+    {
+     "book": "unibet_fr",
+     "odds": {
+      "Ajax": 1.42,
+      "Getafe": 6.2,
+      "Draw": 4.7
+     },
+     "seen_utc": "2026-12-17T08:29:37Z"
+    },
+    {
+     "book": "marathonbet",
+     "odds": {
+      "Ajax": 1.44,
+      "Getafe": 7.1,
+      "Draw": 5.05
+     },
+     "seen_utc": "2026-12-17T08:29:50Z"
+    },
+    {
+     "book": "betfair_ex_eu",
+     "odds": {
+      "Ajax": 1.49,
+      "Getafe": 7.2,
+      "Draw": 5.1
+     },
+     "seen_utc": "2026-12-17T08:29:38Z"
+    },
+    {
+     "book": "sport888",
+     "odds": {
+      "Ajax": 1.4,
+      "Getafe": 6.0,
+      "Draw": 4.33
+     },
+     "seen_utc": "2026-12-17T08:29:21Z"
+    },
+    {
+     "book": "williamhill",
+     "odds": {
+      "Ajax": 1.4,
+      "Getafe": 6.0,
+      "Draw": 4.4
+     },
+     "seen_utc": "2026-12-17T08:29:38Z"
+    },
+    {
+     "book": "pinnacle",
+     "odds": {
+      "Ajax": 1.46,
+      "Getafe": 6.41,
+      "Draw": 4.95
+     },
+     "seen_utc": "2026-12-17T08:29:49Z"
+    },
+    {
+     "book": "betonlineag",
+     "odds": {
+      "Ajax": 1.43,
+      "Getafe": 6.6,
+      "Draw": 4.96
+     },
+     "seen_utc": "2026-12-17T08:29:28Z"
+    },
+    {
+     "book": "matchbook",
+     "odds": {
+      "Ajax": 1.49,
+      "Getafe": 7.2,
+      "Draw": 5.1
+     },
+     "seen_utc": "2026-12-17T08:29:30Z"
+    }
+   ],
+   "totals 3": [
+    {
+     "book": "coolbet",
+     "odds": {
+      "Over 3": 1.87,
+      "Under 3": 1.98
+     },
+     "seen_utc": "2026-12-17T08:29:00Z"
+    },
+    {
+     "book": "pinnacle",
+     "odds": {
+      "Over 3": 1.83,
+      "Under 3": 2.04
+     },
+     "seen_utc": "2026-12-17T08:29:49Z"
+    },
+    {
+     "book": "betonlineag",
+     "odds": {
+      "Over 3": 1.85,
+      "Under 3": 1.93
+     },
+     "seen_utc": "2026-12-17T08:29:28Z"
+    }
+   ],
+   "totals 3.5": [
+    {
+     "book": "unibet_nl",
+     "odds": {
+      "Over 3.5": 2.28,
+      "Under 3.5": 1.54
+     },
+     "seen_utc": "2026-12-17T08:29:38Z"
+    },
+    {
+     "book": "leovegas_se",
+     "odds": {
+      "Over 3.5": 2.38,
+      "Under 3.5": 1.57
+     },
+     "seen_utc": "2026-12-17T08:29:15Z"
+    },
+    {
+     "book": "onexbet",
+     "odds": {
+      "Over 3.5": 2.36,
+      "Under 3.5": 1.66
+     },
+     "seen_utc": "2026-12-17T08:29:50Z"
+    },
+    {
+     "book": "marathonbet",
+     "odds": {
+      "Over 3.5": 2.31,
+      "Under 3.5": 1.63
+     },
+     "seen_utc": "2026-12-17T08:29:50Z"
+    },
+    {
+     "book": "matchbook",
+     "odds": {
+      "Over 3.5": 2.44,
+      "Under 3.5": 1.66
+     },
+     "seen_utc": "2026-12-17T08:29:30Z"
+    }
+   ],
+   "totals 2.5": [
+    {
+     "book": "betsson",
+     "odds": {
+      "Over 2.5": 1.51,
+      "Under 2.5": 2.48
+     },
+     "seen_utc": "2026-12-17T08:29:12Z"
+    },
+    {
+     "book": "nordicbet",
+     "odds": {
+      "Over 2.5": 1.5,
+      "Under 2.5": 2.48
+     },
+     "seen_utc": "2026-12-17T08:29:12Z"
+    }
+   ]
+  }
+ },
+ {
+  "competition": "soccer_uefa_europa_conference_league",
+  "home": "Atalanta BC",
+  "away": "Mj\u00e4llby AIF",
+  "kickoff_utc": "2026-12-17T20:00:00Z",
+  "markets": {
+   "h2h": [
+    {
+     "book": "unibet_nl",
+     "odds": {
+      "Atalanta BC": 1.18,
+      "Mj\u00e4llby AIF": 16.0,
+      "Draw": 8.0
+     },
+     "seen_utc": "2026-12-17T08:29:38Z"
+    },
+    {
+     "book": "leovegas_se",
+     "odds": {
+      "Atalanta BC": 1.15,
+      "Mj\u00e4llby AIF": 13.0,
+      "Draw": 6.75
+     },
+     "seen_utc": "2026-12-17T08:29:15Z"
+    },
+    {
+     "book": "betsson",
+     "odds": {
+      "Atalanta BC": 1.15,
+      "Mj\u00e4llby AIF": 17.5,
+      "Draw": 7.3
+     },
+     "seen_utc": "2026-12-17T08:29:12Z"
+    },
+    {
+     "book": "betclic_fr",
+     "odds": {
+      "Atalanta BC": 1.16,
+      "Mj\u00e4llby AIF": 12.75,
+      "Draw": 7.5
+     },
+     "seen_utc": "2026-12-17T08:29:41Z"
+    },
+    {
+     "book": "onexbet",
+     "odds": {
+      "Atalanta BC": 1.17,
+      "Mj\u00e4llby AIF": 16.0,
+      "Draw": 8.3
+     },
+     "seen_utc": "2026-12-17T08:29:50Z"
+    },
+    {
+     "book": "nordicbet",
+     "odds": {
+      "Atalanta BC": 1.16,
+      "Mj\u00e4llby AIF": 18.0,
+      "Draw": 7.4
+     },
+     "seen_utc": "2026-12-17T08:29:12Z"
+    },
+    {
+     "book": "unibet_fr",
+     "odds": {
+      "Atalanta BC": 1.13,
+      "Mj\u00e4llby AIF": 12.0,
+      "Draw": 6.8
+     },
+     "seen_utc": "2026-12-17T08:29:37Z"
+    },
+    {
+     "book": "marathonbet",
+     "odds": {
+      "Atalanta BC": 1.15,
+      "Mj\u00e4llby AIF": 14.25,
+      "Draw": 7.2
+     },
+     "seen_utc": "2026-12-17T08:29:50Z"
+    },
+    {
+     "book": "coolbet",
+     "odds": {
+      "Atalanta BC": 1.2,
+      "Mj\u00e4llby AIF": 14.0,
+      "Draw": 7.3
+     },
+     "seen_utc": "2026-12-17T08:29:00Z"
+    },
+    {
+     "book": "betfair_ex_eu",
+     "odds": {
+      "Atalanta BC": 1.19,
+      "Mj\u00e4llby AIF": 17.0,
+      "Draw": 8.8
+     },
+     "seen_utc": "2026-12-17T08:29:38Z"
+    },
+    {
+     "book": "sport888",
+     "odds": {
+      "Atalanta BC": 1.17,
+      "Mj\u00e4llby AIF": 12.0,
+      "Draw": 6.5
+     },
+     "seen_utc": "2026-12-17T08:29:21Z"
+    },
+    {
+     "book": "williamhill",
+     "odds": {
+      "Atalanta BC": 1.17,
+      "Mj\u00e4llby AIF": 13.0,
+      "Draw": 6.5
+     },
+     "seen_utc": "2026-12-17T08:29:38Z"
+    },
+    {
+     "book": "pinnacle",
+     "odds": {
+      "Atalanta BC": 1.17,
+      "Mj\u00e4llby AIF": 14.82,
+      "Draw": 8.0
+     },
+     "seen_utc": "2026-12-17T08:29:49Z"
+    },
+    {
+     "book": "betonlineag",
+     "odds": {
+      "Atalanta BC": 1.17,
+      "Mj\u00e4llby AIF": 14.5,
+      "Draw": 7.95
+     },
+     "seen_utc": "2026-12-17T08:29:28Z"
+    },
+    {
+     "book": "matchbook",
+     "odds": {
+      "Atalanta BC": 1.19,
+      "Mj\u00e4llby AIF": 17.0,
+      "Draw": 8.8
+     },
+     "seen_utc": "2026-12-17T08:29:30Z"
+    }
+   ],
+   "totals 3.5": [
+    {
+     "book": "unibet_nl",
+     "odds": {
+      "Over 3.5": 1.83,
+      "Under 3.5": 1.83
+     },
+     "seen_utc": "2026-12-17T08:29:38Z"
+    },
+    {
+     "book": "leovegas_se",
+     "odds": {
+      "Over 3.5": 1.89,
+      "Under 3.5": 1.89
+     },
+     "seen_utc": "2026-12-17T08:29:15Z"
+    },
+    {
+     "book": "onexbet",
+     "odds": {
+      "Over 3.5": 1.9,
+      "Under 3.5": 1.96
+     },
+     "seen_utc": "2026-12-17T08:29:50Z"
+    },
+    {
+     "book": "marathonbet",
+     "odds": {
+      "Over 3.5": 1.84,
+      "Under 3.5": 1.9
+     },
+     "seen_utc": "2026-12-17T08:29:50Z"
+    },
+    {
+     "book": "coolbet",
+     "odds": {
+      "Over 3.5": 1.91,
+      "Under 3.5": 1.94
+     },
+     "seen_utc": "2026-12-17T08:29:00Z"
+    },
+    {
+     "book": "pinnacle",
+     "odds": {
+      "Over 3.5": 1.88,
+      "Under 3.5": 1.98
+     },
+     "seen_utc": "2026-12-17T08:29:49Z"
+    },
+    {
+     "book": "betonlineag",
+     "odds": {
+      "Over 3.5": 1.85,
+      "Under 3.5": 1.91
+     },
+     "seen_utc": "2026-12-17T08:29:28Z"
+    },
+    {
+     "book": "matchbook",
+     "odds": {
+      "Over 3.5": 1.93,
+      "Under 3.5": 2.04
+     },
+     "seen_utc": "2026-12-17T08:29:30Z"
+    }
+   ],
+   "totals 2.5": [
+    {
+     "book": "betsson",
+     "odds": {
+      "Over 2.5": 1.33,
+      "Under 2.5": 3.23
+     },
+     "seen_utc": "2026-12-17T08:29:12Z"
+    },
+    {
+     "book": "nordicbet",
+     "odds": {
+      "Over 2.5": 1.32,
+      "Under 2.5": 3.2
+     },
+     "seen_utc": "2026-12-17T08:29:12Z"
+    }
+   ]
+  }
+ },
+ {
+  "competition": "soccer_uefa_europa_conference_league",
+  "home": "Panathinaikos FC",
+  "away": "Brighton and Hove Albion",
+  "kickoff_utc": "2026-12-17T20:00:00Z",
+  "markets": {
+   "h2h": [
+    {
+     "book": "betsson",
+     "odds": {
+      "Brighton and Hove Albion": 1.88,
+      "Panathinaikos FC": 4.0,
+      "Draw": 3.55
+     },
+     "seen_utc": "2026-12-17T08:29:12Z"
+    },
+    {
+     "book": "onexbet",
+     "odds": {
+      "Brighton and Hove Albion": 1.89,
+      "Panathinaikos FC": 4.27,
+      "Draw": 3.81
+     },
+     "seen_utc": "2026-12-17T08:29:50Z"
+    },
+    {
+     "book": "marathonbet",
+     "odds": {
+      "Brighton and Hove Albion": 1.88,
+      "Panathinaikos FC": 4.25,
+      "Draw": 3.8
+     },
+     "seen_utc": "2026-12-17T08:29:50Z"
+    },
+    {
+     "book": "nordicbet",
+     "odds": {
+      "Brighton and Hove Albion": 1.9,
+      "Panathinaikos FC": 4.05,
+      "Draw": 3.6
+     },
+     "seen_utc": "2026-12-17T08:29:12Z"
+    },
+    {
+     "book": "unibet_fr",
+     "odds": {
+      "Brighton and Hove Albion": 1.77,
+      "Panathinaikos FC": 4.0,
+      "Draw": 3.75
+     },
+     "seen_utc": "2026-12-17T08:29:37Z"
+    },
+    {
+     "book": "coolbet",
+     "odds": {
+      "Brighton and Hove Albion": 1.88,
+      "Panathinaikos FC": 4.3,
+      "Draw": 3.75
+     },
+     "seen_utc": "2026-12-17T08:29:00Z"
+    },
+    {
+     "book": "betclic_fr",
+     "odds": {
+      "Brighton and Hove Albion": 1.78,
+      "Panathinaikos FC": 4.0,
+      "Draw": 3.7
+     },
+     "seen_utc": "2026-12-17T08:29:40Z"
+    },
+    {
+     "book": "leovegas_se",
+     "odds": {
+      "Brighton and Hove Albion": 1.76,
+      "Panathinaikos FC": 4.0,
+      "Draw": 3.45
+     },
+     "seen_utc": "2026-12-17T08:29:15Z"
+    },
+    {
+     "book": "unibet_nl",
+     "odds": {
+      "Brighton and Hove Albion": 1.83,
+      "Panathinaikos FC": 4.4,
+      "Draw": 3.75
+     },
+     "seen_utc": "2026-12-17T08:29:38Z"
+    },
+    {
+     "book": "betfair_ex_eu",
+     "odds": {
+      "Brighton and Hove Albion": 1.92,
+      "Panathinaikos FC": 4.4,
+      "Draw": 3.85
+     },
+     "seen_utc": "2026-12-17T08:29:38Z"
+    },
+    {
+     "book": "sport888",
+     "odds": {
+      "Brighton and Hove Albion": 1.83,
+      "Panathinaikos FC": 3.9,
+      "Draw": 3.5
+     },
+     "seen_utc": "2026-12-17T08:29:21Z"
+    },
+    {
+     "book": "williamhill",
+     "odds": {
+      "Brighton and Hove Albion": 1.83,
+      "Panathinaikos FC": 3.9,
+      "Draw": 3.5
+     },
+     "seen_utc": "2026-12-17T08:29:38Z"
+    },
+    {
+     "book": "pinnacle",
+     "odds": {
+      "Brighton and Hove Albion": 1.87,
+      "Panathinaikos FC": 4.21,
+      "Draw": 3.75
+     },
+     "seen_utc": "2026-12-17T08:29:49Z"
+    },
+    {
+     "book": "betonlineag",
+     "odds": {
+      "Brighton and Hove Albion": 1.88,
+      "Panathinaikos FC": 4.08,
+      "Draw": 3.68
+     },
+     "seen_utc": "2026-12-17T08:29:28Z"
+    },
+    {
+     "book": "matchbook",
+     "odds": {
+      "Brighton and Hove Albion": 1.92,
+      "Panathinaikos FC": 4.5,
+      "Draw": 3.85
+     },
+     "seen_utc": "2026-12-17T08:29:30Z"
+    }
+   ],
+   "totals 2.5": [
+    {
+     "book": "betsson",
+     "odds": {
+      "Over 2.5": 1.74,
+      "Under 2.5": 2.04
+     },
+     "seen_utc": "2026-12-17T08:29:12Z"
+    },
+    {
+     "book": "onexbet",
+     "odds": {
+      "Over 2.5": 1.86,
+      "Under 2.5": 2.05
+     },
+     "seen_utc": "2026-12-17T08:29:50Z"
+    },
+    {
+     "book": "marathonbet",
+     "odds": {
+      "Over 2.5": 1.82,
+      "Under 2.5": 2.01
+     },
+     "seen_utc": "2026-12-17T08:29:50Z"
+    },
+    {
+     "book": "nordicbet",
+     "odds": {
+      "Over 2.5": 1.72,
+      "Under 2.5": 2.02
+     },
+     "seen_utc": "2026-12-17T08:29:12Z"
+    },
+    {
+     "book": "coolbet",
+     "odds": {
+      "Over 2.5": 1.78,
+      "Under 2.5": 2.05
+     },
+     "seen_utc": "2026-12-17T08:29:00Z"
+    },
+    {
+     "book": "leovegas_se",
+     "odds": {
+      "Over 2.5": 1.82,
+      "Under 2.5": 2.0
+     },
+     "seen_utc": "2026-12-17T08:29:15Z"
+    },
+    {
+     "book": "unibet_nl",
+     "odds": {
+      "Over 2.5": 1.75,
+      "Under 2.5": 1.93
+     },
+     "seen_utc": "2026-12-17T08:29:38Z"
+    },
+    {
+     "book": "betonlineag",
+     "odds": {
+      "Over 2.5": 1.75,
+      "Under 2.5": 2.04
+     },
+     "seen_utc": "2026-12-17T08:29:28Z"
+    }
+   ]
+  }
+ },
+ {
+  "competition": "soccer_uefa_europa_conference_league",
+  "home": "Universitatea Craiova",
+  "away": "FC Copenhagen",
+  "kickoff_utc": "2026-12-17T20:00:00Z",
+  "markets": {
+   "h2h": [
+    {
+     "book": "betsson",
+     "odds": {
+      "FC Copenhagen": 2.95,
+      "Universitatea Craiova": 2.35,
+      "Draw": 3.35
+     },
+     "seen_utc": "2026-12-17T08:29:12Z"
+    },
+    {
+     "book": "marathonbet",
+     "odds": {
+      "FC Copenhagen": 2.83,
+      "Universitatea Craiova": 2.39,
+      "Draw": 3.3
+     },
+     "seen_utc": "2026-12-17T08:29:50Z"
+    },
+    {
+     "book": "nordicbet",
+     "odds": {
+      "FC Copenhagen": 2.98,
+      "Universitatea Craiova": 2.38,
+      "Draw": 3.4
+     },
+     "seen_utc": "2026-12-17T08:29:12Z"
+    },
+    {
+     "book": "unibet_fr",
+     "odds": {
+      "FC Copenhagen": 2.75,
+      "Universitatea Craiova": 2.3,
+      "Draw": 3.2
+     },
+     "seen_utc": "2026-12-17T08:29:37Z"
+    },
+    {
+     "book": "coolbet",
+     "odds": {
+      "FC Copenhagen": 2.95,
+      "Universitatea Craiova": 2.4,
+      "Draw": 3.5
+     },
+     "seen_utc": "2026-12-17T08:29:00Z"
+    },
+    {
+     "book": "onexbet",
+     "odds": {
+      "FC Copenhagen": 2.94,
+      "Universitatea Craiova": 2.48,
+      "Draw": 3.42
+     },
+     "seen_utc": "2026-12-17T08:29:50Z"
+    },
+    {
+     "book": "betclic_fr",
+     "odds": {
+      "FC Copenhagen": 2.85,
+      "Universitatea Craiova": 2.32,
+      "Draw": 3.35
+     },
+     "seen_utc": "2026-12-17T08:29:41Z"
+    },
+    {
+     "book": "unibet_nl",
+     "odds": {
+      "FC Copenhagen": 2.9,
+      "Universitatea Craiova": 2.48,
+      "Draw": 3.45
+     },
+     "seen_utc": "2026-12-17T08:29:38Z"
+    },
+    {
+     "book": "leovegas_se",
+     "odds": {
+      "FC Copenhagen": 2.75,
+      "Universitatea Craiova": 2.35,
+      "Draw": 3.2
+     },
+     "seen_utc": "2026-12-17T08:29:15Z"
+    },
+    {
+     "book": "betfair_ex_eu",
+     "odds": {
+      "FC Copenhagen": 3.1,
+      "Universitatea Craiova": 2.5,
+      "Draw": 3.5
+     },
+     "seen_utc": "2026-12-17T08:29:38Z"
+    },
+    {
+     "book": "sport888",
+     "odds": {
+      "FC Copenhagen": 2.8,
+      "Universitatea Craiova": 2.3,
+      "Draw": 3.0
+     },
+     "seen_utc": "2026-12-17T08:29:21Z"
+    },
+    {
+     "book": "williamhill",
+     "odds": {
+      "FC Copenhagen": 2.8,
+      "Universitatea Craiova": 2.3,
+      "Draw": 3.1
+     },
+     "seen_utc": "2026-12-17T08:29:38Z"
+    },
+    {
+     "book": "pinnacle",
+     "odds": {
+      "FC Copenhagen": 3.05,
+      "Universitatea Craiova": 2.39,
+      "Draw": 3.45
+     },
+     "seen_utc": "2026-12-17T08:29:49Z"
+    },
+    {
+     "book": "betonlineag",
+     "odds": {
+      "FC Copenhagen": 2.95,
+      "Universitatea Craiova": 2.37,
+      "Draw": 3.46
+     },
+     "seen_utc": "2026-12-17T08:29:28Z"
+    },
+    {
+     "book": "matchbook",
+     "odds": {
+      "FC Copenhagen": 3.1,
+      "Universitatea Craiova": 2.5,
+      "Draw": 3.5
+     },
+     "seen_utc": "2026-12-17T08:29:30Z"
+    }
+   ],
+   "totals 2.5": [
+    {
+     "book": "betsson",
+     "odds": {
+      "Over 2.5": 1.9,
+      "Under 2.5": 1.87
+     },
+     "seen_utc": "2026-12-17T08:29:12Z"
+    },
+    {
+     "book": "marathonbet",
+     "odds": {
+      "Over 2.5": 1.9,
+      "Under 2.5": 1.84
+     },
+     "seen_utc": "2026-12-17T08:29:50Z"
+    },
+    {
+     "book": "nordicbet",
+     "odds": {
+      "Over 2.5": 1.88,
+      "Under 2.5": 1.85
+     },
+     "seen_utc": "2026-12-17T08:29:12Z"
+    },
+    {
+     "book": "coolbet",
+     "odds": {
+      "Over 2.5": 1.94,
+      "Under 2.5": 1.9
+     },
+     "seen_utc": "2026-12-17T08:29:00Z"
+    },
+    {
+     "book": "onexbet",
+     "odds": {
+      "Over 2.5": 1.96,
+      "Under 2.5": 1.9
+     },
+     "seen_utc": "2026-12-17T08:29:50Z"
+    },
+    {
+     "book": "unibet_nl",
+     "odds": {
+      "Over 2.5": 1.89,
+      "Under 2.5": 1.79
+     },
+     "seen_utc": "2026-12-17T08:29:38Z"
+    },
+    {
+     "book": "leovegas_se",
+     "odds": {
+      "Over 2.5": 1.93,
+      "Under 2.5": 1.83
+     },
+     "seen_utc": "2026-12-17T08:29:15Z"
+    },
+    {
+     "book": "pinnacle",
+     "odds": {
+      "Over 2.5": 1.93,
+      "Under 2.5": 1.93
+     },
+     "seen_utc": "2026-12-17T08:29:49Z"
+    },
+    {
+     "book": "betonlineag",
+     "odds": {
+      "Over 2.5": 1.93,
+      "Under 2.5": 1.84
+     },
+     "seen_utc": "2026-12-17T08:29:28Z"
+    },
+    {
+     "book": "matchbook",
+     "odds": {
+      "Over 2.5": 1.99,
+      "Under 2.5": 1.97
+     },
+     "seen_utc": "2026-12-17T08:29:30Z"
+    }
+   ]
+  }
+ },
+ {
+  "competition": "soccer_uefa_europa_conference_league",
+  "home": "FK Jablonec",
+  "away": "FC Iberia 1999",
+  "kickoff_utc": "2026-12-17T20:00:00Z",
+  "markets": {
+   "h2h": [
+    {
+     "book": "betsson",
+     "odds": {
+      "FC Iberia 1999": 7.5,
+      "FK Jablonec": 1.4,
+      "Draw": 4.65
+     },
+     "seen_utc": "2026-12-17T08:29:12Z"
+    },
+    {
+     "book": "onexbet",
+     "odds": {
+      "FC Iberia 1999": 7.5,
+      "FK Jablonec": 1.44,
+      "Draw": 4.8
+     },
+     "seen_utc": "2026-12-17T08:29:50Z"
+    },
+    {
+     "book": "marathonbet",
+     "odds": {
+      "FC Iberia 1999": 7.2,
+      "FK Jablonec": 1.39,
+      "Draw": 4.6
+     },
+     "seen_utc": "2026-12-17T08:29:50Z"
+    },
+    {
+     "book": "nordicbet",
+     "odds": {
+      "FC Iberia 1999": 7.7,
+      "FK Jablonec": 1.41,
+      "Draw": 4.7
+     },
+     "seen_utc": "2026-12-17T08:29:12Z"
+    },
+    {
+     "book": "unibet_fr",
+     "odds": {
+      "FC Iberia 1999": 6.1,
+      "FK Jablonec": 1.38,
+      "Draw": 4.3
+     },
+     "seen_utc": "2026-12-17T08:29:37Z"
+    },
+    {
+     "book": "coolbet",
+     "odds": {
+      "FC Iberia 1999": 7.75,
+      "FK Jablonec": 1.43,
+      "Draw": 4.75
+     },
+     "seen_utc": "2026-12-17T08:29:00Z"
+    },
+    {
+     "book": "betclic_fr",
+     "odds": {
+      "FC Iberia 1999": 6.5,
+      "FK Jablonec": 1.41,
+      "Draw": 4.6
+     },
+     "seen_utc": "2026-12-17T08:29:41Z"
+    },
+    {
+     "book": "unibet_nl",
+     "odds": {
+      "FC Iberia 1999": 7.5,
+      "FK Jablonec": 1.44,
+      "Draw": 4.75
+     },
+     "seen_utc": "2026-12-17T08:29:38Z"
+    },
+    {
+     "book": "leovegas_se",
+     "odds": {
+      "FC Iberia 1999": 6.5,
+      "FK Jablonec": 1.38,
+      "Draw": 4.3
+     },
+     "seen_utc": "2026-12-17T08:29:15Z"
+    },
+    {
+     "book": "betfair_ex_eu",
+     "odds": {
+      "FC Iberia 1999": 8.0,
+      "FK Jablonec": 1.45,
+      "Draw": 5.0
+     },
+     "seen_utc": "2026-12-17T08:29:38Z"
+    },
+    {
+     "book": "sport888",
+     "odds": {
+      "FC Iberia 1999": 6.5,
+      "FK Jablonec": 1.4,
+      "Draw": 4.2
+     },
+     "seen_utc": "2026-12-17T08:29:21Z"
+    },
+    {
+     "book": "williamhill",
+     "odds": {
+      "FC Iberia 1999": 6.5,
+      "FK Jablonec": 1.4,
+      "Draw": 4.2
+     },
+     "seen_utc": "2026-12-17T08:29:38Z"
+    },
+    {
+     "book": "pinnacle",
+     "odds": {
+      "FC Iberia 1999": 7.36,
+      "FK Jablonec": 1.44,
+      "Draw": 4.72
+     },
+     "seen_utc": "2026-12-17T08:29:49Z"
+    },
+    {
+     "book": "betonlineag",
+     "odds": {
+      "FC Iberia 1999": 6.9,
+      "FK Jablonec": 1.45,
+      "Draw": 4.65
+     },
+     "seen_utc": "2026-12-17T08:29:28Z"
+    },
+    {
+     "book": "matchbook",
+     "odds": {
+      "FC Iberia 1999": 8.0,
+      "FK Jablonec": 1.46,
+      "Draw": 5.0
+     },
+     "seen_utc": "2026-12-17T08:29:30Z"
+    }
+   ],
+   "totals 2.5": [
+    {
+     "book": "betsson",
+     "odds": {
+      "Over 2.5": 1.67,
+      "Under 2.5": 2.14
+     },
+     "seen_utc": "2026-12-17T08:29:12Z"
+    },
+    {
+     "book": "onexbet",
+     "odds": {
+      "Over 2.5": 1.69,
+      "Under 2.5": 2.24
+     },
+     "seen_utc": "2026-12-17T08:29:50Z"
+    },
+    {
+     "book": "marathonbet",
+     "odds": {
+      "Over 2.5": 1.64,
+      "Under 2.5": 2.17
+     },
+     "seen_utc": "2026-12-17T08:29:50Z"
+    },
+    {
+     "book": "nordicbet",
+     "odds": {
+      "Over 2.5": 1.65,
+      "Under 2.5": 2.12
+     },
+     "seen_utc": "2026-12-17T08:29:12Z"
+    },
+    {
+     "book": "unibet_nl",
+     "odds": {
+      "Over 2.5": 1.62,
+      "Under 2.5": 2.14
+     },
+     "seen_utc": "2026-12-17T08:29:38Z"
+    },
+    {
+     "book": "leovegas_se",
+     "odds": {
+      "Over 2.5": 1.66,
+      "Under 2.5": 2.18
+     },
+     "seen_utc": "2026-12-17T08:29:15Z"
+    }
+   ],
+   "totals 3": [
+    {
+     "book": "coolbet",
+     "odds": {
+      "Over 3": 2.06,
+      "Under 3": 1.74
+     },
+     "seen_utc": "2026-12-17T08:29:00Z"
+    },
+    {
+     "book": "betonlineag",
+     "odds": {
+      "Over 3": 2.03,
+      "Under 3": 1.76
+     },
+     "seen_utc": "2026-12-17T08:29:28Z"
+    }
+   ]
+  }
+ },
+ {
+  "competition": "soccer_uefa_europa_conference_league",
+  "home": "FC Twente Enschede",
+  "away": "FC Kairat",
+  "kickoff_utc": "2026-12-17T20:00:00Z",
+  "markets": {
+   "h2h": [
+    {
+     "book": "unibet_nl",
+     "odds": {
+      "FC Kairat": 17.0,
+      "FC Twente Enschede": 1.17,
+      "Draw": 8.0
+     },
+     "seen_utc": "2026-12-17T08:29:38Z"
+    },
+    {
+     "book": "leovegas_se",
+     "odds": {
+      "FC Kairat": 13.0,
+      "FC Twente Enschede": 1.14,
+      "Draw": 7.0
+     },
+     "seen_utc": "2026-12-17T08:29:15Z"
+    },
+    {
+     "book": "unibet_fr",
+     "odds": {
+      "FC Kairat": 13.0,
+      "FC Twente Enschede": 1.12,
+      "Draw": 6.8
+     },
+     "seen_utc": "2026-12-17T08:29:38Z"
+    },
+    {
+     "book": "betclic_fr",
+     "odds": {
+      "FC Kairat": 14.75,
+      "FC Twente Enschede": 1.13,
+      "Draw": 7.75
+     },
+     "seen_utc": "2026-12-17T08:29:41Z"
+    },
+    {
+     "book": "onexbet",
+     "odds": {
+      "FC Kairat": 17.5,
+      "FC Twente Enschede": 1.15,
+      "Draw": 9.25
+     },
+     "seen_utc": "2026-12-17T08:29:50Z"
+    },
+    {
+     "book": "nordicbet",
+     "odds": {
+      "FC Kairat": 20.0,
+      "FC Twente Enschede": 1.13,
+      "Draw": 8.4
+     },
+     "seen_utc": "2026-12-17T08:29:12Z"
+    },
+    {
+     "book": "betsson",
+     "odds": {
+      "FC Kairat": 19.5,
+      "FC Twente Enschede": 1.12,
+      "Draw": 8.2
+     },
+     "seen_utc": "2026-12-17T08:29:12Z"
+    },
+    {
+     "book": "marathonbet",
+     "odds": {
+      "FC Kairat": 15.0,
+      "FC Twente Enschede": 1.13,
+      "Draw": 7.9
+     },
+     "seen_utc": "2026-12-17T08:29:50Z"
+    },
+    {
+     "book": "betfair_ex_eu",
+     "odds": {
+      "FC Kairat": 20.0,
+      "FC Twente Enschede": 1.16,
+      "Draw": 9.8
+     },
+     "seen_utc": "2026-12-17T08:29:38Z"
+    },
+    {
+     "book": "coolbet",
+     "odds": {
+      "FC Kairat": 16.0,
+      "FC Twente Enschede": 1.16,
+      "Draw": 8.75
+     },
+     "seen_utc": "2026-12-17T08:29:00Z"
+    },
+    {
+     "book": "sport888",
+     "odds": {
+      "FC Kairat": 13.0,
+      "FC Twente Enschede": 1.12,
+      "Draw": 8.0
+     },
+     "seen_utc": "2026-12-17T08:29:21Z"
+    },
+    {
+     "book": "williamhill",
+     "odds": {
+      "FC Kairat": 13.0,
+      "FC Twente Enschede": 1.12,
+      "Draw": 8.0
+     },
+     "seen_utc": "2026-12-17T08:29:38Z"
+    },
+    {
+     "book": "pinnacle",
+     "odds": {
+      "FC Kairat": 16.81,
+      "FC Twente Enschede": 1.14,
+      "Draw": 9.67
+     },
+     "seen_utc": "2026-12-17T08:29:49Z"
+    },
+    {
+     "book": "betonlineag",
+     "odds": {
+      "FC Kairat": 16.0,
+      "FC Twente Enschede": 1.15,
+      "Draw": 8.5
+     },
+     "seen_utc": "2026-12-17T08:29:28Z"
+    },
+    {
+     "book": "matchbook",
+     "odds": {
+      "FC Kairat": 20.0,
+      "FC Twente Enschede": 1.16,
+      "Draw": 9.8
+     },
+     "seen_utc": "2026-12-17T08:29:30Z"
+    }
+   ],
+   "totals 3.5": [
+    {
+     "book": "unibet_nl",
+     "odds": {
+      "Over 3.5": 1.83,
+      "Under 3.5": 1.83
+     },
+     "seen_utc": "2026-12-17T08:29:38Z"
+    },
+    {
+     "book": "leovegas_se",
+     "odds": {
+      "Over 3.5": 1.88,
+      "Under 3.5": 1.88
+     },
+     "seen_utc": "2026-12-17T08:29:15Z"
+    },
+    {
+     "book": "onexbet",
+     "odds": {
+      "Over 3.5": 1.85,
+      "Under 3.5": 2.02
+     },
+     "seen_utc": "2026-12-17T08:29:50Z"
+    },
+    {
+     "book": "marathonbet",
+     "odds": {
+      "Over 3.5": 1.79,
+      "Under 3.5": 1.95
+     },
+     "seen_utc": "2026-12-17T08:29:50Z"
+    },
+    {
+     "book": "coolbet",
+     "odds": {
+      "Over 3.5": 1.78,
+      "Under 3.5": 2.01
+     },
+     "seen_utc": "2026-12-17T08:29:00Z"
+    },
+    {
+     "book": "betonlineag",
+     "odds": {
+      "Over 3.5": 1.81,
+      "Under 3.5": 1.97
+     },
+     "seen_utc": "2026-12-17T08:29:28Z"
+    },
+    {
+     "book": "matchbook",
+     "odds": {
+      "Over 3.5": 1.89,
+      "Under 3.5": 2.1
+     },
+     "seen_utc": "2026-12-17T08:29:30Z"
+    }
+   ],
+   "totals 2.5": [
+    {
+     "book": "nordicbet",
+     "odds": {
+      "Over 2.5": 1.29,
+      "Under 2.5": 3.35
+     },
+     "seen_utc": "2026-12-17T08:29:12Z"
+    },
+    {
+     "book": "betsson",
+     "odds": {
+      "Over 2.5": 1.3,
+      "Under 2.5": 3.4
+     },
+     "seen_utc": "2026-12-17T08:29:12Z"
+    }
+   ]
+  }
+ },
+ {
+  "competition": "soccer_uefa_europa_conference_league",
+  "home": "FC Lugano",
+  "away": "Sint Truiden",
+  "kickoff_utc": "2026-12-17T20:00:00Z",
+  "markets": {
+   "h2h": [
+    {
+     "book": "betsson",
+     "odds": {
+      "FC Lugano": 2.15,
+      "Sint Truiden": 3.0,
+      "Draw": 3.7
+     },
+     "seen_utc": "2026-12-17T08:29:12Z"
+    },
+    {
+     "book": "onexbet",
+     "odds": {
+      "FC Lugano": 2.15,
+      "Sint Truiden": 3.21,
+      "Draw": 3.85
+     },
+     "seen_utc": "2026-12-17T08:29:50Z"
+    },
+    {
+     "book": "betclic_fr",
+     "odds": {
+      "FC Lugano": 2.03,
+      "Sint Truiden": 3.12,
+      "Draw": 3.75
+     },
+     "seen_utc": "2026-12-17T08:29:41Z"
+    },
+    {
+     "book": "nordicbet",
+     "odds": {
+      "FC Lugano": 2.18,
+      "Sint Truiden": 3.05,
+      "Draw": 3.75
+     },
+     "seen_utc": "2026-12-17T08:29:12Z"
+    },
+    {
+     "book": "coolbet",
+     "odds": {
+      "FC Lugano": 2.15,
+      "Sint Truiden": 3.15,
+      "Draw": 3.85
+     },
+     "seen_utc": "2026-12-17T08:29:00Z"
+    },
+    {
+     "book": "unibet_fr",
+     "odds": {
+      "FC Lugano": 2.0,
+      "Sint Truiden": 2.85,
+      "Draw": 3.7
+     },
+     "seen_utc": "2026-12-17T08:29:38Z"
+    },
+    {
+     "book": "leovegas_se",
+     "odds": {
+      "FC Lugano": 2.1,
+      "Sint Truiden": 2.95,
+      "Draw": 3.45
+     },
+     "seen_utc": "2026-12-17T08:29:15Z"
+    },
+    {
+     "book": "unibet_nl",
+     "odds": {
+      "FC Lugano": 2.2,
+      "Sint Truiden": 3.2,
+      "Draw": 3.75
+     },
+     "seen_utc": "2026-12-17T08:29:38Z"
+    },
+    {
+     "book": "marathonbet",
+     "odds": {
+      "FC Lugano": 2.07,
+      "Sint Truiden": 3.1,
+      "Draw": 3.72
+     },
+     "seen_utc": "2026-12-17T08:29:50Z"
+    },
+    {
+     "book": "betfair_ex_eu",
+     "odds": {
+      "FC Lugano": 2.26,
+      "Sint Truiden": 3.2,
+      "Draw": 3.9
+     },
+     "seen_utc": "2026-12-17T08:29:38Z"
+    },
+    {
+     "book": "sport888",
+     "odds": {
+      "FC Lugano": 2.05,
+      "Sint Truiden": 2.9,
+      "Draw": 3.4
+     },
+     "seen_utc": "2026-12-17T08:29:21Z"
+    },
+    {
+     "book": "williamhill",
+     "odds": {
+      "FC Lugano": 2.05,
+      "Sint Truiden": 3.0,
+      "Draw": 3.5
+     },
+     "seen_utc": "2026-12-17T08:29:38Z"
+    },
+    {
+     "book": "pinnacle",
+     "odds": {
+      "FC Lugano": 2.19,
+      "Sint Truiden": 3.17,
+      "Draw": 3.78
+     },
+     "seen_utc": "2026-12-17T08:29:49Z"
+    },
+    {
+     "book": "betonlineag",
+     "odds": {
+      "FC Lugano": 2.15,
+      "Sint Truiden": 3.15,
+      "Draw": 3.73
+     },
+     "seen_utc": "2026-12-17T08:29:28Z"
+    },
+    {
+     "book": "matchbook",
+     "odds": {
+      "FC Lugano": 2.26,
+      "Sint Truiden": 3.2,
+      "Draw": 3.9
+     },
+     "seen_utc": "2026-12-17T08:29:30Z"
+    }
+   ],
+   "totals 2.5": [
+    {
+     "book": "betsson",
+     "odds": {
+      "Over 2.5": 1.49,
+      "Under 2.5": 2.54
+     },
+     "seen_utc": "2026-12-17T08:29:12Z"
+    },
+    {
+     "book": "nordicbet",
+     "odds": {
+      "Over 2.5": 1.49,
+      "Under 2.5": 2.52
+     },
+     "seen_utc": "2026-12-17T08:29:12Z"
+    },
+    {
+     "book": "leovegas_se",
+     "odds": {
+      "Over 2.5": 1.56,
+      "Under 2.5": 2.35
+     },
+     "seen_utc": "2026-12-17T08:29:15Z"
+    },
+    {
+     "book": "unibet_nl",
+     "odds": {
+      "Over 2.5": 1.53,
+      "Under 2.5": 2.3
+     },
+     "seen_utc": "2026-12-17T08:29:38Z"
+    }
+   ],
+   "totals 3.5": [
+    {
+     "book": "onexbet",
+     "odds": {
+      "Over 3.5": 2.29,
+      "Under 3.5": 1.67
+     },
+     "seen_utc": "2026-12-17T08:29:50Z"
+    },
+    {
+     "book": "marathonbet",
+     "odds": {
+      "Over 3.5": 2.22,
+      "Under 3.5": 1.62
+     },
+     "seen_utc": "2026-12-17T08:29:50Z"
+    }
+   ],
+   "totals 3": [
+    {
+     "book": "coolbet",
+     "odds": {
+      "Over 3": 1.78,
+      "Under 3": 2.01
+     },
+     "seen_utc": "2026-12-17T08:29:00Z"
+    },
+    {
+     "book": "betonlineag",
+     "odds": {
+      "Over 3": 1.72,
+      "Under 3": 2.05
+     },
+     "seen_utc": "2026-12-17T08:29:28Z"
+    }
+   ]
+  }
+ },
+ {
+  "competition": "soccer_uefa_europa_conference_league",
+  "home": "FC Midtjylland",
+  "away": "Hajduk Split",
+  "kickoff_utc": "2026-12-17T20:00:00Z",
+  "markets": {
+   "h2h": [
+    {
+     "book": "betsson",
+     "odds": {
+      "FC Midtjylland": 1.52,
+      "Hajduk Split": 5.55,
+      "Draw": 4.4
+     },
+     "seen_utc": "2026-12-17T08:29:12Z"
+    },
+    {
+     "book": "onexbet",
+     "odds": {
+      "FC Midtjylland": 1.59,
+      "Hajduk Split": 5.8,
+      "Draw": 4.25
+     },
+     "seen_utc": "2026-12-17T08:29:50Z"
+    },
+    {
+     "book": "marathonbet",
+     "odds": {
+      "FC Midtjylland": 1.53,
+      "Hajduk Split": 5.6,
+      "Draw": 4.1
+     },
+     "seen_utc": "2026-12-17T08:29:50Z"
+    },
+    {
+     "book": "nordicbet",
+     "odds": {
+      "FC Midtjylland": 1.55,
+      "Hajduk Split": 5.6,
+      "Draw": 4.5
+     },
+     "seen_utc": "2026-12-17T08:29:12Z"
+    },
+    {
+     "book": "unibet_fr",
+     "odds": {
+      "FC Midtjylland": 1.48,
+      "Hajduk Split": 5.0,
+      "Draw": 4.1
+     },
+     "seen_utc": "2026-12-17T08:29:38Z"
+    },
+    {
+     "book": "coolbet",
+     "odds": {
+      "FC Midtjylland": 1.53,
+      "Hajduk Split": 6.0,
+      "Draw": 4.5
+     },
+     "seen_utc": "2026-12-17T08:29:00Z"
+    },
+    {
+     "book": "betclic_fr",
+     "odds": {
+      "FC Midtjylland": 1.5,
+      "Hajduk Split": 5.5,
+      "Draw": 4.25
+     },
+     "seen_utc": "2026-12-17T08:29:40Z"
+    },
+    {
+     "book": "unibet_nl",
+     "odds": {
+      "FC Midtjylland": 1.55,
+      "Hajduk Split": 6.25,
+      "Draw": 4.4
+     },
+     "seen_utc": "2026-12-17T08:29:38Z"
+    },
+    {
+     "book": "leovegas_se",
+     "odds": {
+      "FC Midtjylland": 1.48,
+      "Hajduk Split": 5.5,
+      "Draw": 4.1
+     },
+     "seen_utc": "2026-12-17T08:29:15Z"
+    },
+    {
+     "book": "betfair_ex_eu",
+     "odds": {
+      "FC Midtjylland": 1.58,
+      "Hajduk Split": 6.2,
+      "Draw": 4.6
+     },
+     "seen_utc": "2026-12-17T08:29:38Z"
+    },
+    {
+     "book": "sport888",
+     "odds": {
+      "FC Midtjylland": 1.53,
+      "Hajduk Split": 5.0,
+      "Draw": 3.9
+     },
+     "seen_utc": "2026-12-17T08:29:21Z"
+    },
+    {
+     "book": "williamhill",
+     "odds": {
+      "FC Midtjylland": 1.53,
+      "Hajduk Split": 5.0,
+      "Draw": 3.9
+     },
+     "seen_utc": "2026-12-17T08:29:38Z"
+    },
+    {
+     "book": "pinnacle",
+     "odds": {
+      "FC Midtjylland": 1.55,
+      "Hajduk Split": 5.8,
+      "Draw": 4.48
+     },
+     "seen_utc": "2026-12-17T08:29:49Z"
+    },
+    {
+     "book": "betonlineag",
+     "odds": {
+      "FC Midtjylland": 1.57,
+      "Hajduk Split": 5.48,
+      "Draw": 4.3
+     },
+     "seen_utc": "2026-12-17T08:29:28Z"
+    },
+    {
+     "book": "matchbook",
+     "odds": {
+      "FC Midtjylland": 1.58,
+      "Hajduk Split": 6.2,
+      "Draw": 4.6
+     },
+     "seen_utc": "2026-12-17T08:29:30Z"
+    }
+   ],
+   "totals 2.5": [
+    {
+     "book": "betsson",
+     "odds": {
+      "Over 2.5": 1.62,
+      "Under 2.5": 2.24
+     },
+     "seen_utc": "2026-12-17T08:29:12Z"
+    },
+    {
+     "book": "onexbet",
+     "odds": {
+      "Over 2.5": 1.77,
+      "Under 2.5": 2.13
+     },
+     "seen_utc": "2026-12-17T08:29:50Z"
+    },
+    {
+     "book": "marathonbet",
+     "odds": {
+      "Over 2.5": 1.71,
+      "Under 2.5": 2.06
+     },
+     "seen_utc": "2026-12-17T08:29:50Z"
+    },
+    {
+     "book": "nordicbet",
+     "odds": {
+      "Over 2.5": 1.62,
+      "Under 2.5": 2.22
+     },
+     "seen_utc": "2026-12-17T08:29:12Z"
+    },
+    {
+     "book": "unibet_nl",
+     "odds": {
+      "Over 2.5": 1.57,
+      "Under 2.5": 2.2
+     },
+     "seen_utc": "2026-12-17T08:29:38Z"
+    },
+    {
+     "book": "leovegas_se",
+     "odds": {
+      "Over 2.5": 1.63,
+      "Under 2.5": 2.23
+     },
+     "seen_utc": "2026-12-17T08:29:15Z"
+    },
+    {
+     "book": "matchbook",
+     "odds": {
+      "Over 2.5": 1.73,
+      "Under 2.5": 2.3
+     },
+     "seen_utc": "2026-12-17T08:29:30Z"
+    }
+   ],
+   "totals 3": [
+    {
+     "book": "coolbet",
+     "odds": {
+      "Over 3": 2.12,
+      "Under 3": 1.7
+     },
+     "seen_utc": "2026-12-17T08:29:00Z"
+    },
+    {
+     "book": "betonlineag",
+     "odds": {
+      "Over 3": 2.14,
+      "Under 3": 1.67
+     },
+     "seen_utc": "2026-12-17T08:29:28Z"
+    }
+   ]
+  }
+ },
+ {
+  "competition": "soccer_uefa_europa_conference_league",
+  "home": "FC Nordsjaelland",
+  "away": "KuPS Kuopio",
+  "kickoff_utc": "2026-12-17T20:00:00Z",
+  "markets": {
+   "h2h": [
+    {
+     "book": "betsson",
+     "odds": {
+      "FC Nordsjaelland": 1.08,
+      "KuPS Kuopio": 27.0,
+      "Draw": 9.7
+     },
+     "seen_utc": "2026-12-17T08:29:12Z"
+    },
+    {
+     "book": "onexbet",
+     "odds": {
+      "FC Nordsjaelland": 1.11,
+      "KuPS Kuopio": 22.0,
+      "Draw": 11.1
+     },
+     "seen_utc": "2026-12-17T08:29:50Z"
+    },
+    {
+     "book": "marathonbet",
+     "odds": {
+      "FC Nordsjaelland": 1.1,
+      "KuPS Kuopio": 18.75,
+      "Draw": 9.1
+     },
+     "seen_utc": "2026-12-17T08:29:50Z"
+    },
+    {
+     "book": "unibet_fr",
+     "odds": {
+      "FC Nordsjaelland": 1.09,
+      "KuPS Kuopio": 15.0,
+      "Draw": 7.3
+     },
+     "seen_utc": "2026-12-17T08:29:37Z"
+    },
+    {
+     "book": "coolbet",
+     "odds": {
+      "FC Nordsjaelland": 1.12,
+      "KuPS Kuopio": 20.0,
+      "Draw": 10.0
+     },
+     "seen_utc": "2026-12-17T08:29:00Z"
+    },
+    {
+     "book": "nordicbet",
+     "odds": {
+      "FC Nordsjaelland": 1.09,
+      "KuPS Kuopio": 29.0,
+      "Draw": 9.9
+     },
+     "seen_utc": "2026-12-17T08:29:12Z"
+    },
+    {
+     "book": "betclic_fr",
+     "odds": {
+      "FC Nordsjaelland": 1.1,
+      "KuPS Kuopio": 18.25,
+      "Draw": 8.5
+     },
+     "seen_utc": "2026-12-17T08:29:40Z"
+    },
+    {
+     "book": "unibet_nl",
+     "odds": {
+      "FC Nordsjaelland": 1.13,
+      "KuPS Kuopio": 23.0,
+      "Draw": 9.5
+     },
+     "seen_utc": "2026-12-17T08:29:38Z"
+    },
+    {
+     "book": "leovegas_se",
+     "odds": {
+      "FC Nordsjaelland": 1.1,
+      "KuPS Kuopio": 17.0,
+      "Draw": 8.0
+     },
+     "seen_utc": "2026-12-17T08:29:15Z"
+    },
+    {
+     "book": "betfair_ex_eu",
+     "odds": {
+      "FC Nordsjaelland": 1.13,
+      "KuPS Kuopio": 24.0,
+      "Draw": 11.5
+     },
+     "seen_utc": "2026-12-17T08:29:38Z"
+    },
+    {
+     "book": "sport888",
+     "odds": {
+      "FC Nordsjaelland": 1.1,
+      "KuPS Kuopio": 17.0,
+      "Draw": 9.0
+     },
+     "seen_utc": "2026-12-17T08:29:21Z"
+    },
+    {
+     "book": "williamhill",
+     "odds": {
+      "FC Nordsjaelland": 1.11,
+      "KuPS Kuopio": 17.0,
+      "Draw": 9.0
+     },
+     "seen_utc": "2026-12-17T08:29:38Z"
+    },
+    {
+     "book": "pinnacle",
+     "odds": {
+      "FC Nordsjaelland": 1.11,
+      "KuPS Kuopio": 20.86,
+      "Draw": 10.94
+     },
+     "seen_utc": "2026-12-17T08:29:49Z"
+    },
+    {
+     "book": "betonlineag",
+     "odds": {
+      "FC Nordsjaelland": 1.12,
+      "KuPS Kuopio": 18.0,
+      "Draw": 10.0
+     },
+     "seen_utc": "2026-12-17T08:29:28Z"
+    },
+    {
+     "book": "matchbook",
+     "odds": {
+      "FC Nordsjaelland": 1.13,
+      "KuPS Kuopio": 24.0,
+      "Draw": 11.5
+     },
+     "seen_utc": "2026-12-17T08:29:30Z"
+    }
+   ],
+   "totals 2.5": [
+    {
+     "book": "betsson",
+     "odds": {
+      "Over 2.5": 1.29,
+      "Under 2.5": 3.46
+     },
+     "seen_utc": "2026-12-17T08:29:12Z"
+    },
+    {
+     "book": "nordicbet",
+     "odds": {
+      "Over 2.5": 1.29,
+      "Under 2.5": 3.45
+     },
+     "seen_utc": "2026-12-17T08:29:12Z"
+    }
+   ],
+   "totals 3.5": [
+    {
+     "book": "onexbet",
+     "odds": {
+      "Over 3.5": 1.87,
+      "Under 3.5": 1.99
+     },
+     "seen_utc": "2026-12-17T08:29:50Z"
+    },
+    {
+     "book": "marathonbet",
+     "odds": {
+      "Over 3.5": 1.81,
+      "Under 3.5": 1.93
+     },
+     "seen_utc": "2026-12-17T08:29:50Z"
+    },
+    {
+     "book": "coolbet",
+     "odds": {
+      "Over 3.5": 1.78,
+      "Under 3.5": 2.01
+     },
+     "seen_utc": "2026-12-17T08:29:00Z"
+    },
+    {
+     "book": "unibet_nl",
+     "odds": {
+      "Over 3.5": 1.85,
+      "Under 3.5": 1.83
+     },
+     "seen_utc": "2026-12-17T08:29:38Z"
+    },
+    {
+     "book": "leovegas_se",
+     "odds": {
+      "Over 3.5": 1.88,
+      "Under 3.5": 1.88
+     },
+     "seen_utc": "2026-12-17T08:29:15Z"
+    },
+    {
+     "book": "betonlineag",
+     "odds": {
+      "Over 3.5": 1.81,
+      "Under 3.5": 1.96
+     },
+     "seen_utc": "2026-12-17T08:29:28Z"
+    },
+    {
+     "book": "matchbook",
+     "odds": {
+      "Over 3.5": 1.84,
+      "Under 3.5": 2.14
+     },
+     "seen_utc": "2026-12-17T08:29:30Z"
+    }
+   ]
+  }
+ },
+ {
+  "competition": "soccer_uefa_europa_conference_league",
+  "home": "PFC CSKA Sofia",
+  "away": "FC Thun",
+  "kickoff_utc": "2026-12-17T20:00:00Z",
+  "markets": {
+   "h2h": [
+    {
+     "book": "betsson",
+     "odds": {
+      "FC Thun": 4.8,
+      "PFC CSKA Sofia": 1.68,
+      "Draw": 3.95
+     },
+     "seen_utc": "2026-12-17T08:29:12Z"
+    },
+    {
+     "book": "onexbet",
+     "odds": {
+      "FC Thun": 4.76,
+      "PFC CSKA Sofia": 1.7,
+      "Draw": 4.2
+     },
+     "seen_utc": "2026-12-17T08:29:50Z"
+    },
+    {
+     "book": "marathonbet",
+     "odds": {
+      "FC Thun": 4.6,
+      "PFC CSKA Sofia": 1.64,
+      "Draw": 4.05
+     },
+     "seen_utc": "2026-12-17T08:29:50Z"
+    },
+    {
+     "book": "nordicbet",
+     "odds": {
+      "FC Thun": 4.85,
+      "PFC CSKA Sofia": 1.68,
+      "Draw": 4.0
+     },
+     "seen_utc": "2026-12-17T08:29:12Z"
+    },
+    {
+     "book": "unibet_fr",
+     "odds": {
+      "FC Thun": 4.3,
+      "PFC CSKA Sofia": 1.59,
+      "Draw": 3.9
+     },
+     "seen_utc": "2026-12-17T08:29:37Z"
+    },
+    {
+     "book": "coolbet",
+     "odds": {
+      "FC Thun": 4.75,
+      "PFC CSKA Sofia": 1.7,
+      "Draw": 4.2
+     },
+     "seen_utc": "2026-12-17T08:29:00Z"
+    },
+    {
+     "book": "betclic_fr",
+     "odds": {
+      "FC Thun": 4.45,
+      "PFC CSKA Sofia": 1.63,
+      "Draw": 4.1
+     },
+     "seen_utc": "2026-12-17T08:29:41Z"
+    },
+    {
+     "book": "unibet_nl",
+     "odds": {
+      "FC Thun": 5.0,
+      "PFC CSKA Sofia": 1.68,
+      "Draw": 4.25
+     },
+     "seen_utc": "2026-12-17T08:29:38Z"
+    },
+    {
+     "book": "leovegas_se",
+     "odds": {
+      "FC Thun": 4.5,
+      "PFC CSKA Sofia": 1.6,
+      "Draw": 3.9
+     },
+     "seen_utc": "2026-12-17T08:29:15Z"
+    },
+    {
+     "book": "betfair_ex_eu",
+     "odds": {
+      "FC Thun": 4.9,
+      "PFC CSKA Sofia": 1.72,
+      "Draw": 4.3
+     },
+     "seen_utc": "2026-12-17T08:29:38Z"
+    },
+    {
+     "book": "sport888",
+     "odds": {
+      "FC Thun": 4.4,
+      "PFC CSKA Sofia": 1.61,
+      "Draw": 3.75
+     },
+     "seen_utc": "2026-12-17T08:29:21Z"
+    },
+    {
+     "book": "williamhill",
+     "odds": {
+      "FC Thun": 4.4,
+      "PFC CSKA Sofia": 1.65,
+      "Draw": 3.75
+     },
+     "seen_utc": "2026-12-17T08:29:38Z"
+    },
+    {
+     "book": "pinnacle",
+     "odds": {
+      "FC Thun": 4.89,
+      "PFC CSKA Sofia": 1.68,
+      "Draw": 4.21
+     },
+     "seen_utc": "2026-12-17T08:29:49Z"
+    },
+    {
+     "book": "betonlineag",
+     "odds": {
+      "FC Thun": 4.75,
+      "PFC CSKA Sofia": 1.66,
+      "Draw": 4.23
+     },
+     "seen_utc": "2026-12-17T08:29:28Z"
+    },
+    {
+     "book": "matchbook",
+     "odds": {
+      "FC Thun": 5.0,
+      "PFC CSKA Sofia": 1.72,
+      "Draw": 4.3
+     },
+     "seen_utc": "2026-12-17T08:29:30Z"
+    }
+   ],
+   "totals 2.5": [
+    {
+     "book": "betsson",
+     "odds": {
+      "Over 2.5": 1.53,
+      "Under 2.5": 2.45
+     },
+     "seen_utc": "2026-12-17T08:29:12Z"
+    },
+    {
+     "book": "nordicbet",
+     "odds": {
+      "Over 2.5": 1.52,
+      "Under 2.5": 2.42
+     },
+     "seen_utc": "2026-12-17T08:29:12Z"
+    },
+    {
+     "book": "unibet_nl",
+     "odds": {
+      "Over 2.5": 1.54,
+      "Under 2.5": 2.28
+     },
+     "seen_utc": "2026-12-17T08:29:38Z"
+    },
+    {
+     "book": "leovegas_se",
+     "odds": {
+      "Over 2.5": 1.57,
+      "Under 2.5": 2.33
+     },
+     "seen_utc": "2026-12-17T08:29:15Z"
+    }
+   ],
+   "totals 3.5": [
+    {
+     "book": "onexbet",
+     "odds": {
+      "Over 3.5": 2.34,
+      "Under 3.5": 1.64
+     },
+     "seen_utc": "2026-12-17T08:29:50Z"
+    },
+    {
+     "book": "marathonbet",
+     "odds": {
+      "Over 3.5": 2.27,
+      "Under 3.5": 1.59
+     },
+     "seen_utc": "2026-12-17T08:29:50Z"
+    },
+    {
+     "book": "matchbook",
+     "odds": {
+      "Over 3.5": 2.5,
+      "Under 3.5": 1.64
+     },
+     "seen_utc": "2026-12-17T08:29:30Z"
+    }
+   ],
+   "totals 3": [
+    {
+     "book": "coolbet",
+     "odds": {
+      "Over 3": 1.78,
+      "Under 3": 2.01
+     },
+     "seen_utc": "2026-12-17T08:29:00Z"
+    },
+    {
+     "book": "pinnacle",
+     "odds": {
+      "Over 3": 1.86,
+      "Under 3": 2.01
+     },
+     "seen_utc": "2026-12-17T08:29:49Z"
+    },
+    {
+     "book": "betonlineag",
+     "odds": {
+      "Over 3": 1.83,
+      "Under 3": 1.93
+     },
+     "seen_utc": "2026-12-17T08:29:28Z"
+    }
+   ]
+  }
+ },
+ {
+  "competition": "soccer_uefa_europa_conference_league",
+  "home": "FK Borac Banja Luka",
+  "away": "Riga FC",
+  "kickoff_utc": "2026-12-17T20:00:00Z",
+  "markets": {
+   "h2h": [
+    {
+     "book": "unibet_nl",
+     "odds": {
+      "FK Borac Banja Luka": 1.88,
+      "Riga FC": 4.1,
+      "Draw": 3.9
+     },
+     "seen_utc": "2026-12-17T08:29:38Z"
+    },
+    {
+     "book": "leovegas_se",
+     "odds": {
+      "FK Borac Banja Luka": 1.79,
+      "Riga FC": 3.75,
+      "Draw": 3.6
+     },
+     "seen_utc": "2026-12-17T08:29:15Z"
+    },
+    {
+     "book": "unibet_fr",
+     "odds": {
+      "FK Borac Banja Luka": 1.84,
+      "Riga FC": 3.4,
+      "Draw": 3.6
+     },
+     "seen_utc": "2026-12-17T08:29:38Z"
+    },
+    {
+     "book": "betclic_fr",
+     "odds": {
+      "FK Borac Banja Luka": 1.87,
+      "Riga FC": 3.55,
+      "Draw": 3.78
+     },
+     "seen_utc": "2026-12-17T08:29:41Z"
+    },
+    {
+     "book": "onexbet",
+     "odds": {
+      "FK Borac Banja Luka": 1.92,
+      "Riga FC": 3.86,
+      "Draw": 3.9
+     },
+     "seen_utc": "2026-12-17T08:29:50Z"
+    },
+    {
+     "book": "nordicbet",
+     "odds": {
+      "FK Borac Banja Luka": 1.98,
+      "Riga FC": 3.65,
+      "Draw": 3.7
+     },
+     "seen_utc": "2026-12-17T08:29:12Z"
+    },
+    {
+     "book": "betsson",
+     "odds": {
+      "FK Borac Banja Luka": 1.95,
+      "Riga FC": 3.6,
+      "Draw": 3.7
+     },
+     "seen_utc": "2026-12-17T08:29:12Z"
+    },
+    {
+     "book": "marathonbet",
+     "odds": {
+      "FK Borac Banja Luka": 1.85,
+      "Riga FC": 3.72,
+      "Draw": 3.76
+     },
+     "seen_utc": "2026-12-17T08:29:50Z"
+    },
+    {
+     "book": "betfair_ex_eu",
+     "odds": {
+      "FK Borac Banja Luka": 1.99,
+      "Riga FC": 3.85,
+      "Draw": 4.0
+     },
+     "seen_utc": "2026-12-17T08:29:38Z"
+    },
+    {
+     "book": "coolbet",
+     "odds": {
+      "FK Borac Banja Luka": 1.92,
+      "Riga FC": 3.85,
+      "Draw": 3.85
+     },
+     "seen_utc": "2026-12-17T08:29:00Z"
+    },
+    {
+     "book": "sport888",
+     "odds": {
+      "FK Borac Banja Luka": 1.85,
+      "Riga FC": 3.5,
+      "Draw": 3.5
+     },
+     "seen_utc": "2026-12-17T08:29:21Z"
+    },
+    {
+     "book": "williamhill",
+     "odds": {
+      "FK Borac Banja Luka": 1.85,
+      "Riga FC": 3.5,
+      "Draw": 3.5
+     },
+     "seen_utc": "2026-12-17T08:29:38Z"
+    },
+    {
+     "book": "pinnacle",
+     "odds": {
+      "FK Borac Banja Luka": 1.95,
+      "Riga FC": 3.71,
+      "Draw": 3.9
+     },
+     "seen_utc": "2026-12-17T08:29:49Z"
+    },
+    {
+     "book": "betonlineag",
+     "odds": {
+      "FK Borac Banja Luka": 1.93,
+      "Riga FC": 3.66,
+      "Draw": 3.85
+     },
+     "seen_utc": "2026-12-17T08:29:28Z"
+    },
+    {
+     "book": "matchbook",
+     "odds": {
+      "FK Borac Banja Luka": 2.0,
+      "Riga FC": 3.85,
+      "Draw": 4.0
+     },
+     "seen_utc": "2026-12-17T08:29:30Z"
+    }
+   ],
+   "totals 2.5": [
+    {
+     "book": "unibet_nl",
+     "odds": {
+      "Over 2.5": 1.57,
+      "Under 2.5": 2.18
+     },
+     "seen_utc": "2026-12-17T08:29:38Z"
+    },
+    {
+     "book": "leovegas_se",
+     "odds": {
+      "Over 2.5": 1.63,
+      "Under 2.5": 2.23
+     },
+     "seen_utc": "2026-12-17T08:29:15Z"
+    },
+    {
+     "book": "nordicbet",
+     "odds": {
+      "Over 2.5": 1.52,
+      "Under 2.5": 2.42
+     },
+     "seen_utc": "2026-12-17T08:29:12Z"
+    },
+    {
+     "book": "betsson",
+     "odds": {
+      "Over 2.5": 1.54,
+      "Under 2.5": 2.42
+     },
+     "seen_utc": "2026-12-17T08:29:12Z"
+    },
+    {
+     "book": "marathonbet",
+     "odds": {
+      "Over 2.5": 1.54,
+      "Under 2.5": 2.38
+     },
+     "seen_utc": "2026-12-17T08:29:50Z"
+    }
+   ],
+   "totals 3.5": [
+    {
+     "book": "onexbet",
+     "odds": {
+      "Over 3.5": 2.41,
+      "Under 3.5": 1.61
+     },
+     "seen_utc": "2026-12-17T08:29:50Z"
+    }
+   ],
+   "totals 3": [
+    {
+     "book": "coolbet",
+     "odds": {
+      "Over 3": 1.85,
+      "Under 3": 1.93
+     },
+     "seen_utc": "2026-12-17T08:29:00Z"
+    },
+    {
+     "book": "pinnacle",
+     "odds": {
+      "Over 3": 1.93,
+      "Under 3": 1.94
+     },
+     "seen_utc": "2026-12-17T08:29:49Z"
+    },
+    {
+     "book": "betonlineag",
+     "odds": {
+      "Over 3": 1.9,
+      "Under 3": 1.88
+     },
+     "seen_utc": "2026-12-17T08:29:28Z"
+    }
+   ]
+  }
+ },
+ {
+  "competition": "soccer_uefa_europa_conference_league",
+  "home": "FK Kauno \u017dalgiris",
+  "away": "SC Freiburg",
+  "kickoff_utc": "2026-12-17T20:00:00Z",
+  "markets": {
+   "h2h": [
+    {
+     "book": "unibet_fr",
+     "odds": {
+      "FK Kauno \u017dalgiris": 11.0,
+      "SC Freiburg": 1.19,
+      "Draw": 5.4
+     },
+     "seen_utc": "2026-12-17T08:29:37Z"
+    },
+    {
+     "book": "nordicbet",
+     "odds": {
+      "FK Kauno \u017dalgiris": 15.5,
+      "SC Freiburg": 1.21,
+      "Draw": 6.4
+     },
+     "seen_utc": "2026-12-17T08:29:12Z"
+    },
+    {
+     "book": "betsson",
+     "odds": {
+      "FK Kauno \u017dalgiris": 15.0,
+      "SC Freiburg": 1.2,
+      "Draw": 6.3
+     },
+     "seen_utc": "2026-12-17T08:29:12Z"
+    },
+    {
+     "book": "marathonbet",
+     "odds": {
+      "FK Kauno \u017dalgiris": 14.0,
+      "SC Freiburg": 1.19,
+      "Draw": 6.15
+     },
+     "seen_utc": "2026-12-17T08:29:50Z"
+    },
+    {
+     "book": "onexbet",
+     "odds": {
+      "FK Kauno \u017dalgiris": 15.5,
+      "SC Freiburg": 1.21,
+      "Draw": 6.93
+     },
+     "seen_utc": "2026-12-17T08:29:50Z"
+    },
+    {
+     "book": "betclic_fr",
+     "odds": {
+      "FK Kauno \u017dalgiris": 11.75,
+      "SC Freiburg": 1.22,
+      "Draw": 5.75
+     },
+     "seen_utc": "2026-12-17T08:29:41Z"
+    },
+    {
+     "book": "leovegas_se",
+     "odds": {
+      "FK Kauno \u017dalgiris": 11.5,
+      "SC Freiburg": 1.2,
+      "Draw": 5.5
+     },
+     "seen_utc": "2026-12-17T08:29:15Z"
+    },
+    {
+     "book": "unibet_nl",
+     "odds": {
+      "FK Kauno \u017dalgiris": 14.0,
+      "SC Freiburg": 1.25,
+      "Draw": 6.25
+     },
+     "seen_utc": "2026-12-17T08:29:38Z"
+    },
+    {
+     "book": "coolbet",
+     "odds": {
+      "FK Kauno \u017dalgiris": 14.0,
+      "SC Freiburg": 1.22,
+      "Draw": 6.75
+     },
+     "seen_utc": "2026-12-17T08:29:00Z"
+    },
+    {
+     "book": "betfair_ex_eu",
+     "odds": {
+      "FK Kauno \u017dalgiris": 18.0,
+      "SC Freiburg": 1.23,
+      "Draw": 6.8
+     },
+     "seen_utc": "2026-12-17T08:29:38Z"
+    },
+    {
+     "book": "sport888",
+     "odds": {
+      "FK Kauno \u017dalgiris": 12.0,
+      "SC Freiburg": 1.18,
+      "Draw": 5.75
+     },
+     "seen_utc": "2026-12-17T08:29:21Z"
+    },
+    {
+     "book": "williamhill",
+     "odds": {
+      "FK Kauno \u017dalgiris": 13.0,
+      "SC Freiburg": 1.2,
+      "Draw": 5.8
+     },
+     "seen_utc": "2026-12-17T08:29:38Z"
+    },
+    {
+     "book": "pinnacle",
+     "odds": {
+      "FK Kauno \u017dalgiris": 13.83,
+      "SC Freiburg": 1.22,
+      "Draw": 6.41
+     },
+     "seen_utc": "2026-12-17T08:29:49Z"
+    },
+    {
+     "book": "betonlineag",
+     "odds": {
+      "FK Kauno \u017dalgiris": 13.0,
+      "SC Freiburg": 1.22,
+      "Draw": 6.4
+     },
+     "seen_utc": "2026-12-17T08:29:28Z"
+    },
+    {
+     "book": "matchbook",
+     "odds": {
+      "FK Kauno \u017dalgiris": 18.5,
+      "SC Freiburg": 1.24,
+      "Draw": 6.8
+     },
+     "seen_utc": "2026-12-17T08:29:30Z"
+    }
+   ],
+   "totals 2.5": [
+    {
+     "book": "nordicbet",
+     "odds": {
+      "Over 2.5": 1.65,
+      "Under 2.5": 2.12
+     },
+     "seen_utc": "2026-12-17T08:29:12Z"
+    },
+    {
+     "book": "betsson",
+     "odds": {
+      "Over 2.5": 1.67,
+      "Under 2.5": 2.14
+     },
+     "seen_utc": "2026-12-17T08:29:12Z"
+    },
+    {
+     "book": "onexbet",
+     "odds": {
+      "Over 2.5": 1.7,
+      "Under 2.5": 2.24
+     },
+     "seen_utc": "2026-12-17T08:29:50Z"
+    },
+    {
+     "book": "leovegas_se",
+     "odds": {
+      "Over 2.5": 1.63,
+      "Under 2.5": 2.23
+     },
+     "seen_utc": "2026-12-17T08:29:15Z"
+    },
+    {
+     "book": "unibet_nl",
+     "odds": {
+      "Over 2.5": 1.57,
+      "Under 2.5": 2.2
+     },
+     "seen_utc": "2026-12-17T08:29:38Z"
+    },
+    {
+     "book": "betonlineag",
+     "odds": {
+      "Over 2.5": 1.72,
+      "Under 2.5": 2.07
+     },
+     "seen_utc": "2026-12-17T08:29:28Z"
+    },
+    {
+     "book": "matchbook",
+     "odds": {
+      "Over 2.5": 1.77,
+      "Under 2.5": 2.24
+     },
+     "seen_utc": "2026-12-17T08:29:30Z"
+    }
+   ],
+   "totals 3.5": [
+    {
+     "book": "marathonbet",
+     "odds": {
+      "Over 3.5": 2.59,
+      "Under 3.5": 1.46
+     },
+     "seen_utc": "2026-12-17T08:29:50Z"
+    }
+   ],
+   "totals 3": [
+    {
+     "book": "coolbet",
+     "odds": {
+      "Over 3": 2.03,
+      "Under 3": 1.76
+     },
+     "seen_utc": "2026-12-17T08:29:00Z"
+    }
+   ]
+  }
+ },
+ {
+  "competition": "soccer_uefa_europa_conference_league",
+  "home": "Gent",
+  "away": "SK Brann",
+  "kickoff_utc": "2026-12-17T20:00:00Z",
+  "markets": {
+   "h2h": [
+    {
+     "book": "unibet_fr",
+     "odds": {
+      "Gent": 1.7,
+      "SK Brann": 3.8,
+      "Draw": 3.7
+     },
+     "seen_utc": "2026-12-17T08:29:37Z"
+    },
+    {
+     "book": "nordicbet",
+     "odds": {
+      "Gent": 1.8,
+      "SK Brann": 4.3,
+      "Draw": 3.75
+     },
+     "seen_utc": "2026-12-17T08:29:12Z"
+    },
+    {
+     "book": "betsson",
+     "odds": {
+      "Gent": 1.8,
+      "SK Brann": 4.25,
+      "Draw": 3.7
+     },
+     "seen_utc": "2026-12-17T08:29:12Z"
+    },
+    {
+     "book": "betclic_fr",
+     "odds": {
+      "Gent": 1.71,
+      "SK Brann": 4.1,
+      "Draw": 4.0
+     },
+     "seen_utc": "2026-12-17T08:29:40Z"
+    },
+    {
+     "book": "onexbet",
+     "odds": {
+      "Gent": 1.8,
+      "SK Brann": 4.25,
+      "Draw": 4.06
+     },
+     "seen_utc": "2026-12-17T08:29:50Z"
+    },
+    {
+     "book": "marathonbet",
+     "odds": {
+      "Gent": 1.74,
+      "SK Brann": 4.1,
+      "Draw": 3.92
+     },
+     "seen_utc": "2026-12-17T08:29:50Z"
+    },
+    {
+     "book": "unibet_nl",
+     "odds": {
+      "Gent": 1.72,
+      "SK Brann": 4.8,
+      "Draw": 4.1
+     },
+     "seen_utc": "2026-12-17T08:29:38Z"
+    },
+    {
+     "book": "leovegas_se",
+     "odds": {
+      "Gent": 1.64,
+      "SK Brann": 4.4,
+      "Draw": 3.75
+     },
+     "seen_utc": "2026-12-17T08:29:15Z"
+    },
+    {
+     "book": "coolbet",
+     "odds": {
+      "Gent": 1.69,
+      "SK Brann": 4.6,
+      "Draw": 4.35
+     },
+     "seen_utc": "2026-12-17T08:29:00Z"
+    },
+    {
+     "book": "betfair_ex_eu",
+     "odds": {
+      "Gent": 1.82,
+      "SK Brann": 4.5,
+      "Draw": 4.2
+     },
+     "seen_utc": "2026-12-17T08:29:38Z"
+    },
+    {
+     "book": "sport888",
+     "odds": {
+      "Gent": 1.73,
+      "SK Brann": 3.9,
+      "Draw": 3.6
+     },
+     "seen_utc": "2026-12-17T08:29:21Z"
+    },
+    {
+     "book": "williamhill",
+     "odds": {
+      "Gent": 1.73,
+      "SK Brann": 3.9,
+      "Draw": 3.6
+     },
+     "seen_utc": "2026-12-17T08:29:38Z"
+    },
+    {
+     "book": "pinnacle",
+     "odds": {
+      "Gent": 1.79,
+      "SK Brann": 4.32,
+      "Draw": 4.04
+     },
+     "seen_utc": "2026-12-17T08:29:49Z"
+    },
+    {
+     "book": "betonlineag",
+     "odds": {
+      "Gent": 1.75,
+      "SK Brann": 4.3,
+      "Draw": 4.1
+     },
+     "seen_utc": "2026-12-17T08:29:28Z"
+    },
+    {
+     "book": "matchbook",
+     "odds": {
+      "Gent": 1.83,
+      "SK Brann": 4.5,
+      "Draw": 4.2
+     },
+     "seen_utc": "2026-12-17T08:29:30Z"
+    }
+   ],
+   "totals 2.5": [
+    {
+     "book": "nordicbet",
+     "odds": {
+      "Over 2.5": 1.52,
+      "Under 2.5": 2.42
+     },
+     "seen_utc": "2026-12-17T08:29:12Z"
+    },
+    {
+     "book": "betsson",
+     "odds": {
+      "Over 2.5": 1.54,
+      "Under 2.5": 2.42
+     },
+     "seen_utc": "2026-12-17T08:29:12Z"
+    },
+    {
+     "book": "unibet_nl",
+     "odds": {
+      "Over 2.5": 1.53,
+      "Under 2.5": 2.3
+     },
+     "seen_utc": "2026-12-17T08:29:38Z"
+    },
+    {
+     "book": "leovegas_se",
+     "odds": {
+      "Over 2.5": 1.56,
+      "Under 2.5": 2.35
+     },
+     "seen_utc": "2026-12-17T08:29:15Z"
+    }
+   ],
+   "totals 3.5": [
+    {
+     "book": "onexbet",
+     "odds": {
+      "Over 3.5": 2.36,
+      "Under 3.5": 1.63
+     },
+     "seen_utc": "2026-12-17T08:29:50Z"
+    },
+    {
+     "book": "marathonbet",
+     "odds": {
+      "Over 3.5": 2.29,
+      "Under 3.5": 1.58
+     },
+     "seen_utc": "2026-12-17T08:29:50Z"
+    }
+   ],
+   "totals 3": [
+    {
+     "book": "coolbet",
+     "odds": {
+      "Over 3": 1.82,
+      "Under 3": 2.04
+     },
+     "seen_utc": "2026-12-17T08:29:00Z"
+    },
+    {
+     "book": "pinnacle",
+     "odds": {
+      "Over 3": 1.91,
+      "Under 3": 1.96
+     },
+     "seen_utc": "2026-12-17T08:29:49Z"
+    },
+    {
+     "book": "betonlineag",
+     "odds": {
+      "Over 3": 1.83,
+      "Under 3": 1.95
+     },
+     "seen_utc": "2026-12-17T08:29:28Z"
+    }
+   ]
+  }
+ },
+ {
+  "competition": "soccer_uefa_europa_conference_league",
+  "home": "Pafos FC",
+  "away": "Hearts",
+  "kickoff_utc": "2026-12-17T20:00:00Z",
+  "markets": {
+   "h2h": [
+    {
+     "book": "unibet_nl",
+     "odds": {
+      "Hearts": 2.8,
+      "Pafos FC": 2.48,
+      "Draw": 3.75
+     },
+     "seen_utc": "2026-12-17T08:29:38Z"
+    },
+    {
+     "book": "onexbet",
+     "odds": {
+      "Hearts": 2.81,
+      "Pafos FC": 2.37,
+      "Draw": 3.85
+     },
+     "seen_utc": "2026-12-17T08:29:50Z"
+    },
+    {
+     "book": "leovegas_se",
+     "odds": {
+      "Hearts": 2.6,
+      "Pafos FC": 2.32,
+      "Draw": 3.45
+     },
+     "seen_utc": "2026-12-17T08:29:15Z"
+    },
+    {
+     "book": "unibet_fr",
+     "odds": {
+      "Hearts": 2.55,
+      "Pafos FC": 2.25,
+      "Draw": 3.6
+     },
+     "seen_utc": "2026-12-17T08:29:37Z"
+    },
+    {
+     "book": "nordicbet",
+     "odds": {
+      "Hearts": 2.68,
+      "Pafos FC": 2.42,
+      "Draw": 3.75
+     },
+     "seen_utc": "2026-12-17T08:29:12Z"
+    },
+    {
+     "book": "betsson",
+     "odds": {
+      "Hearts": 2.65,
+      "Pafos FC": 2.4,
+      "Draw": 3.7
+     },
+     "seen_utc": "2026-12-17T08:29:12Z"
+    },
+    {
+     "book": "betclic_fr",
+     "odds": {
+      "Hearts": 2.55,
+      "Pafos FC": 2.42,
+      "Draw": 3.65
+     },
+     "seen_utc": "2026-12-17T08:29:40Z"
+    },
+    {
+     "book": "marathonbet",
+     "odds": {
+      "Hearts": 2.71,
+      "Pafos FC": 2.29,
+      "Draw": 3.72
+     },
+     "seen_utc": "2026-12-17T08:29:50Z"
+    },
+    {
+     "book": "betfair_ex_eu",
+     "odds": {
+      "Hearts": 2.76,
+      "Pafos FC": 2.48,
+      "Draw": 4.1
+     },
+     "seen_utc": "2026-12-17T08:29:38Z"
+    },
+    {
+     "book": "coolbet",
+     "odds": {
+      "Hearts": 2.75,
+      "Pafos FC": 2.4,
+      "Draw": 3.85
+     },
+     "seen_utc": "2026-12-17T08:29:00Z"
+    },
+    {
+     "book": "sport888",
+     "odds": {
+      "Hearts": 2.62,
+      "Pafos FC": 2.3,
+      "Draw": 3.5
+     },
+     "seen_utc": "2026-12-17T08:29:21Z"
+    },
+    {
+     "book": "williamhill",
+     "odds": {
+      "Hearts": 2.62,
+      "Pafos FC": 2.3,
+      "Draw": 3.5
+     },
+     "seen_utc": "2026-12-17T08:29:38Z"
+    },
+    {
+     "book": "pinnacle",
+     "odds": {
+      "Hearts": 2.67,
+      "Pafos FC": 2.47,
+      "Draw": 3.9
+     },
+     "seen_utc": "2026-12-17T08:29:49Z"
+    },
+    {
+     "book": "betonlineag",
+     "odds": {
+      "Hearts": 2.67,
+      "Pafos FC": 2.41,
+      "Draw": 3.85
+     },
+     "seen_utc": "2026-12-17T08:29:28Z"
+    },
+    {
+     "book": "matchbook",
+     "odds": {
+      "Hearts": 2.76,
+      "Pafos FC": 2.48,
+      "Draw": 4.1
+     },
+     "seen_utc": "2026-12-17T08:29:30Z"
+    }
+   ],
+   "totals 2.5": [
+    {
+     "book": "unibet_nl",
+     "odds": {
+      "Over 2.5": 1.57,
+      "Under 2.5": 2.2
+     },
+     "seen_utc": "2026-12-17T08:29:38Z"
+    },
+    {
+     "book": "leovegas_se",
+     "odds": {
+      "Over 2.5": 1.62,
+      "Under 2.5": 2.23
+     },
+     "seen_utc": "2026-12-17T08:29:15Z"
+    },
+    {
+     "book": "nordicbet",
+     "odds": {
+      "Over 2.5": 1.52,
+      "Under 2.5": 2.42
+     },
+     "seen_utc": "2026-12-17T08:29:12Z"
+    },
+    {
+     "book": "betsson",
+     "odds": {
+      "Over 2.5": 1.54,
+      "Under 2.5": 2.42
+     },
+     "seen_utc": "2026-12-17T08:29:12Z"
+    },
+    {
+     "book": "marathonbet",
+     "odds": {
+      "Over 2.5": 1.54,
+      "Under 2.5": 2.38
+     },
+     "seen_utc": "2026-12-17T08:29:50Z"
+    }
+   ],
+   "totals 3.5": [
+    {
+     "book": "onexbet",
+     "odds": {
+      "Over 3.5": 2.43,
+      "Under 3.5": 1.6
+     },
+     "seen_utc": "2026-12-17T08:29:50Z"
+    }
+   ],
+   "totals 3": [
+    {
+     "book": "coolbet",
+     "odds": {
+      "Over 3": 1.87,
+      "Under 3": 1.9
+     },
+     "seen_utc": "2026-12-17T08:29:00Z"
+    },
+    {
+     "book": "pinnacle",
+     "odds": {
+      "Over 3": 1.91,
+      "Under 3": 1.96
+     },
+     "seen_utc": "2026-12-17T08:29:49Z"
+    },
+    {
+     "book": "betonlineag",
+     "odds": {
+      "Over 3": 1.86,
+      "Under 3": 1.92
+     },
+     "seen_utc": "2026-12-17T08:29:28Z"
+    }
+   ]
+  }
+ },
+ {
+  "competition": "soccer_uefa_europa_conference_league",
+  "home": "SC Braga",
+  "away": "KF Egnatia",
+  "kickoff_utc": "2026-12-17T20:00:00Z",
+  "markets": {
+   "h2h": [
+    {
+     "book": "betsson",
+     "odds": {
+      "KF Egnatia": 15.0,
+      "SC Braga": 1.2,
+      "Draw": 6.3
+     },
+     "seen_utc": "2026-12-17T08:29:12Z"
+    },
+    {
+     "book": "onexbet",
+     "odds": {
+      "KF Egnatia": 15.0,
+      "SC Braga": 1.21,
+      "Draw": 6.85
+     },
+     "seen_utc": "2026-12-17T08:29:50Z"
+    },
+    {
+     "book": "marathonbet",
+     "odds": {
+      "KF Egnatia": 13.75,
+      "SC Braga": 1.19,
+      "Draw": 6.1
+     },
+     "seen_utc": "2026-12-17T08:29:50Z"
+    },
+    {
+     "book": "nordicbet",
+     "odds": {
+      "KF Egnatia": 15.5,
+      "SC Braga": 1.21,
+      "Draw": 6.4
+     },
+     "seen_utc": "2026-12-17T08:29:12Z"
+    },
+    {
+     "book": "unibet_fr",
+     "odds": {
+      "KF Egnatia": 10.0,
+      "SC Braga": 1.18,
+      "Draw": 5.7
+     },
+     "seen_utc": "2026-12-17T08:29:37Z"
+    },
+    {
+     "book": "coolbet",
+     "odds": {
+      "KF Egnatia": 13.0,
+      "SC Braga": 1.23,
+      "Draw": 6.75
+     },
+     "seen_utc": "2026-12-17T08:29:00Z"
+    },
+    {
+     "book": "betclic_fr",
+     "odds": {
+      "KF Egnatia": 11.5,
+      "SC Braga": 1.2,
+      "Draw": 6.25
+     },
+     "seen_utc": "2026-12-17T08:29:40Z"
+    },
+    {
+     "book": "unibet_nl",
+     "odds": {
+      "KF Egnatia": 14.0,
+      "SC Braga": 1.23,
+      "Draw": 6.75
+     },
+     "seen_utc": "2026-12-17T08:29:38Z"
+    },
+    {
+     "book": "leovegas_se",
+     "odds": {
+      "KF Egnatia": 11.5,
+      "SC Braga": 1.19,
+      "Draw": 6.0
+     },
+     "seen_utc": "2026-12-17T08:29:15Z"
+    },
+    {
+     "book": "betfair_ex_eu",
+     "odds": {
+      "KF Egnatia": 15.5,
+      "SC Braga": 1.24,
+      "Draw": 7.0
+     },
+     "seen_utc": "2026-12-17T08:29:38Z"
+    },
+    {
+     "book": "sport888",
+     "odds": {
+      "KF Egnatia": 12.0,
+      "SC Braga": 1.2,
+      "Draw": 5.5
+     },
+     "seen_utc": "2026-12-17T08:29:21Z"
+    },
+    {
+     "book": "williamhill",
+     "odds": {
+      "KF Egnatia": 12.0,
+      "SC Braga": 1.2,
+      "Draw": 5.8
+     },
+     "seen_utc": "2026-12-17T08:29:38Z"
+    },
+    {
+     "book": "pinnacle",
+     "odds": {
+      "KF Egnatia": 12.85,
+      "SC Braga": 1.23,
+      "Draw": 6.46
+     },
+     "seen_utc": "2026-12-17T08:29:49Z"
+    },
+    {
+     "book": "betonlineag",
+     "odds": {
+      "KF Egnatia": 12.5,
+      "SC Braga": 1.23,
+      "Draw": 6.45
+     },
+     "seen_utc": "2026-12-17T08:29:28Z"
+    },
+    {
+     "book": "matchbook",
+     "odds": {
+      "KF Egnatia": 15.5,
+      "SC Braga": 1.24,
+      "Draw": 7.2
+     },
+     "seen_utc": "2026-12-17T08:29:30Z"
+    }
+   ],
+   "totals 2.5": [
+    {
+     "book": "betsson",
+     "odds": {
+      "Over 2.5": 1.47,
+      "Under 2.5": 2.6
+     },
+     "seen_utc": "2026-12-17T08:29:12Z"
+    },
+    {
+     "book": "nordicbet",
+     "odds": {
+      "Over 2.5": 1.46,
+      "Under 2.5": 2.58
+     },
+     "seen_utc": "2026-12-17T08:29:12Z"
+    }
+   ],
+   "totals 3.5": [
+    {
+     "book": "onexbet",
+     "odds": {
+      "Over 3.5": 2.28,
+      "Under 3.5": 1.67
+     },
+     "seen_utc": "2026-12-17T08:29:50Z"
+    },
+    {
+     "book": "marathonbet",
+     "odds": {
+      "Over 3.5": 2.21,
+      "Under 3.5": 1.62
+     },
+     "seen_utc": "2026-12-17T08:29:50Z"
+    },
+    {
+     "book": "unibet_nl",
+     "odds": {
+      "Over 3.5": 2.2,
+      "Under 3.5": 1.56
+     },
+     "seen_utc": "2026-12-17T08:29:38Z"
+    },
+    {
+     "book": "leovegas_se",
+     "odds": {
+      "Over 3.5": 2.25,
+      "Under 3.5": 1.61
+     },
+     "seen_utc": "2026-12-17T08:29:15Z"
+    }
+   ],
+   "totals 3": [
+    {
+     "book": "coolbet",
+     "odds": {
+      "Over 3": 1.73,
+      "Under 3": 2.07
+     },
+     "seen_utc": "2026-12-17T08:29:00Z"
+    },
+    {
+     "book": "betonlineag",
+     "odds": {
+      "Over 3": 1.76,
+      "Under 3": 2.01
+     },
+     "seen_utc": "2026-12-17T08:29:28Z"
+    }
+   ]
+  }
+ },
+ {
+  "competition": "soccer_uefa_europa_conference_league",
+  "home": "Red Star Belgrade",
+  "away": "Trabzonspor",
+  "kickoff_utc": "2026-12-17T20:00:00Z",
+  "markets": {
+   "h2h": [
+    {
+     "book": "betsson",
+     "odds": {
+      "Red Star Belgrade": 2.2,
+      "Trabzonspor": 3.1,
+      "Draw": 3.45
+     },
+     "seen_utc": "2026-12-17T08:29:12Z"
+    },
+    {
+     "book": "onexbet",
+     "odds": {
+      "Red Star Belgrade": 2.29,
+      "Trabzonspor": 3.09,
+      "Draw": 3.61
+     },
+     "seen_utc": "2026-12-17T08:29:50Z"
+    },
+    {
+     "book": "marathonbet",
+     "odds": {
+      "Red Star Belgrade": 2.21,
+      "Trabzonspor": 2.98,
+      "Draw": 3.48
+     },
+     "seen_utc": "2026-12-17T08:29:50Z"
+    },
+    {
+     "book": "nordicbet",
+     "odds": {
+      "Red Star Belgrade": 2.22,
+      "Trabzonspor": 3.15,
+      "Draw": 3.5
+     },
+     "seen_utc": "2026-12-17T08:29:12Z"
+    },
+    {
+     "book": "unibet_fr",
+     "odds": {
+      "Red Star Belgrade": 2.1,
+      "Trabzonspor": 2.8,
+      "Draw": 3.5
+     },
+     "seen_utc": "2026-12-17T08:29:38Z"
+    },
+    {
+     "book": "coolbet",
+     "odds": {
+      "Red Star Belgrade": 2.2,
+      "Trabzonspor": 3.1,
+      "Draw": 3.75
+     },
+     "seen_utc": "2026-12-17T08:29:00Z"
+    },
+    {
+     "book": "betclic_fr",
+     "odds": {
+      "Red Star Belgrade": 2.15,
+      "Trabzonspor": 2.98,
+      "Draw": 3.55
+     },
+     "seen_utc": "2026-12-17T08:29:41Z"
+    },
+    {
+     "book": "unibet_nl",
+     "odds": {
+      "Red Star Belgrade": 2.28,
+      "Trabzonspor": 3.05,
+      "Draw": 3.75
+     },
+     "seen_utc": "2026-12-17T08:29:38Z"
+    },
+    {
+     "book": "leovegas_se",
+     "odds": {
+      "Red Star Belgrade": 2.15,
+      "Trabzonspor": 2.85,
+      "Draw": 3.45
+     },
+     "seen_utc": "2026-12-17T08:29:15Z"
+    },
+    {
+     "book": "betfair_ex_eu",
+     "odds": {
+      "Red Star Belgrade": 2.26,
+      "Trabzonspor": 3.25,
+      "Draw": 3.85
+     },
+     "seen_utc": "2026-12-17T08:29:38Z"
+    },
+    {
+     "book": "sport888",
+     "odds": {
+      "Red Star Belgrade": 2.15,
+      "Trabzonspor": 2.9,
+      "Draw": 3.3
+     },
+     "seen_utc": "2026-12-17T08:29:21Z"
+    },
+    {
+     "book": "williamhill",
+     "odds": {
+      "Red Star Belgrade": 2.15,
+      "Trabzonspor": 2.9,
+      "Draw": 3.3
+     },
+     "seen_utc": "2026-12-17T08:29:38Z"
+    },
+    {
+     "book": "pinnacle",
+     "odds": {
+      "Red Star Belgrade": 2.19,
+      "Trabzonspor": 3.2,
+      "Draw": 3.75
+     },
+     "seen_utc": "2026-12-17T08:29:49Z"
+    },
+    {
+     "book": "betonlineag",
+     "odds": {
+      "Red Star Belgrade": 2.18,
+      "Trabzonspor": 3.14,
+      "Draw": 3.68
+     },
+     "seen_utc": "2026-12-17T08:29:28Z"
+    },
+    {
+     "book": "matchbook",
+     "odds": {
+      "Red Star Belgrade": 2.26,
+      "Trabzonspor": 3.25,
+      "Draw": 3.85
+     },
+     "seen_utc": "2026-12-17T08:29:30Z"
+    }
+   ],
+   "totals 2.5": [
+    {
+     "book": "betsson",
+     "odds": {
+      "Over 2.5": 1.62,
+      "Under 2.5": 2.25
+     },
+     "seen_utc": "2026-12-17T08:29:12Z"
+    },
+    {
+     "book": "onexbet",
+     "odds": {
+      "Over 2.5": 1.65,
+      "Under 2.5": 2.32
+     },
+     "seen_utc": "2026-12-17T08:29:50Z"
+    },
+    {
+     "book": "marathonbet",
+     "odds": {
+      "Over 2.5": 1.6,
+      "Under 2.5": 2.25
+     },
+     "seen_utc": "2026-12-17T08:29:50Z"
+    },
+    {
+     "book": "nordicbet",
+     "odds": {
+      "Over 2.5": 1.6,
+      "Under 2.5": 2.22
+     },
+     "seen_utc": "2026-12-17T08:29:12Z"
+    },
+    {
+     "book": "unibet_nl",
+     "odds": {
+      "Over 2.5": 1.57,
+      "Under 2.5": 2.2
+     },
+     "seen_utc": "2026-12-17T08:29:38Z"
+    },
+    {
+     "book": "leovegas_se",
+     "odds": {
+      "Over 2.5": 1.62,
+      "Under 2.5": 2.25
+     },
+     "seen_utc": "2026-12-17T08:29:15Z"
+    }
+   ],
+   "totals 3": [
+    {
+     "book": "coolbet",
+     "odds": {
+      "Over 3": 2.01,
+      "Under 3": 1.78
+     },
+     "seen_utc": "2026-12-17T08:29:00Z"
+    },
+    {
+     "book": "pinnacle",
+     "odds": {
+      "Over 3": 2.01,
+      "Under 3": 1.87
+     },
+     "seen_utc": "2026-12-17T08:29:49Z"
+    },
+    {
+     "book": "betonlineag",
+     "odds": {
+      "Over 3": 1.96,
+      "Under 3": 1.81
+     },
+     "seen_utc": "2026-12-17T08:29:28Z"
+    }
+   ]
+  }
+ },
+ {
+  "competition": "basketball_ncaab",
+  "home": "Murray St Racers",
+  "away": "Illinois St Redbirds",
+  "kickoff_utc": "2026-12-17T23:00:00Z",
+  "markets": {
+   "h2h": [
+    {
+     "book": "betonlineag",
+     "odds": {
+      "Illinois St Redbirds": 4.58,
+      "Murray St Racers": 1.22
+     },
+     "seen_utc": "2026-12-17T08:29:01Z"
+    },
+    {
+     "book": "sport888",
+     "odds": {
+      "Illinois St Redbirds": 4.0,
+      "Murray St Racers": 1.22
+     },
+     "seen_utc": "2026-12-17T08:29:31Z"
+    },
+    {
+     "book": "onexbet",
+     "odds": {
+      "Illinois St Redbirds": 3.96,
+      "Murray St Racers": 1.23
+     },
+     "seen_utc": "2026-12-17T08:29:15Z"
+    },
+    {
+     "book": "gtbets",
+     "odds": {
+      "Illinois St Redbirds": 4.4,
+      "Murray St Racers": 1.23
+     },
+     "seen_utc": "2026-12-17T08:29:08Z"
+    },
+    {
+     "book": "leovegas_se",
+     "odds": {
+      "Illinois St Redbirds": 4.9,
+      "Murray St Racers": 1.17
+     },
+     "seen_utc": "2026-12-17T08:29:32Z"
+    },
+    {
+     "book": "unibet_nl",
+     "odds": {
+      "Illinois St Redbirds": 4.9,
+      "Murray St Racers": 1.18
+     },
+     "seen_utc": "2026-12-17T08:29:16Z"
+    },
+    {
+     "book": "unibet_se",
+     "odds": {
+      "Illinois St Redbirds": 4.9,
+      "Murray St Racers": 1.17
+     },
+     "seen_utc": "2026-12-17T08:29:41Z"
+    },
+    {
+     "book": "betsson",
+     "odds": {
+      "Illinois St Redbirds": 4.1,
+      "Murray St Racers": 1.2
+     },
+     "seen_utc": "2026-12-17T08:29:41Z"
+    },
+    {
+     "book": "nordicbet",
+     "odds": {
+      "Illinois St Redbirds": 4.1,
+      "Murray St Racers": 1.2
+     },
+     "seen_utc": "2026-12-17T08:29:24Z"
+    },
+    {
+     "book": "mybookieag",
+     "odds": {
+      "Illinois St Redbirds": 4.3,
+      "Murray St Racers": 1.22
+     },
+     "seen_utc": "2026-12-17T08:29:23Z"
+    },
+    {
+     "book": "pinnacle",
+     "odds": {
+      "Illinois St Redbirds": 4.48,
+      "Murray St Racers": 1.23
+     },
+     "seen_utc": "2026-12-17T08:29:40Z"
+    },
+    {
+     "book": "williamhill",
+     "odds": {
+      "Illinois St Redbirds": 4.0,
+      "Murray St Racers": 1.22
+     },
+     "seen_utc": "2026-12-17T08:28:59Z"
+    }
+   ],
+   "totals 151.5": [
+    {
+     "book": "betonlineag",
+     "odds": {
+      "Over 151.5": 1.87,
+      "Under 151.5": 1.95
+     },
+     "seen_utc": "2026-12-17T08:29:01Z"
+    },
+    {
+     "book": "unibet_nl",
+     "odds": {
+      "Over 151.5": 1.92,
+      "Under 151.5": 1.88
+     },
+     "seen_utc": "2026-12-17T08:29:16Z"
+    },
+    {
+     "book": "nordicbet",
+     "odds": {
+      "Over 151.5": 1.82,
+      "Under 151.5": 1.88
+     },
+     "seen_utc": "2026-12-17T08:29:24Z"
+    }
+   ],
+   "totals 152.5": [
+    {
+     "book": "sport888",
+     "odds": {
+      "Over 152.5": 1.91,
+      "Under 152.5": 1.8
+     },
+     "seen_utc": "2026-12-17T08:29:31Z"
+    },
+    {
+     "book": "onexbet",
+     "odds": {
+      "Over 152.5": 1.83,
+      "Under 152.5": 1.83
+     },
+     "seen_utc": "2026-12-17T08:29:15Z"
+    },
+    {
+     "book": "gtbets",
+     "odds": {
+      "Over 152.5": 1.92,
+      "Under 152.5": 1.92
+     },
+     "seen_utc": "2026-12-17T08:29:08Z"
+    },
+    {
+     "book": "williamhill",
+     "odds": {
+      "Over 152.5": 1.91,
+      "Under 152.5": 1.8
+     },
+     "seen_utc": "2026-12-17T08:28:59Z"
+    }
+   ],
+   "totals 152": [
+    {
+     "book": "mybookieag",
+     "odds": {
+      "Over 152": 1.91,
+      "Under 152": 1.91
+     },
+     "seen_utc": "2026-12-17T08:29:23Z"
+    },
+    {
+     "book": "pinnacle",
+     "odds": {
+      "Over 152": 1.85,
+      "Under 152": 1.97
+     },
+     "seen_utc": "2026-12-17T08:29:40Z"
+    }
+   ]
+  }
+ },
+ {
+  "competition": "basketball_ncaab",
+  "home": "Liberty Flames",
+  "away": "Coppin St Eagles",
+  "kickoff_utc": "2026-12-18T00:00:00Z",
+  "markets": {
+   "totals 135": [
+    {
+     "book": "betonlineag",
+     "odds": {
+      "Over 135": 1.91,
+      "Under 135": 1.91
+     },
+     "seen_utc": "2026-12-17T08:29:01Z"
+    }
+   ],
+   "h2h": [
+    {
+     "book": "gtbets",
+     "odds": {
+      "Coppin St Eagles": 18.4,
+      "Liberty Flames": 1.03
+     },
+     "seen_utc": "2026-12-17T08:29:08Z"
+    },
+    {
+     "book": "sport888",
+     "odds": {
+      "Coppin St Eagles": 15.0,
+      "Liberty Flames": 1.01
+     },
+     "seen_utc": "2026-12-17T08:29:31Z"
+    },
+    {
+     "book": "onexbet",
+     "odds": {
+      "Coppin St Eagles": 17.0,
+      "Liberty Flames": 1.01
+     },
+     "seen_utc": "2026-12-17T08:29:15Z"
+    },
+    {
+     "book": "betsson",
+     "odds": {
+      "Coppin St Eagles": 11.0,
+      "Liberty Flames": 1.01
+     },
+     "seen_utc": "2026-12-17T08:29:41Z"
+    },
+    {
+     "book": "nordicbet",
+     "odds": {
+      "Coppin St Eagles": 11.0,
+      "Liberty Flames": 1.01
+     },
+     "seen_utc": "2026-12-17T08:29:24Z"
+    },
+    {
+     "book": "williamhill",
+     "odds": {
+      "Coppin St Eagles": 15.0,
+      "Liberty Flames": 1.02
+     },
+     "seen_utc": "2026-12-17T08:28:59Z"
+    }
+   ],
+   "totals 134.5": [
+    {
+     "book": "gtbets",
+     "odds": {
+      "Over 134.5": 1.92,
+      "Under 134.5": 1.92
+     },
+     "seen_utc": "2026-12-17T08:29:08Z"
+    },
+    {
+     "book": "sport888",
+     "odds": {
+      "Over 134.5": 1.85,
+      "Under 134.5": 1.85
+     },
+     "seen_utc": "2026-12-17T08:29:31Z"
+    },
+    {
+     "book": "onexbet",
+     "odds": {
+      "Over 134.5": 1.83,
+      "Under 134.5": 1.83
+     },
+     "seen_utc": "2026-12-17T08:29:15Z"
+    },
+    {
+     "book": "unibet_nl",
+     "odds": {
+      "Over 134.5": 1.91,
+      "Under 134.5": 1.89
+     },
+     "seen_utc": "2026-12-17T08:29:16Z"
+    },
+    {
+     "book": "nordicbet",
+     "odds": {
+      "Over 134.5": 1.85,
+      "Under 134.5": 1.85
+     },
+     "seen_utc": "2026-12-17T08:29:24Z"
+    },
+    {
+     "book": "williamhill",
+     "odds": {
+      "Over 134.5": 1.85,
+      "Under 134.5": 1.85
+     },
+     "seen_utc": "2026-12-17T08:28:59Z"
+    }
+   ]
+  }
+ },
+ {
+  "competition": "basketball_ncaab",
+  "home": "Texas A&M Aggies",
+  "away": "Holy Cross Crusaders",
+  "kickoff_utc": "2026-12-18T00:00:00Z",
+  "markets": {
+   "totals 162.5": [
+    {
+     "book": "betonlineag",
+     "odds": {
+      "Over 162.5": 1.91,
+      "Under 162.5": 1.91
+     },
+     "seen_utc": "2026-12-17T08:29:01Z"
+    }
+   ],
+   "totals 161.5": [
+    {
+     "book": "gtbets",
+     "odds": {
+      "Over 161.5": 1.92,
+      "Under 161.5": 1.92
+     },
+     "seen_utc": "2026-12-17T08:29:08Z"
+    },
+    {
+     "book": "sport888",
+     "odds": {
+      "Over 161.5": 1.91,
+      "Under 161.5": 1.8
+     },
+     "seen_utc": "2026-12-17T08:29:31Z"
+    },
+    {
+     "book": "onexbet",
+     "odds": {
+      "Over 161.5": 1.83,
+      "Under 161.5": 1.83
+     },
+     "seen_utc": "2026-12-17T08:29:15Z"
+    },
+    {
+     "book": "unibet_nl",
+     "odds": {
+      "Over 161.5": 1.93,
+      "Under 161.5": 1.85
+     },
+     "seen_utc": "2026-12-17T08:29:16Z"
+    },
+    {
+     "book": "nordicbet",
+     "odds": {
+      "Over 161.5": 1.88,
+      "Under 161.5": 1.82
+     },
+     "seen_utc": "2026-12-17T08:29:24Z"
+    },
+    {
+     "book": "williamhill",
+     "odds": {
+      "Over 161.5": 1.91,
+      "Under 161.5": 1.8
+     },
+     "seen_utc": "2026-12-17T08:28:59Z"
+    }
+   ],
+   "h2h": [
+    {
+     "book": "onexbet",
+     "odds": {
+      "Holy Cross Crusaders": 100.0,
+      "Texas A&M Aggies": 1.0
+     },
+     "seen_utc": "2026-12-17T08:29:15Z"
+    },
+    {
+     "book": "betsson",
+     "odds": {
+      "Holy Cross Crusaders": 13.5,
+      "Texas A&M Aggies": 1.0
+     },
+     "seen_utc": "2026-12-17T08:29:41Z"
+    },
+    {
+     "book": "nordicbet",
+     "odds": {
+      "Holy Cross Crusaders": 13.5,
+      "Texas A&M Aggies": 1.0
+     },
+     "seen_utc": "2026-12-17T08:29:24Z"
+    },
+    {
+     "book": "betfair_ex_eu",
+     "odds": {
+      "Holy Cross Crusaders": 2.5,
+      "Texas A&M Aggies": 1.01
+     },
+     "seen_utc": "2026-12-17T08:29:32Z"
+    }
+   ]
+  }
+ },
+ {
+  "competition": "basketball_ncaab",
+  "home": "Wagner Seahawks",
+  "away": "Manhattan Jaspers",
+  "kickoff_utc": "2026-12-18T00:00:00Z",
+  "markets": {
+   "totals 137": [
+    {
+     "book": "betonlineag",
+     "odds": {
+      "Over 137": 1.91,
+      "Under 137": 1.91
+     },
+     "seen_utc": "2026-12-17T08:29:01Z"
+    }
+   ],
+   "h2h": [
+    {
+     "book": "gtbets",
+     "odds": {
+      "Manhattan Jaspers": 2.05,
+      "Wagner Seahawks": 1.8
+     },
+     "seen_utc": "2026-12-17T08:29:08Z"
+    },
+    {
+     "book": "sport888",
+     "odds": {
+      "Manhattan Jaspers": 2.0,
+      "Wagner Seahawks": 1.73
+     },
+     "seen_utc": "2026-12-17T08:29:31Z"
+    },
+    {
+     "book": "onexbet",
+     "odds": {
+      "Manhattan Jaspers": 1.91,
+      "Wagner Seahawks": 1.8
+     },
+     "seen_utc": "2026-12-17T08:29:15Z"
+    },
+    {
+     "book": "leovegas_se",
+     "odds": {
+      "Manhattan Jaspers": 2.0,
+      "Wagner Seahawks": 1.76
+     },
+     "seen_utc": "2026-12-17T08:29:32Z"
+    },
+    {
+     "book": "unibet_nl",
+     "odds": {
+      "Manhattan Jaspers": 2.04,
+      "Wagner Seahawks": 1.78
+     },
+     "seen_utc": "2026-12-17T08:29:16Z"
+    },
+    {
+     "book": "unibet_se",
+     "odds": {
+      "Manhattan Jaspers": 2.0,
+      "Wagner Seahawks": 1.76
+     },
+     "seen_utc": "2026-12-17T08:29:41Z"
+    },
+    {
+     "book": "betsson",
+     "odds": {
+      "Manhattan Jaspers": 1.98,
+      "Wagner Seahawks": 1.75
+     },
+     "seen_utc": "2026-12-17T08:29:41Z"
+    },
+    {
+     "book": "nordicbet",
+     "odds": {
+      "Manhattan Jaspers": 1.98,
+      "Wagner Seahawks": 1.75
+     },
+     "seen_utc": "2026-12-17T08:29:25Z"
+    },
+    {
+     "book": "williamhill",
+     "odds": {
+      "Manhattan Jaspers": 2.0,
+      "Wagner Seahawks": 1.73
+     },
+     "seen_utc": "2026-12-17T08:28:59Z"
+    }
+   ],
+   "totals 137.5": [
+    {
+     "book": "gtbets",
+     "odds": {
+      "Over 137.5": 1.96,
+      "Under 137.5": 1.88
+     },
+     "seen_utc": "2026-12-17T08:29:08Z"
+    },
+    {
+     "book": "sport888",
+     "odds": {
+      "Over 137.5": 1.85,
+      "Under 137.5": 1.85
+     },
+     "seen_utc": "2026-12-17T08:29:31Z"
+    },
+    {
+     "book": "onexbet",
+     "odds": {
+      "Over 137.5": 1.83,
+      "Under 137.5": 1.83
+     },
+     "seen_utc": "2026-12-17T08:29:15Z"
+    },
+    {
+     "book": "unibet_nl",
+     "odds": {
+      "Over 137.5": 1.93,
+      "Under 137.5": 1.87
+     },
+     "seen_utc": "2026-12-17T08:29:16Z"
+    },
+    {
+     "book": "nordicbet",
+     "odds": {
+      "Over 137.5": 1.88,
+      "Under 137.5": 1.82
+     },
+     "seen_utc": "2026-12-17T08:29:25Z"
+    },
+    {
+     "book": "williamhill",
+     "odds": {
+      "Over 137.5": 1.85,
+      "Under 137.5": 1.85
+     },
+     "seen_utc": "2026-12-17T08:28:59Z"
+    }
+   ]
+  }
+ },
+ {
+  "competition": "basketball_ncaab",
+  "home": "Nebraska Cornhuskers",
+  "away": "Mt. St. Mary's Mountaineers",
+  "kickoff_utc": "2026-12-18T00:00:00Z",
+  "markets": {
+   "totals 144": [
+    {
+     "book": "betonlineag",
+     "odds": {
+      "Over 144": 1.91,
+      "Under 144": 1.91
+     },
+     "seen_utc": "2026-12-17T08:29:01Z"
+    }
+   ],
+   "h2h": [
+    {
+     "book": "onexbet",
+     "odds": {
+      "Mt. St. Mary's Mountaineers": 100.0,
+      "Nebraska Cornhuskers": 1.0
+     },
+     "seen_utc": "2026-12-17T08:29:15Z"
+    },
+    {
+     "book": "betsson",
+     "odds": {
+      "Mt. St. Mary's Mountaineers": 13.5,
+      "Nebraska Cornhuskers": 1.0
+     },
+     "seen_utc": "2026-12-17T08:29:41Z"
+    },
+    {
+     "book": "nordicbet",
+     "odds": {
+      "Mt. St. Mary's Mountaineers": 13.5,
+      "Nebraska Cornhuskers": 1.0
+     },
+     "seen_utc": "2026-12-17T08:29:24Z"
+    },
+    {
+     "book": "betfair_ex_eu",
+     "odds": {
+      "Mt. St. Mary's Mountaineers": 2.5,
+      "Nebraska Cornhuskers": 1.01
+     },
+     "seen_utc": "2026-12-17T08:29:32Z"
+    }
+   ],
+   "totals 144.5": [
+    {
+     "book": "onexbet",
+     "odds": {
+      "Over 144.5": 1.8,
+      "Under 144.5": 1.83
+     },
+     "seen_utc": "2026-12-17T08:29:15Z"
+    },
+    {
+     "book": "sport888",
+     "odds": {
+      "Over 144.5": 1.85,
+      "Under 144.5": 1.85
+     },
+     "seen_utc": "2026-12-17T08:29:31Z"
+    },
+    {
+     "book": "unibet_nl",
+     "odds": {
+      "Over 144.5": 1.87,
+      "Under 144.5": 1.93
+     },
+     "seen_utc": "2026-12-17T08:29:16Z"
+    },
+    {
+     "book": "nordicbet",
+     "odds": {
+      "Over 144.5": 1.85,
+      "Under 144.5": 1.85
+     },
+     "seen_utc": "2026-12-17T08:29:24Z"
+    },
+    {
+     "book": "williamhill",
+     "odds": {
+      "Over 144.5": 1.85,
+      "Under 144.5": 1.85
+     },
+     "seen_utc": "2026-12-17T08:28:59Z"
+    }
+   ]
+  }
+ },
+ {
+  "competition": "basketball_ncaab",
+  "home": "UAB Blazers",
+  "away": "Middle Tennessee Blue Raiders",
+  "kickoff_utc": "2026-12-18T00:30:00Z",
+  "markets": {
+   "h2h": [
+    {
+     "book": "betonlineag",
+     "odds": {
+      "Middle Tennessee Blue Raiders": 2.79,
+      "UAB Blazers": 1.48
+     },
+     "seen_utc": "2026-12-17T08:29:01Z"
+    },
+    {
+     "book": "sport888",
+     "odds": {
+      "Middle Tennessee Blue Raiders": 2.75,
+      "UAB Blazers": 1.4
+     },
+     "seen_utc": "2026-12-17T08:29:31Z"
+    },
+    {
+     "book": "onexbet",
+     "odds": {
+      "Middle Tennessee Blue Raiders": 2.62,
+      "UAB Blazers": 1.45
+     },
+     "seen_utc": "2026-12-17T08:29:15Z"
+    },
+    {
+     "book": "gtbets",
+     "odds": {
+      "Middle Tennessee Blue Raiders": 2.8,
+      "UAB Blazers": 1.45
+     },
+     "seen_utc": "2026-12-17T08:29:08Z"
+    },
+    {
+     "book": "leovegas_se",
+     "odds": {
+      "Middle Tennessee Blue Raiders": 2.8,
+      "UAB Blazers": 1.42
+     },
+     "seen_utc": "2026-12-17T08:29:32Z"
+    },
+    {
+     "book": "unibet_se",
+     "odds": {
+      "Middle Tennessee Blue Raiders": 2.8,
+      "UAB Blazers": 1.42
+     },
+     "seen_utc": "2026-12-17T08:29:41Z"
+    },
+    {
+     "book": "unibet_nl",
+     "odds": {
+      "Middle Tennessee Blue Raiders": 2.85,
+      "UAB Blazers": 1.43
+     },
+     "seen_utc": "2026-12-17T08:29:16Z"
+    },
+    {
+     "book": "betsson",
+     "odds": {
+      "Middle Tennessee Blue Raiders": 2.75,
+      "UAB Blazers": 1.4
+     },
+     "seen_utc": "2026-12-17T08:29:41Z"
+    },
+    {
+     "book": "nordicbet",
+     "odds": {
+      "Middle Tennessee Blue Raiders": 2.75,
+      "UAB Blazers": 1.4
+     },
+     "seen_utc": "2026-12-17T08:29:25Z"
+    },
+    {
+     "book": "mybookieag",
+     "odds": {
+      "Middle Tennessee Blue Raiders": 2.87,
+      "UAB Blazers": 1.42
+     },
+     "seen_utc": "2026-12-17T08:29:23Z"
+    },
+    {
+     "book": "williamhill",
+     "odds": {
+      "Middle Tennessee Blue Raiders": 2.75,
+      "UAB Blazers": 1.4
+     },
+     "seen_utc": "2026-12-17T08:28:59Z"
+    }
+   ],
+   "totals 149": [
+    {
+     "book": "betonlineag",
+     "odds": {
+      "Over 149": 1.91,
+      "Under 149": 1.91
+     },
+     "seen_utc": "2026-12-17T08:29:01Z"
+    }
+   ],
+   "totals 148.5": [
+    {
+     "book": "sport888",
+     "odds": {
+      "Over 148.5": 1.8,
+      "Under 148.5": 1.91
+     },
+     "seen_utc": "2026-12-17T08:29:31Z"
+    },
+    {
+     "book": "onexbet",
+     "odds": {
+      "Over 148.5": 1.8,
+      "Under 148.5": 1.83
+     },
+     "seen_utc": "2026-12-17T08:29:15Z"
+    },
+    {
+     "book": "unibet_nl",
+     "odds": {
+      "Over 148.5": 1.87,
+      "Under 148.5": 1.93
+     },
+     "seen_utc": "2026-12-17T08:29:16Z"
+    },
+    {
+     "book": "mybookieag",
+     "odds": {
+      "Over 148.5": 1.91,
+      "Under 148.5": 1.91
+     },
+     "seen_utc": "2026-12-17T08:29:23Z"
+    },
+    {
+     "book": "williamhill",
+     "odds": {
+      "Over 148.5": 1.8,
+      "Under 148.5": 1.91
+     },
+     "seen_utc": "2026-12-17T08:28:59Z"
+    }
+   ],
+   "totals 149.5": [
+    {
+     "book": "gtbets",
+     "odds": {
+      "Over 149.5": 1.96,
+      "Under 149.5": 1.88
+     },
+     "seen_utc": "2026-12-17T08:29:08Z"
+    },
+    {
+     "book": "nordicbet",
+     "odds": {
+      "Over 149.5": 1.88,
+      "Under 149.5": 1.82
+     },
+     "seen_utc": "2026-12-17T08:29:25Z"
+    }
+   ]
+  }
+ },
+ {
+  "competition": "basketball_ncaab",
+  "home": "Duke Blue Devils",
+  "away": "Grambling St Tigers",
+  "kickoff_utc": "2026-12-18T01:00:00Z",
+  "markets": {
+   "h2h": [
+    {
+     "book": "onexbet",
+     "odds": {
+      "Duke Blue Devils": 1.0,
+      "Grambling St Tigers": 100.0
+     },
+     "seen_utc": "2026-12-17T08:29:15Z"
+    },
+    {
+     "book": "betsson",
+     "odds": {
+      "Duke Blue Devils": 1.0,
+      "Grambling St Tigers": 13.5
+     },
+     "seen_utc": "2026-12-17T08:29:41Z"
+    },
+    {
+     "book": "betfair_ex_eu",
+     "odds": {
+      "Duke Blue Devils": 1.01,
+      "Grambling St Tigers": 6.2
+     },
+     "seen_utc": "2026-12-17T08:29:32Z"
+    },
+    {
+     "book": "nordicbet",
+     "odds": {
+      "Duke Blue Devils": 1.0,
+      "Grambling St Tigers": 13.5
+     },
+     "seen_utc": "2026-12-17T08:29:25Z"
+    }
+   ],
+   "totals 147.5": [
+    {
+     "book": "onexbet",
+     "odds": {
+      "Over 147.5": 1.83,
+      "Under 147.5": 1.8
+     },
+     "seen_utc": "2026-12-17T08:29:15Z"
+    },
+    {
+     "book": "sport888",
+     "odds": {
+      "Over 147.5": 1.85,
+      "Under 147.5": 1.85
+     },
+     "seen_utc": "2026-12-17T08:29:31Z"
+    },
+    {
+     "book": "unibet_nl",
+     "odds": {
+      "Over 147.5": 1.88,
+      "Under 147.5": 1.92
+     },
+     "seen_utc": "2026-12-17T08:29:16Z"
+    },
+    {
+     "book": "nordicbet",
+     "odds": {
+      "Over 147.5": 1.85,
+      "Under 147.5": 1.85
+     },
+     "seen_utc": "2026-12-17T08:29:25Z"
+    },
+    {
+     "book": "williamhill",
+     "odds": {
+      "Over 147.5": 1.85,
+      "Under 147.5": 1.85
+     },
+     "seen_utc": "2026-12-17T08:28:59Z"
+    }
+   ],
+   "totals 147": [
+    {
+     "book": "betonlineag",
+     "odds": {
+      "Over 147": 1.85,
+      "Under 147": 1.98
+     },
+     "seen_utc": "2026-12-17T08:29:01Z"
+    }
+   ]
+  }
+ },
+ {
+  "competition": "basketball_ncaab",
+  "home": "North Dakota Fighting Hawks",
+  "away": "Green Bay Phoenix",
+  "kickoff_utc": "2026-12-18T01:00:00Z",
+  "markets": {
+   "totals 148.5": [
+    {
+     "book": "betonlineag",
+     "odds": {
+      "Over 148.5": 1.91,
+      "Under 148.5": 1.91
+     },
+     "seen_utc": "2026-12-17T08:29:01Z"
+    },
+    {
+     "book": "sport888",
+     "odds": {
+      "Over 148.5": 1.85,
+      "Under 148.5": 1.85
+     },
+     "seen_utc": "2026-12-17T08:29:31Z"
+    },
+    {
+     "book": "onexbet",
+     "odds": {
+      "Over 148.5": 1.85,
+      "Under 148.5": 1.86
+     },
+     "seen_utc": "2026-12-17T08:29:15Z"
+    },
+    {
+     "book": "gtbets",
+     "odds": {
+      "Over 148.5": 1.92,
+      "Under 148.5": 1.92
+     },
+     "seen_utc": "2026-12-17T08:29:08Z"
+    },
+    {
+     "book": "nordicbet",
+     "odds": {
+      "Over 148.5": 1.88,
+      "Under 148.5": 1.82
+     },
+     "seen_utc": "2026-12-17T08:29:25Z"
+    },
+    {
+     "book": "williamhill",
+     "odds": {
+      "Over 148.5": 1.85,
+      "Under 148.5": 1.85
+     },
+     "seen_utc": "2026-12-17T08:28:59Z"
+    }
+   ],
+   "h2h": [
+    {
+     "book": "sport888",
+     "odds": {
+      "Green Bay Phoenix": 2.0,
+      "North Dakota Fighting Hawks": 1.73
+     },
+     "seen_utc": "2026-12-17T08:29:31Z"
+    },
+    {
+     "book": "onexbet",
+     "odds": {
+      "Green Bay Phoenix": 1.92,
+      "North Dakota Fighting Hawks": 1.81
+     },
+     "seen_utc": "2026-12-17T08:29:15Z"
+    },
+    {
+     "book": "gtbets",
+     "odds": {
+      "Green Bay Phoenix": 1.95,
+      "North Dakota Fighting Hawks": 1.87
+     },
+     "seen_utc": "2026-12-17T08:29:08Z"
+    },
+    {
+     "book": "unibet_nl",
+     "odds": {
+      "Green Bay Phoenix": 1.88,
+      "North Dakota Fighting Hawks": 1.92
+     },
+     "seen_utc": "2026-12-17T08:29:16Z"
+    },
+    {
+     "book": "leovegas_se",
+     "odds": {
+      "Green Bay Phoenix": 1.85,
+      "North Dakota Fighting Hawks": 1.89
+     },
+     "seen_utc": "2026-12-17T08:29:32Z"
+    },
+    {
+     "book": "unibet_se",
+     "odds": {
+      "Green Bay Phoenix": 1.85,
+      "North Dakota Fighting Hawks": 1.89
+     },
+     "seen_utc": "2026-12-17T08:29:41Z"
+    },
+    {
+     "book": "betsson",
+     "odds": {
+      "Green Bay Phoenix": 1.92,
+      "North Dakota Fighting Hawks": 1.8
+     },
+     "seen_utc": "2026-12-17T08:29:41Z"
+    },
+    {
+     "book": "mybookieag",
+     "odds": {
+      "Green Bay Phoenix": 1.96,
+      "North Dakota Fighting Hawks": 1.85
+     },
+     "seen_utc": "2026-12-17T08:29:23Z"
+    },
+    {
+     "book": "pinnacle",
+     "odds": {
+      "Green Bay Phoenix": 1.99,
+      "North Dakota Fighting Hawks": 1.86
+     },
+     "seen_utc": "2026-12-17T08:29:40Z"
+    },
+    {
+     "book": "nordicbet",
+     "odds": {
+      "Green Bay Phoenix": 1.92,
+      "North Dakota Fighting Hawks": 1.8
+     },
+     "seen_utc": "2026-12-17T08:29:25Z"
+    },
+    {
+     "book": "williamhill",
+     "odds": {
+      "Green Bay Phoenix": 2.0,
+      "North Dakota Fighting Hawks": 1.73
+     },
+     "seen_utc": "2026-12-17T08:28:59Z"
+    }
+   ],
+   "totals 149.5": [
+    {
+     "book": "unibet_nl",
+     "odds": {
+      "Over 149.5": 1.95,
+      "Under 149.5": 1.83
+     },
+     "seen_utc": "2026-12-17T08:29:16Z"
+    }
+   ],
+   "totals 148": [
+    {
+     "book": "mybookieag",
+     "odds": {
+      "Over 148": 1.91,
+      "Under 148": 1.91
+     },
+     "seen_utc": "2026-12-17T08:29:23Z"
+    },
+    {
+     "book": "pinnacle",
+     "odds": {
+      "Over 148": 1.93,
+      "Under 148": 1.88
+     },
+     "seen_utc": "2026-12-17T08:29:40Z"
+    }
+   ]
+  }
+ },
+ {
+  "competition": "basketball_ncaab",
+  "home": "Howard Bison",
+  "away": "North Carolina A&T Aggies",
+  "kickoff_utc": "2026-12-18T01:00:00Z",
+  "markets": {
+   "totals 145.5": [
+    {
+     "book": "betonlineag",
+     "odds": {
+      "Over 145.5": 1.91,
+      "Under 145.5": 1.91
+     },
+     "seen_utc": "2026-12-17T08:29:01Z"
+    },
+    {
+     "book": "gtbets",
+     "odds": {
+      "Over 145.5": 1.92,
+      "Under 145.5": 1.92
+     },
+     "seen_utc": "2026-12-17T08:29:08Z"
+    },
+    {
+     "book": "sport888",
+     "odds": {
+      "Over 145.5": 1.85,
+      "Under 145.5": 1.85
+     },
+     "seen_utc": "2026-12-17T08:29:31Z"
+    },
+    {
+     "book": "onexbet",
+     "odds": {
+      "Over 145.5": 1.83,
+      "Under 145.5": 1.83
+     },
+     "seen_utc": "2026-12-17T08:29:15Z"
+    },
+    {
+     "book": "nordicbet",
+     "odds": {
+      "Over 145.5": 1.85,
+      "Under 145.5": 1.85
+     },
+     "seen_utc": "2026-12-17T08:29:25Z"
+    },
+    {
+     "book": "williamhill",
+     "odds": {
+      "Over 145.5": 1.85,
+      "Under 145.5": 1.85
+     },
+     "seen_utc": "2026-12-17T08:28:59Z"
+    }
+   ],
+   "h2h": [
+    {
+     "book": "gtbets",
+     "odds": {
+      "Howard Bison": 1.37,
+      "North Carolina A&T Aggies": 3.2
+     },
+     "seen_utc": "2026-12-17T08:29:08Z"
+    },
+    {
+     "book": "sport888",
+     "odds": {
+      "Howard Bison": 1.36,
+      "North Carolina A&T Aggies": 3.0
+     },
+     "seen_utc": "2026-12-17T08:29:31Z"
+    },
+    {
+     "book": "leovegas_se",
+     "odds": {
+      "Howard Bison": 1.32,
+      "North Carolina A&T Aggies": 3.35
+     },
+     "seen_utc": "2026-12-17T08:29:32Z"
+    },
+    {
+     "book": "unibet_se",
+     "odds": {
+      "Howard Bison": 1.32,
+      "North Carolina A&T Aggies": 3.35
+     },
+     "seen_utc": "2026-12-17T08:29:41Z"
+    },
+    {
+     "book": "unibet_nl",
+     "odds": {
+      "Howard Bison": 1.33,
+      "North Carolina A&T Aggies": 3.35
+     },
+     "seen_utc": "2026-12-17T08:29:16Z"
+    },
+    {
+     "book": "onexbet",
+     "odds": {
+      "Howard Bison": 1.37,
+      "North Carolina A&T Aggies": 2.99
+     },
+     "seen_utc": "2026-12-17T08:29:15Z"
+    },
+    {
+     "book": "betsson",
+     "odds": {
+      "Howard Bison": 1.35,
+      "North Carolina A&T Aggies": 3.0
+     },
+     "seen_utc": "2026-12-17T08:29:41Z"
+    },
+    {
+     "book": "nordicbet",
+     "odds": {
+      "Howard Bison": 1.35,
+      "North Carolina A&T Aggies": 3.0
+     },
+     "seen_utc": "2026-12-17T08:29:25Z"
+    },
+    {
+     "book": "williamhill",
+     "odds": {
+      "Howard Bison": 1.36,
+      "North Carolina A&T Aggies": 3.0
+     },
+     "seen_utc": "2026-12-17T08:28:59Z"
+    }
+   ],
+   "totals 146.5": [
+    {
+     "book": "unibet_nl",
+     "odds": {
+      "Over 146.5": 1.97,
+      "Under 146.5": 1.83
+     },
+     "seen_utc": "2026-12-17T08:29:16Z"
+    }
+   ]
+  }
+ },
+ {
+  "competition": "basketball_ncaab",
+  "home": "Houston Christian Huskies",
+  "away": "Nicholls St Colonels",
+  "kickoff_utc": "2026-12-18T01:30:00Z",
+  "markets": {
+   "totals 143": [
+    {
+     "book": "betonlineag",
+     "odds": {
+      "Over 143": 1.87,
+      "Under 143": 1.95
+     },
+     "seen_utc": "2026-12-17T08:29:01Z"
+    }
+   ],
+   "h2h": [
+    {
+     "book": "gtbets",
+     "odds": {
+      "Houston Christian Huskies": 1.21,
+      "Nicholls St Colonels": 4.6
+     },
+     "seen_utc": "2026-12-17T08:29:08Z"
+    },
+    {
+     "book": "sport888",
+     "odds": {
+      "Houston Christian Huskies": 1.22,
+      "Nicholls St Colonels": 4.0
+     },
+     "seen_utc": "2026-12-17T08:29:31Z"
+    },
+    {
+     "book": "unibet_nl",
+     "odds": {
+      "Houston Christian Huskies": 1.2,
+      "Nicholls St Colonels": 4.6
+     },
+     "seen_utc": "2026-12-17T08:29:16Z"
+    },
+    {
+     "book": "unibet_se",
+     "odds": {
+      "Houston Christian Huskies": 1.18,
+      "Nicholls St Colonels": 4.5
+     },
+     "seen_utc": "2026-12-17T08:29:41Z"
+    },
+    {
+     "book": "leovegas_se",
+     "odds": {
+      "Houston Christian Huskies": 1.18,
+      "Nicholls St Colonels": 4.5
+     },
+     "seen_utc": "2026-12-17T08:29:32Z"
+    },
+    {
+     "book": "onexbet",
+     "odds": {
+      "Houston Christian Huskies": 1.21,
+      "Nicholls St Colonels": 4.27
+     },
+     "seen_utc": "2026-12-17T08:29:15Z"
+    },
+    {
+     "book": "betsson",
+     "odds": {
+      "Houston Christian Huskies": 1.2,
+      "Nicholls St Colonels": 4.1
+     },
+     "seen_utc": "2026-12-17T08:29:41Z"
+    },
+    {
+     "book": "nordicbet",
+     "odds": {
+      "Houston Christian Huskies": 1.2,
+      "Nicholls St Colonels": 4.1
+     },
+     "seen_utc": "2026-12-17T08:29:25Z"
+    },
+    {
+     "book": "williamhill",
+     "odds": {
+      "Houston Christian Huskies": 1.22,
+      "Nicholls St Colonels": 4.0
+     },
+     "seen_utc": "2026-12-17T08:28:59Z"
+    }
+   ],
+   "totals 143.5": [
+    {
+     "book": "gtbets",
+     "odds": {
+      "Over 143.5": 1.88,
+      "Under 143.5": 1.96
+     },
+     "seen_utc": "2026-12-17T08:29:08Z"
+    },
+    {
+     "book": "unibet_nl",
+     "odds": {
+      "Over 143.5": 1.88,
+      "Under 143.5": 1.92
+     },
+     "seen_utc": "2026-12-17T08:29:16Z"
+    }
+   ],
+   "totals 144.5": [
+    {
+     "book": "sport888",
+     "odds": {
+      "Over 144.5": 1.85,
+      "Under 144.5": 1.85
+     },
+     "seen_utc": "2026-12-17T08:29:31Z"
+    },
+    {
+     "book": "onexbet",
+     "odds": {
+      "Over 144.5": 1.83,
+      "Under 144.5": 1.83
+     },
+     "seen_utc": "2026-12-17T08:29:15Z"
+    },
+    {
+     "book": "nordicbet",
+     "odds": {
+      "Over 144.5": 1.88,
+      "Under 144.5": 1.82
+     },
+     "seen_utc": "2026-12-17T08:29:25Z"
+    },
+    {
+     "book": "williamhill",
+     "odds": {
+      "Over 144.5": 1.85,
+      "Under 144.5": 1.85
+     },
+     "seen_utc": "2026-12-17T08:28:59Z"
+    }
+   ]
+  }
+ },
+ {
+  "competition": "basketball_ncaab",
+  "home": "Iowa Hawkeyes",
+  "away": "Bethune-Cookman Wildcats",
+  "kickoff_utc": "2026-12-18T02:00:00Z",
+  "markets": {
+   "totals 141": [
+    {
+     "book": "betonlineag",
+     "odds": {
+      "Over 141": 1.95,
+      "Under 141": 1.87
+     },
+     "seen_utc": "2026-12-17T08:29:01Z"
+    }
+   ],
+   "h2h": [
+    {
+     "book": "gtbets",
+     "odds": {
+      "Bethune-Cookman Wildcats": 26.0,
+      "Iowa Hawkeyes": 1.01
+     },
+     "seen_utc": "2026-12-17T08:29:08Z"
+    },
+    {
+     "book": "sport888",
+     "odds": {
+      "Bethune-Cookman Wildcats": 29.0,
+      "Iowa Hawkeyes": 1.0
+     },
+     "seen_utc": "2026-12-17T08:29:31Z"
+    },
+    {
+     "book": "onexbet",
+     "odds": {
+      "Bethune-Cookman Wildcats": 41.0,
+      "Iowa Hawkeyes": 1.0
+     },
+     "seen_utc": "2026-12-17T08:29:15Z"
+    },
+    {
+     "book": "betsson",
+     "odds": {
+      "Bethune-Cookman Wildcats": 13.5,
+      "Iowa Hawkeyes": 1.0
+     },
+     "seen_utc": "2026-12-17T08:29:41Z"
+    },
+    {
+     "book": "nordicbet",
+     "odds": {
+      "Bethune-Cookman Wildcats": 13.5,
+      "Iowa Hawkeyes": 1.0
+     },
+     "seen_utc": "2026-12-17T08:29:25Z"
+    },
+    {
+     "book": "williamhill",
+     "odds": {
+      "Bethune-Cookman Wildcats": 29.0,
+      "Iowa Hawkeyes": 1.0
+     },
+     "seen_utc": "2026-12-17T08:28:59Z"
+    }
+   ],
+   "totals 140.5": [
+    {
+     "book": "gtbets",
+     "odds": {
+      "Over 140.5": 1.92,
+      "Under 140.5": 1.92
+     },
+     "seen_utc": "2026-12-17T08:29:08Z"
+    },
+    {
+     "book": "sport888",
+     "odds": {
+      "Over 140.5": 1.85,
+      "Under 140.5": 1.85
+     },
+     "seen_utc": "2026-12-17T08:29:31Z"
+    },
+    {
+     "book": "unibet_nl",
+     "odds": {
+      "Over 140.5": 1.87,
+      "Under 140.5": 1.93
+     },
+     "seen_utc": "2026-12-17T08:29:16Z"
+    },
+    {
+     "book": "onexbet",
+     "odds": {
+      "Over 140.5": 1.8,
+      "Under 140.5": 1.83
+     },
+     "seen_utc": "2026-12-17T08:29:15Z"
+    },
+    {
+     "book": "nordicbet",
+     "odds": {
+      "Over 140.5": 1.85,
+      "Under 140.5": 1.85
+     },
+     "seen_utc": "2026-12-17T08:29:25Z"
+    },
+    {
+     "book": "williamhill",
+     "odds": {
+      "Over 140.5": 1.85,
+      "Under 140.5": 1.85
+     },
+     "seen_utc": "2026-12-17T08:28:59Z"
+    }
+   ]
+  }
+ },
+ {
+  "competition": "basketball_ncaab",
+  "home": "UC Davis Aggies",
+  "away": "Idaho State Bengals",
+  "kickoff_utc": "2026-12-18T02:00:00Z",
+  "markets": {
+   "h2h": [
+    {
+     "book": "betonlineag",
+     "odds": {
+      "Idaho State Bengals": 2.82,
+      "UC Davis Aggies": 1.47
+     },
+     "seen_utc": "2026-12-17T08:29:01Z"
+    },
+    {
+     "book": "sport888",
+     "odds": {
+      "Idaho State Bengals": 2.75,
+      "UC Davis Aggies": 1.4
+     },
+     "seen_utc": "2026-12-17T08:29:31Z"
+    },
+    {
+     "book": "onexbet",
+     "odds": {
+      "Idaho State Bengals": 2.62,
+      "UC Davis Aggies": 1.45
+     },
+     "seen_utc": "2026-12-17T08:29:15Z"
+    },
+    {
+     "book": "gtbets",
+     "odds": {
+      "Idaho State Bengals": 2.8,
+      "UC Davis Aggies": 1.45
+     },
+     "seen_utc": "2026-12-17T08:29:08Z"
+    },
+    {
+     "book": "unibet_nl",
+     "odds": {
+      "Idaho State Bengals": 2.88,
+      "UC Davis Aggies": 1.42
+     },
+     "seen_utc": "2026-12-17T08:29:16Z"
+    },
+    {
+     "book": "unibet_se",
+     "odds": {
+      "Idaho State Bengals": 2.85,
+      "UC Davis Aggies": 1.4
+     },
+     "seen_utc": "2026-12-17T08:29:41Z"
+    },
+    {
+     "book": "leovegas_se",
+     "odds": {
+      "Idaho State Bengals": 2.85,
+      "UC Davis Aggies": 1.4
+     },
+     "seen_utc": "2026-12-17T08:29:32Z"
+    },
+    {
+     "book": "betsson",
+     "odds": {
+      "Idaho State Bengals": 2.7,
+      "UC Davis Aggies": 1.42
+     },
+     "seen_utc": "2026-12-17T08:29:41Z"
+    },
+    {
+     "book": "mybookieag",
+     "odds": {
+      "Idaho State Bengals": 2.78,
+      "UC Davis Aggies": 1.45
+     },
+     "seen_utc": "2026-12-17T08:29:23Z"
+    },
+    {
+     "book": "pinnacle",
+     "odds": {
+      "Idaho State Bengals": 2.85,
+      "UC Davis Aggies": 1.45
+     },
+     "seen_utc": "2026-12-17T08:29:40Z"
+    },
+    {
+     "book": "nordicbet",
+     "odds": {
+      "Idaho State Bengals": 2.7,
+      "UC Davis Aggies": 1.42
+     },
+     "seen_utc": "2026-12-17T08:29:25Z"
+    },
+    {
+     "book": "williamhill",
+     "odds": {
+      "Idaho State Bengals": 2.75,
+      "UC Davis Aggies": 1.4
+     },
+     "seen_utc": "2026-12-17T08:28:59Z"
+    }
+   ],
+   "totals 146": [
+    {
+     "book": "betonlineag",
+     "odds": {
+      "Over 146": 1.95,
+      "Under 146": 1.87
+     },
+     "seen_utc": "2026-12-17T08:29:01Z"
+    },
+    {
+     "book": "pinnacle",
+     "odds": {
+      "Over 146": 1.86,
+      "Under 146": 1.96
+     },
+     "seen_utc": "2026-12-17T08:29:40Z"
+    }
+   ],
+   "totals 146.5": [
+    {
+     "book": "sport888",
+     "odds": {
+      "Over 146.5": 1.85,
+      "Under 146.5": 1.85
+     },
+     "seen_utc": "2026-12-17T08:29:31Z"
+    },
+    {
+     "book": "gtbets",
+     "odds": {
+      "Over 146.5": 1.92,
+      "Under 146.5": 1.92
+     },
+     "seen_utc": "2026-12-17T08:29:08Z"
+    },
+    {
+     "book": "unibet_nl",
+     "odds": {
+      "Over 146.5": 1.92,
+      "Under 146.5": 1.88
+     },
+     "seen_utc": "2026-12-17T08:29:16Z"
+    },
+    {
+     "book": "mybookieag",
+     "odds": {
+      "Over 146.5": 1.91,
+      "Under 146.5": 1.91
+     },
+     "seen_utc": "2026-12-17T08:29:23Z"
+    },
+    {
+     "book": "nordicbet",
+     "odds": {
+      "Over 146.5": 1.88,
+      "Under 146.5": 1.82
+     },
+     "seen_utc": "2026-12-17T08:29:25Z"
+    },
+    {
+     "book": "williamhill",
+     "odds": {
+      "Over 146.5": 1.85,
+      "Under 146.5": 1.85
+     },
+     "seen_utc": "2026-12-17T08:28:59Z"
+    }
+   ],
+   "totals 145.5": [
+    {
+     "book": "onexbet",
+     "odds": {
+      "Over 145.5": 1.8,
+      "Under 145.5": 1.83
+     },
+     "seen_utc": "2026-12-17T08:29:15Z"
+    }
+   ]
+  }
+ },
+ {
+  "competition": "basketball_ncaab",
+  "home": "Oklahoma Sooners",
+  "away": "Jackson St Tigers",
+  "kickoff_utc": "2026-12-18T02:00:00Z",
+  "markets": {
+   "totals 144.5": [
+    {
+     "book": "betonlineag",
+     "odds": {
+      "Over 144.5": 1.91,
+      "Under 144.5": 1.91
+     },
+     "seen_utc": "2026-12-17T08:29:01Z"
+    },
+    {
+     "book": "gtbets",
+     "odds": {
+      "Over 144.5": 1.92,
+      "Under 144.5": 1.92
+     },
+     "seen_utc": "2026-12-17T08:29:08Z"
+    },
+    {
+     "book": "sport888",
+     "odds": {
+      "Over 144.5": 1.85,
+      "Under 144.5": 1.85
+     },
+     "seen_utc": "2026-12-17T08:29:31Z"
+    },
+    {
+     "book": "onexbet",
+     "odds": {
+      "Over 144.5": 1.83,
+      "Under 144.5": 1.83
+     },
+     "seen_utc": "2026-12-17T08:29:15Z"
+    },
+    {
+     "book": "nordicbet",
+     "odds": {
+      "Over 144.5": 1.85,
+      "Under 144.5": 1.85
+     },
+     "seen_utc": "2026-12-17T08:29:25Z"
+    },
+    {
+     "book": "williamhill",
+     "odds": {
+      "Over 144.5": 1.85,
+      "Under 144.5": 1.85
+     },
+     "seen_utc": "2026-12-17T08:28:59Z"
+    }
+   ],
+   "h2h": [
+    {
+     "book": "gtbets",
+     "odds": {
+      "Jackson St Tigers": 26.0,
+      "Oklahoma Sooners": 1.01
+     },
+     "seen_utc": "2026-12-17T08:29:08Z"
+    },
+    {
+     "book": "sport888",
+     "odds": {
+      "Jackson St Tigers": 29.0,
+      "Oklahoma Sooners": 1.0
+     },
+     "seen_utc": "2026-12-17T08:29:31Z"
+    },
+    {
+     "book": "onexbet",
+     "odds": {
+      "Jackson St Tigers": 41.0,
+      "Oklahoma Sooners": 1.0
+     },
+     "seen_utc": "2026-12-17T08:29:15Z"
+    },
+    {
+     "book": "betsson",
+     "odds": {
+      "Jackson St Tigers": 13.5,
+      "Oklahoma Sooners": 1.0
+     },
+     "seen_utc": "2026-12-17T08:29:41Z"
+    },
+    {
+     "book": "nordicbet",
+     "odds": {
+      "Jackson St Tigers": 13.5,
+      "Oklahoma Sooners": 1.0
+     },
+     "seen_utc": "2026-12-17T08:29:25Z"
+    },
+    {
+     "book": "williamhill",
+     "odds": {
+      "Jackson St Tigers": 29.0,
+      "Oklahoma Sooners": 1.0
+     },
+     "seen_utc": "2026-12-17T08:28:59Z"
+    }
+   ],
+   "totals 145.5": [
+    {
+     "book": "unibet_nl",
+     "odds": {
+      "Over 145.5": 1.92,
+      "Under 145.5": 1.88
+     },
+     "seen_utc": "2026-12-17T08:29:16Z"
+    }
+   ]
+  }
+ },
+ {
+  "competition": "basketball_ncaab",
+  "home": "Oregon St Beavers",
+  "away": "Cleveland St Vikings",
+  "kickoff_utc": "2026-12-18T02:30:00Z",
+  "markets": {
+   "h2h": [
+    {
+     "book": "betonlineag",
+     "odds": {
+      "Cleveland St Vikings": 17.42,
+      "Oregon St Beavers": 1.01
+     },
+     "seen_utc": "2026-12-17T08:29:01Z"
+    },
+    {
+     "book": "sport888",
+     "odds": {
+      "Cleveland St Vikings": 17.0,
+      "Oregon St Beavers": 1.01
+     },
+     "seen_utc": "2026-12-17T08:29:31Z"
+    },
+    {
+     "book": "onexbet",
+     "odds": {
+      "Cleveland St Vikings": 21.0,
+      "Oregon St Beavers": 1.0
+     },
+     "seen_utc": "2026-12-17T08:29:15Z"
+    },
+    {
+     "book": "gtbets",
+     "odds": {
+      "Cleveland St Vikings": 20.0,
+      "Oregon St Beavers": 1.01
+     },
+     "seen_utc": "2026-12-17T08:29:08Z"
+    },
+    {
+     "book": "betsson",
+     "odds": {
+      "Cleveland St Vikings": 12.0,
+      "Oregon St Beavers": 1.01
+     },
+     "seen_utc": "2026-12-17T08:29:41Z"
+    },
+    {
+     "book": "nordicbet",
+     "odds": {
+      "Cleveland St Vikings": 12.0,
+      "Oregon St Beavers": 1.01
+     },
+     "seen_utc": "2026-12-17T08:29:25Z"
+    },
+    {
+     "book": "williamhill",
+     "odds": {
+      "Cleveland St Vikings": 17.0,
+      "Oregon St Beavers": 1.01
+     },
+     "seen_utc": "2026-12-17T08:28:59Z"
+    }
+   ],
+   "totals 158": [
+    {
+     "book": "betonlineag",
+     "odds": {
+      "Over 158": 1.91,
+      "Under 158": 1.91
+     },
+     "seen_utc": "2026-12-17T08:29:01Z"
+    },
+    {
+     "book": "gtbets",
+     "odds": {
+      "Over 158": 1.92,
+      "Under 158": 1.92
+     },
+     "seen_utc": "2026-12-17T08:29:08Z"
+    }
+   ],
+   "totals 158.5": [
+    {
+     "book": "sport888",
+     "odds": {
+      "Over 158.5": 1.91,
+      "Under 158.5": 1.8
+     },
+     "seen_utc": "2026-12-17T08:29:31Z"
+    },
+    {
+     "book": "onexbet",
+     "odds": {
+      "Over 158.5": 1.83,
+      "Under 158.5": 1.8
+     },
+     "seen_utc": "2026-12-17T08:29:15Z"
+    },
+    {
+     "book": "pinnacle",
+     "odds": {
+      "Over 158.5": 1.93,
+      "Under 158.5": 1.88
+     },
+     "seen_utc": "2026-12-17T08:29:40Z"
+    },
+    {
+     "book": "williamhill",
+     "odds": {
+      "Over 158.5": 1.91,
+      "Under 158.5": 1.8
+     },
+     "seen_utc": "2026-12-17T08:28:59Z"
+    }
+   ],
+   "totals 156.5": [
+    {
+     "book": "unibet_nl",
+     "odds": {
+      "Over 156.5": 1.92,
+      "Under 156.5": 1.88
+     },
+     "seen_utc": "2026-12-17T08:29:16Z"
+    }
+   ],
+   "totals 157.5": [
+    {
+     "book": "nordicbet",
+     "odds": {
+      "Over 157.5": 1.82,
+      "Under 157.5": 1.88
+     },
+     "seen_utc": "2026-12-17T08:29:25Z"
+    }
+   ]
+  }
+ },
+ {
+  "competition": "icehockey_nhl",
+  "home": "Tampa Bay Lightning",
+  "away": "Calgary Flames",
+  "kickoff_utc": "2026-12-18T00:00:00Z",
+  "markets": {
+   "h2h regulation": [
+    {
+     "book": "marathonbet",
+     "odds": {
+      "Calgary Flames": 3.98,
+      "Tampa Bay Lightning": 1.73,
+      "Draw": 4.5
+     },
+     "seen_utc": "2026-12-17T08:29:41Z"
+    },
+    {
+     "book": "unibet_fr",
+     "odds": {
+      "Calgary Flames": 3.7,
+      "Tampa Bay Lightning": 1.67,
+      "Draw": 4.15
+     },
+     "seen_utc": "2026-12-17T08:29:32Z"
+    },
+    {
+     "book": "codere_it",
+     "odds": {
+      "Calgary Flames": 3.8,
+      "Tampa Bay Lightning": 1.69,
+      "Draw": 4.2
+     },
+     "seen_utc": "2026-12-17T08:29:32Z"
+    },
+    {
+     "book": "unibet_nl",
+     "odds": {
+      "Calgary Flames": 4.0,
+      "Tampa Bay Lightning": 1.7,
+      "Draw": 4.7
+     },
+     "seen_utc": "2026-12-17T08:29:00Z"
+    },
+    {
+     "book": "unibet_se",
+     "odds": {
+      "Calgary Flames": 4.1,
+      "Tampa Bay Lightning": 1.74,
+      "Draw": 4.75
+     },
+     "seen_utc": "2026-12-17T08:29:15Z"
+    },
+    {
+     "book": "onexbet",
+     "odds": {
+      "Calgary Flames": 4.06,
+      "Tampa Bay Lightning": 1.76,
+      "Draw": 4.59
+     },
+     "seen_utc": "2026-12-17T08:29:32Z"
+    },
+    {
+     "book": "leovegas_se",
+     "odds": {
+      "Calgary Flames": 4.1,
+      "Tampa Bay Lightning": 1.74,
+      "Draw": 4.75
+     },
+     "seen_utc": "2026-12-17T08:28:53Z"
+    },
+    {
+     "book": "tipico_de",
+     "odds": {
+      "Calgary Flames": 3.9,
+      "Tampa Bay Lightning": 1.7,
+      "Draw": 4.5
+     },
+     "seen_utc": "2026-12-17T08:29:41Z"
+    },
+    {
+     "book": "betclic_fr",
+     "odds": {
+      "Calgary Flames": 3.75,
+      "Tampa Bay Lightning": 1.7,
+      "Draw": 4.25
+     },
+     "seen_utc": "2026-12-17T08:23:04Z"
+    },
+    {
+     "book": "winamax_fr",
+     "odds": {
+      "Calgary Flames": 3.55,
+      "Tampa Bay Lightning": 1.62,
+      "Draw": 4.1
+     },
+     "seen_utc": "2026-12-17T08:29:42Z"
+    },
+    {
+     "book": "winamax_de",
+     "odds": {
+      "Calgary Flames": 3.75,
+      "Tampa Bay Lightning": 1.68,
+      "Draw": 4.4
+     },
+     "seen_utc": "2026-12-17T08:28:55Z"
+    },
+    {
+     "book": "coolbet",
+     "odds": {
+      "Calgary Flames": 4.05,
+      "Tampa Bay Lightning": 1.73,
+      "Draw": 4.5
+     },
+     "seen_utc": "2026-12-17T08:28:56Z"
+    }
+   ],
+   "h2h": [
+    {
+     "book": "nordicbet",
+     "odds": {
+      "Calgary Flames": 2.87,
+      "Tampa Bay Lightning": 1.42
+     },
+     "seen_utc": "2026-12-17T08:29:08Z"
+    },
+    {
+     "book": "betsson",
+     "odds": {
+      "Calgary Flames": 2.87,
+      "Tampa Bay Lightning": 1.42
+     },
+     "seen_utc": "2026-12-17T08:28:53Z"
+    },
+    {
+     "book": "sport888",
+     "odds": {
+      "Calgary Flames": 2.75,
+      "Tampa Bay Lightning": 1.44
+     },
+     "seen_utc": "2026-12-17T08:29:08Z"
+    },
+    {
+     "book": "williamhill",
+     "odds": {
+      "Calgary Flames": 2.75,
+      "Tampa Bay Lightning": 1.44
+     },
+     "seen_utc": "2026-12-17T08:29:32Z"
+    },
+    {
+     "book": "gtbets",
+     "odds": {
+      "Calgary Flames": 3.0,
+      "Tampa Bay Lightning": 1.4
+     },
+     "seen_utc": "2026-12-17T08:29:16Z"
+    },
+    {
+     "book": "matchbook",
+     "odds": {
+      "Calgary Flames": 3.1,
+      "Tampa Bay Lightning": 1.45
+     },
+     "seen_utc": "2026-12-17T08:29:40Z"
+    },
+    {
+     "book": "mybookieag",
+     "odds": {
+      "Calgary Flames": 2.88,
+      "Tampa Bay Lightning": 1.42
+     },
+     "seen_utc": "2026-12-17T08:28:47Z"
+    },
+    {
+     "book": "pinnacle",
+     "odds": {
+      "Calgary Flames": 3.06,
+      "Tampa Bay Lightning": 1.43
+     },
+     "seen_utc": "2026-12-17T08:29:40Z"
+    },
+    {
+     "book": "betonlineag",
+     "odds": {
+      "Calgary Flames": 3.04,
+      "Tampa Bay Lightning": 1.43
+     },
+     "seen_utc": "2026-12-17T08:29:53Z"
+    },
+    {
+     "book": "everygame",
+     "odds": {
+      "Calgary Flames": 2.95,
+      "Tampa Bay Lightning": 1.43
+     },
+     "seen_utc": "2026-12-17T08:28:54Z"
+    },
+    {
+     "book": "betanysports",
+     "odds": {
+      "Calgary Flames": 3.0,
+      "Tampa Bay Lightning": 1.42
+     },
+     "seen_utc": "2026-12-17T08:29:00Z"
+    }
+   ],
+   "totals 5.5 regulation": [
+    {
+     "book": "marathonbet",
+     "odds": {
+      "Over 5.5": 1.69,
+      "Under 5.5": 2.18
+     },
+     "seen_utc": "2026-12-17T08:29:41Z"
+    },
+    {
+     "book": "unibet_nl",
+     "odds": {
+      "Over 5.5": 1.73,
+      "Under 5.5": 2.1
+     },
+     "seen_utc": "2026-12-17T08:29:00Z"
+    },
+    {
+     "book": "unibet_se",
+     "odds": {
+      "Over 5.5": 1.75,
+      "Under 5.5": 2.1
+     },
+     "seen_utc": "2026-12-17T08:29:15Z"
+    },
+    {
+     "book": "onexbet",
+     "odds": {
+      "Over 5.5": 1.75,
+      "Under 5.5": 2.17
+     },
+     "seen_utc": "2026-12-17T08:29:32Z"
+    },
+    {
+     "book": "leovegas_se",
+     "odds": {
+      "Over 5.5": 1.75,
+      "Under 5.5": 2.1
+     },
+     "seen_utc": "2026-12-17T08:28:53Z"
+    },
+    {
+     "book": "tipico_de",
+     "odds": {
+      "Over 5.5": 1.55,
+      "Under 5.5": 2.25
+     },
+     "seen_utc": "2026-12-17T08:29:41Z"
+    },
+    {
+     "book": "coolbet",
+     "odds": {
+      "Over 5.5": 1.73,
+      "Under 5.5": 2.12
+     },
+     "seen_utc": "2026-12-17T08:28:56Z"
+    }
+   ],
+   "totals 6.5": [
+    {
+     "book": "sport888",
+     "odds": {
+      "Over 6.5": 2.1,
+      "Under 6.5": 1.73
+     },
+     "seen_utc": "2026-12-17T08:29:08Z"
+    },
+    {
+     "book": "williamhill",
+     "odds": {
+      "Over 6.5": 2.1,
+      "Under 6.5": 1.73
+     },
+     "seen_utc": "2026-12-17T08:29:32Z"
+    },
+    {
+     "book": "gtbets",
+     "odds": {
+      "Over 6.5": 2.1,
+      "Under 6.5": 1.77
+     },
+     "seen_utc": "2026-12-17T08:29:16Z"
+    },
+    {
+     "book": "matchbook",
+     "odds": {
+      "Over 6.5": 2.02,
+      "Under 6.5": 1.68
+     },
+     "seen_utc": "2026-12-17T08:29:40Z"
+    },
+    {
+     "book": "betonlineag",
+     "odds": {
+      "Over 6.5": 2.12,
+      "Under 6.5": 1.78
+     },
+     "seen_utc": "2026-12-17T08:29:53Z"
+    },
+    {
+     "book": "everygame",
+     "odds": {
+      "Over 6.5": 2.05,
+      "Under 6.5": 1.8
+     },
+     "seen_utc": "2026-12-17T08:28:54Z"
+    }
+   ],
+   "totals 6": [
+    {
+     "book": "mybookieag",
+     "odds": {
+      "Over 6": 1.84,
+      "Under 6": 1.97
+     },
+     "seen_utc": "2026-12-17T08:28:47Z"
+    },
+    {
+     "book": "pinnacle",
+     "odds": {
+      "Over 6": 1.88,
+      "Under 6": 1.99
+     },
+     "seen_utc": "2026-12-17T08:29:40Z"
+    },
+    {
+     "book": "betanysports",
+     "odds": {
+      "Over 6": 1.85,
+      "Under 6": 1.97
+     },
+     "seen_utc": "2026-12-17T08:29:00Z"
+    }
+   ]
+  }
+ },
+ {
+  "competition": "icehockey_nhl",
+  "home": "Boston Bruins",
+  "away": "St Louis Blues",
+  "kickoff_utc": "2026-12-18T00:10:00Z",
+  "markets": {
+   "h2h": [
+    {
+     "book": "betsson",
+     "odds": {
+      "Boston Bruins": 1.76,
+      "St Louis Blues": 2.07
+     },
+     "seen_utc": "2026-12-17T08:28:53Z"
+    },
+    {
+     "book": "nordicbet",
+     "odds": {
+      "Boston Bruins": 1.76,
+      "St Louis Blues": 2.07
+     },
+     "seen_utc": "2026-12-17T08:29:08Z"
+    },
+    {
+     "book": "sport888",
+     "odds": {
+      "Boston Bruins": 1.73,
+      "St Louis Blues": 2.1
+     },
+     "seen_utc": "2026-12-17T08:29:08Z"
+    },
+    {
+     "book": "williamhill",
+     "odds": {
+      "Boston Bruins": 1.73,
+      "St Louis Blues": 2.1
+     },
+     "seen_utc": "2026-12-17T08:29:32Z"
+    },
+    {
+     "book": "betonlineag",
+     "odds": {
+      "Boston Bruins": 1.78,
+      "St Louis Blues": 2.14
+     },
+     "seen_utc": "2026-12-17T08:29:53Z"
+    },
+    {
+     "book": "gtbets",
+     "odds": {
+      "Boston Bruins": 1.77,
+      "St Louis Blues": 2.1
+     },
+     "seen_utc": "2026-12-17T08:29:16Z"
+    },
+    {
+     "book": "pinnacle",
+     "odds": {
+      "Boston Bruins": 1.81,
+      "St Louis Blues": 2.12
+     },
+     "seen_utc": "2026-12-17T08:29:40Z"
+    },
+    {
+     "book": "matchbook",
+     "odds": {
+      "Boston Bruins": 1.84,
+      "St Louis Blues": 2.12
+     },
+     "seen_utc": "2026-12-17T08:29:40Z"
+    },
+    {
+     "book": "mybookieag",
+     "odds": {
+      "Boston Bruins": 1.77,
+      "St Louis Blues": 2.06
+     },
+     "seen_utc": "2026-12-17T08:28:47Z"
+    },
+    {
+     "book": "betanysports",
+     "odds": {
+      "Boston Bruins": 1.74,
+      "St Louis Blues": 2.15
+     },
+     "seen_utc": "2026-12-17T08:29:00Z"
+    },
+    {
+     "book": "everygame",
+     "odds": {
+      "Boston Bruins": 1.77,
+      "St Louis Blues": 2.1
+     },
+     "seen_utc": "2026-12-17T08:28:54Z"
+    }
+   ],
+   "h2h regulation": [
+    {
+     "book": "onexbet",
+     "odds": {
+      "Boston Bruins": 2.29,
+      "St Louis Blues": 2.75,
+      "Draw": 4.33
+     },
+     "seen_utc": "2026-12-17T08:29:32Z"
+    },
+    {
+     "book": "marathonbet",
+     "odds": {
+      "Boston Bruins": 2.24,
+      "St Louis Blues": 2.7,
+      "Draw": 4.25
+     },
+     "seen_utc": "2026-12-17T08:29:41Z"
+    },
+    {
+     "book": "betclic_fr",
+     "odds": {
+      "Boston Bruins": 2.18,
+      "St Louis Blues": 2.62,
+      "Draw": 3.95
+     },
+     "seen_utc": "2026-12-17T08:23:04Z"
+    },
+    {
+     "book": "unibet_fr",
+     "odds": {
+      "Boston Bruins": 2.15,
+      "St Louis Blues": 2.6,
+      "Draw": 3.9
+     },
+     "seen_utc": "2026-12-17T08:29:32Z"
+    },
+    {
+     "book": "codere_it",
+     "odds": {
+      "Boston Bruins": 2.19,
+      "St Louis Blues": 2.6,
+      "Draw": 3.95
+     },
+     "seen_utc": "2026-12-17T08:29:32Z"
+    },
+    {
+     "book": "unibet_nl",
+     "odds": {
+      "Boston Bruins": 2.2,
+      "St Louis Blues": 2.75,
+      "Draw": 4.25
+     },
+     "seen_utc": "2026-12-17T08:29:00Z"
+    },
+    {
+     "book": "unibet_se",
+     "odds": {
+      "Boston Bruins": 2.23,
+      "St Louis Blues": 2.8,
+      "Draw": 4.35
+     },
+     "seen_utc": "2026-12-17T08:29:15Z"
+    },
+    {
+     "book": "leovegas_se",
+     "odds": {
+      "Boston Bruins": 2.23,
+      "St Louis Blues": 2.8,
+      "Draw": 4.35
+     },
+     "seen_utc": "2026-12-17T08:28:53Z"
+    },
+    {
+     "book": "tipico_de",
+     "odds": {
+      "Boston Bruins": 2.2,
+      "St Louis Blues": 2.75,
+      "Draw": 4.0
+     },
+     "seen_utc": "2026-12-17T08:29:41Z"
+    },
+    {
+     "book": "winamax_fr",
+     "odds": {
+      "Boston Bruins": 2.1,
+      "St Louis Blues": 2.5,
+      "Draw": 3.9
+     },
+     "seen_utc": "2026-12-17T08:29:42Z"
+    },
+    {
+     "book": "winamax_de",
+     "odds": {
+      "Boston Bruins": 2.15,
+      "St Louis Blues": 2.6,
+      "Draw": 4.1
+     },
+     "seen_utc": "2026-12-17T08:28:55Z"
+    },
+    {
+     "book": "coolbet",
+     "odds": {
+      "Boston Bruins": 2.26,
+      "St Louis Blues": 2.74,
+      "Draw": 4.2
+     },
+     "seen_utc": "2026-12-17T08:28:56Z"
+    }
+   ],
+   "totals 5.5 regulation": [
+    {
+     "book": "onexbet",
+     "odds": {
+      "Over 5.5": 1.7,
+      "Under 5.5": 2.26
+     },
+     "seen_utc": "2026-12-17T08:29:32Z"
+    },
+    {
+     "book": "marathonbet",
+     "odds": {
+      "Over 5.5": 1.64,
+      "Under 5.5": 2.27
+     },
+     "seen_utc": "2026-12-17T08:29:41Z"
+    },
+    {
+     "book": "tipico_de",
+     "odds": {
+      "Over 5.5": 1.55,
+      "Under 5.5": 2.25
+     },
+     "seen_utc": "2026-12-17T08:29:41Z"
+    },
+    {
+     "book": "coolbet",
+     "odds": {
+      "Over 5.5": 1.64,
+      "Under 5.5": 2.28
+     },
+     "seen_utc": "2026-12-17T08:28:56Z"
+    }
+   ],
+   "totals 6.5": [
+    {
+     "book": "sport888",
+     "odds": {
+      "Over 6.5": 2.0,
+      "Under 6.5": 1.8
+     },
+     "seen_utc": "2026-12-17T08:29:08Z"
+    },
+    {
+     "book": "williamhill",
+     "odds": {
+      "Over 6.5": 2.0,
+      "Under 6.5": 1.8
+     },
+     "seen_utc": "2026-12-17T08:29:32Z"
+    },
+    {
+     "book": "betonlineag",
+     "odds": {
+      "Over 6.5": 2.04,
+      "Under 6.5": 1.83
+     },
+     "seen_utc": "2026-12-17T08:29:53Z"
+    },
+    {
+     "book": "gtbets",
+     "odds": {
+      "Over 6.5": 2.0,
+      "Under 6.5": 1.83
+     },
+     "seen_utc": "2026-12-17T08:29:16Z"
+    },
+    {
+     "book": "pinnacle",
+     "odds": {
+      "Over 6.5": 2.0,
+      "Under 6.5": 1.88
+     },
+     "seen_utc": "2026-12-17T08:29:40Z"
+    },
+    {
+     "book": "matchbook",
+     "odds": {
+      "Over 6.5": 1.89,
+      "Under 6.5": 1.78
+     },
+     "seen_utc": "2026-12-17T08:29:40Z"
+    },
+    {
+     "book": "mybookieag",
+     "odds": {
+      "Over 6.5": 1.96,
+      "Under 6.5": 1.85
+     },
+     "seen_utc": "2026-12-17T08:28:47Z"
+    },
+    {
+     "book": "betanysports",
+     "odds": {
+      "Over 6.5": 2.0,
+      "Under 6.5": 1.83
+     },
+     "seen_utc": "2026-12-17T08:29:00Z"
+    },
+    {
+     "book": "everygame",
+     "odds": {
+      "Over 6.5": 2.0,
+      "Under 6.5": 1.83
+     },
+     "seen_utc": "2026-12-17T08:28:54Z"
+    }
+   ],
+   "totals 6.5 regulation": [
+    {
+     "book": "unibet_nl",
+     "odds": {
+      "Over 6.5": 2.14,
+      "Under 6.5": 1.71
+     },
+     "seen_utc": "2026-12-17T08:29:00Z"
+    },
+    {
+     "book": "unibet_se",
+     "odds": {
+      "Over 6.5": 2.15,
+      "Under 6.5": 1.72
+     },
+     "seen_utc": "2026-12-17T08:29:15Z"
+    },
+    {
+     "book": "leovegas_se",
+     "odds": {
+      "Over 6.5": 2.15,
+      "Under 6.5": 1.72
+     },
+     "seen_utc": "2026-12-17T08:28:53Z"
+    }
+   ]
+  }
+ },
+ {
+  "competition": "icehockey_nhl",
+  "home": "Columbus Blue Jackets",
+  "away": "Seattle Kraken",
+  "kickoff_utc": "2026-12-18T00:10:00Z",
+  "markets": {
+   "h2h": [
+    {
+     "book": "betsson",
+     "odds": {
+      "Columbus Blue Jackets": 1.58,
+      "Seattle Kraken": 2.39
+     },
+     "seen_utc": "2026-12-17T08:28:53Z"
+    },
+    {
+     "book": "nordicbet",
+     "odds": {
+      "Columbus Blue Jackets": 1.58,
+      "Seattle Kraken": 2.39
+     },
+     "seen_utc": "2026-12-17T08:29:08Z"
+    },
+    {
+     "book": "sport888",
+     "odds": {
+      "Columbus Blue Jackets": 1.57,
+      "Seattle Kraken": 2.38
+     },
+     "seen_utc": "2026-12-17T08:29:08Z"
+    },
+    {
+     "book": "williamhill",
+     "odds": {
+      "Columbus Blue Jackets": 1.57,
+      "Seattle Kraken": 2.38
+     },
+     "seen_utc": "2026-12-17T08:29:32Z"
+    },
+    {
+     "book": "betonlineag",
+     "odds": {
+      "Columbus Blue Jackets": 1.59,
+      "Seattle Kraken": 2.49
+     },
+     "seen_utc": "2026-12-17T08:29:53Z"
+    },
+    {
+     "book": "gtbets",
+     "odds": {
+      "Columbus Blue Jackets": 1.59,
+      "Seattle Kraken": 2.45
+     },
+     "seen_utc": "2026-12-17T08:29:16Z"
+    },
+    {
+     "book": "pinnacle",
+     "odds": {
+      "Columbus Blue Jackets": 1.57,
+      "Seattle Kraken": 2.56
+     },
+     "seen_utc": "2026-12-17T08:29:40Z"
+    },
+    {
+     "book": "matchbook",
+     "odds": {
+      "Columbus Blue Jackets": 1.61,
+      "Seattle Kraken": 2.56
+     },
+     "seen_utc": "2026-12-17T08:29:40Z"
+    },
+    {
+     "book": "mybookieag",
+     "odds": {
+      "Columbus Blue Jackets": 1.58,
+      "Seattle Kraken": 2.38
+     },
+     "seen_utc": "2026-12-17T08:28:47Z"
+    },
+    {
+     "book": "betanysports",
+     "odds": {
+      "Columbus Blue Jackets": 1.57,
+      "Seattle Kraken": 2.5
+     },
+     "seen_utc": "2026-12-17T08:29:00Z"
+    },
+    {
+     "book": "everygame",
+     "odds": {
+      "Columbus Blue Jackets": 1.59,
+      "Seattle Kraken": 2.5
+     },
+     "seen_utc": "2026-12-17T08:28:54Z"
+    }
+   ],
+   "h2h regulation": [
+    {
+     "book": "onexbet",
+     "odds": {
+      "Columbus Blue Jackets": 1.99,
+      "Seattle Kraken": 3.32,
+      "Draw": 4.39
+     },
+     "seen_utc": "2026-12-17T08:29:32Z"
+    },
+    {
+     "book": "marathonbet",
+     "odds": {
+      "Columbus Blue Jackets": 1.95,
+      "Seattle Kraken": 3.25,
+      "Draw": 4.3
+     },
+     "seen_utc": "2026-12-17T08:29:41Z"
+    },
+    {
+     "book": "betclic_fr",
+     "odds": {
+      "Columbus Blue Jackets": 1.92,
+      "Seattle Kraken": 3.1,
+      "Draw": 4.1
+     },
+     "seen_utc": "2026-12-17T08:23:04Z"
+    },
+    {
+     "book": "unibet_fr",
+     "odds": {
+      "Columbus Blue Jackets": 1.88,
+      "Seattle Kraken": 3.05,
+      "Draw": 4.0
+     },
+     "seen_utc": "2026-12-17T08:29:32Z"
+    },
+    {
+     "book": "codere_it",
+     "odds": {
+      "Columbus Blue Jackets": 1.91,
+      "Seattle Kraken": 3.1,
+      "Draw": 4.1
+     },
+     "seen_utc": "2026-12-17T08:29:32Z"
+    },
+    {
+     "book": "unibet_nl",
+     "odds": {
+      "Columbus Blue Jackets": 1.96,
+      "Seattle Kraken": 3.15,
+      "Draw": 4.4
+     },
+     "seen_utc": "2026-12-17T08:29:00Z"
+    },
+    {
+     "book": "unibet_se",
+     "odds": {
+      "Columbus Blue Jackets": 2.02,
+      "Seattle Kraken": 3.2,
+      "Draw": 4.5
+     },
+     "seen_utc": "2026-12-17T08:29:15Z"
+    },
+    {
+     "book": "leovegas_se",
+     "odds": {
+      "Columbus Blue Jackets": 2.02,
+      "Seattle Kraken": 3.2,
+      "Draw": 4.5
+     },
+     "seen_utc": "2026-12-17T08:28:53Z"
+    },
+    {
+     "book": "tipico_de",
+     "odds": {
+      "Columbus Blue Jackets": 1.9,
+      "Seattle Kraken": 3.3,
+      "Draw": 4.2
+     },
+     "seen_utc": "2026-12-17T08:29:41Z"
+    },
+    {
+     "book": "winamax_fr",
+     "odds": {
+      "Columbus Blue Jackets": 1.84,
+      "Seattle Kraken": 2.9,
+      "Draw": 4.0
+     },
+     "seen_utc": "2026-12-17T08:29:42Z"
+    },
+    {
+     "book": "winamax_de",
+     "odds": {
+      "Columbus Blue Jackets": 1.9,
+      "Seattle Kraken": 3.05,
+      "Draw": 4.2
+     },
+     "seen_utc": "2026-12-17T08:28:55Z"
+    },
+    {
+     "book": "coolbet",
+     "odds": {
+      "Columbus Blue Jackets": 1.94,
+      "Seattle Kraken": 3.25,
+      "Draw": 4.4
+     },
+     "seen_utc": "2026-12-17T08:28:56Z"
+    }
+   ],
+   "totals 5.5 regulation": [
+    {
+     "book": "onexbet",
+     "odds": {
+      "Over 5.5": 1.73,
+      "Under 5.5": 2.21
+     },
+     "seen_utc": "2026-12-17T08:29:32Z"
+    },
+    {
+     "book": "unibet_nl",
+     "odds": {
+      "Over 5.5": 1.68,
+      "Under 5.5": 2.18
+     },
+     "seen_utc": "2026-12-17T08:29:00Z"
+    },
+    {
+     "book": "unibet_se",
+     "odds": {
+      "Over 5.5": 1.7,
+      "Under 5.5": 2.18
+     },
+     "seen_utc": "2026-12-17T08:29:15Z"
+    },
+    {
+     "book": "leovegas_se",
+     "odds": {
+      "Over 5.5": 1.7,
+      "Under 5.5": 2.18
+     },
+     "seen_utc": "2026-12-17T08:28:53Z"
+    },
+    {
+     "book": "coolbet",
+     "odds": {
+      "Over 5.5": 1.66,
+      "Under 5.5": 2.24
+     },
+     "seen_utc": "2026-12-17T08:28:56Z"
+    }
+   ],
+   "totals 6.5 regulation": [
+    {
+     "book": "marathonbet",
+     "odds": {
+      "Over 6.5": 2.29,
+      "Under 6.5": 1.63
+     },
+     "seen_utc": "2026-12-17T08:29:41Z"
+    },
+    {
+     "book": "tipico_de",
+     "odds": {
+      "Over 6.5": 2.2,
+      "Under 6.5": 1.6
+     },
+     "seen_utc": "2026-12-17T08:29:41Z"
+    }
+   ],
+   "totals 6.5": [
+    {
+     "book": "sport888",
+     "odds": {
+      "Over 6.5": 2.0,
+      "Under 6.5": 1.8
+     },
+     "seen_utc": "2026-12-17T08:29:08Z"
+    },
+    {
+     "book": "williamhill",
+     "odds": {
+      "Over 6.5": 2.0,
+      "Under 6.5": 1.8
+     },
+     "seen_utc": "2026-12-17T08:29:32Z"
+    },
+    {
+     "book": "gtbets",
+     "odds": {
+      "Over 6.5": 2.0,
+      "Under 6.5": 1.83
+     },
+     "seen_utc": "2026-12-17T08:29:16Z"
+    },
+    {
+     "book": "pinnacle",
+     "odds": {
+      "Over 6.5": 2.04,
+      "Under 6.5": 1.84
+     },
+     "seen_utc": "2026-12-17T08:29:40Z"
+    },
+    {
+     "book": "matchbook",
+     "odds": {
+      "Over 6.5": 1.94,
+      "Under 6.5": 1.75
+     },
+     "seen_utc": "2026-12-17T08:29:40Z"
+    },
+    {
+     "book": "mybookieag",
+     "odds": {
+      "Over 6.5": 2.0,
+      "Under 6.5": 1.81
+     },
+     "seen_utc": "2026-12-17T08:28:47Z"
+    },
+    {
+     "book": "betanysports",
+     "odds": {
+      "Over 6.5": 2.0,
+      "Under 6.5": 1.83
+     },
+     "seen_utc": "2026-12-17T08:29:00Z"
+    }
+   ],
+   "totals 6": [
+    {
+     "book": "betonlineag",
+     "odds": {
+      "Over 6": 1.81,
+      "Under 6": 2.07
+     },
+     "seen_utc": "2026-12-17T08:29:53Z"
+    },
+    {
+     "book": "everygame",
+     "odds": {
+      "Over 6": 1.83,
+      "Under 6": 2.0
+     },
+     "seen_utc": "2026-12-17T08:28:54Z"
+    }
+   ]
+  }
+ },
+ {
+  "competition": "icehockey_nhl",
+  "home": "Washington Capitals",
+  "away": "Detroit Red Wings",
+  "kickoff_utc": "2026-12-18T00:10:00Z",
+  "markets": {
+   "h2h": [
+    {
+     "book": "betsson",
+     "odds": {
+      "Detroit Red Wings": 2.57,
+      "Washington Capitals": 1.51
+     },
+     "seen_utc": "2026-12-17T08:28:53Z"
+    },
+    {
+     "book": "nordicbet",
+     "odds": {
+      "Detroit Red Wings": 2.57,
+      "Washington Capitals": 1.51
+     },
+     "seen_utc": "2026-12-17T08:29:08Z"
+    },
+    {
+     "book": "sport888",
+     "odds": {
+      "Detroit Red Wings": 2.6,
+      "Washington Capitals": 1.5
+     },
+     "seen_utc": "2026-12-17T08:29:08Z"
+    },
+    {
+     "book": "williamhill",
+     "odds": {
+      "Detroit Red Wings": 2.6,
+      "Washington Capitals": 1.5
+     },
+     "seen_utc": "2026-12-17T08:29:32Z"
+    },
+    {
+     "book": "betonlineag",
+     "odds": {
+      "Detroit Red Wings": 2.71,
+      "Washington Capitals": 1.51
+     },
+     "seen_utc": "2026-12-17T08:29:53Z"
+    },
+    {
+     "book": "gtbets",
+     "odds": {
+      "Detroit Red Wings": 2.65,
+      "Washington Capitals": 1.51
+     },
+     "seen_utc": "2026-12-17T08:29:16Z"
+    },
+    {
+     "book": "pinnacle",
+     "odds": {
+      "Detroit Red Wings": 2.73,
+      "Washington Capitals": 1.52
+     },
+     "seen_utc": "2026-12-17T08:29:40Z"
+    },
+    {
+     "book": "matchbook",
+     "odds": {
+      "Detroit Red Wings": 2.72,
+      "Washington Capitals": 1.54
+     },
+     "seen_utc": "2026-12-17T08:29:40Z"
+    },
+    {
+     "book": "mybookieag",
+     "odds": {
+      "Detroit Red Wings": 2.56,
+      "Washington Capitals": 1.52
+     },
+     "seen_utc": "2026-12-17T08:28:47Z"
+    },
+    {
+     "book": "betanysports",
+     "odds": {
+      "Detroit Red Wings": 2.7,
+      "Washington Capitals": 1.5
+     },
+     "seen_utc": "2026-12-17T08:29:00Z"
+    },
+    {
+     "book": "everygame",
+     "odds": {
+      "Detroit Red Wings": 2.65,
+      "Washington Capitals": 1.53
+     },
+     "seen_utc": "2026-12-17T08:28:54Z"
+    }
+   ],
+   "h2h regulation": [
+    {
+     "book": "onexbet",
+     "odds": {
+      "Detroit Red Wings": 3.52,
+      "Washington Capitals": 1.91,
+      "Draw": 4.49
+     },
+     "seen_utc": "2026-12-17T08:29:32Z"
+    },
+    {
+     "book": "marathonbet",
+     "odds": {
+      "Detroit Red Wings": 3.45,
+      "Washington Capitals": 1.87,
+      "Draw": 4.4
+     },
+     "seen_utc": "2026-12-17T08:29:41Z"
+    },
+    {
+     "book": "betclic_fr",
+     "odds": {
+      "Detroit Red Wings": 3.35,
+      "Washington Capitals": 1.8,
+      "Draw": 4.15
+     },
+     "seen_utc": "2026-12-17T08:23:04Z"
+    },
+    {
+     "book": "unibet_fr",
+     "odds": {
+      "Detroit Red Wings": 3.3,
+      "Washington Capitals": 1.78,
+      "Draw": 4.05
+     },
+     "seen_utc": "2026-12-17T08:29:32Z"
+    },
+    {
+     "book": "codere_it",
+     "odds": {
+      "Detroit Red Wings": 3.35,
+      "Washington Capitals": 1.81,
+      "Draw": 4.2
+     },
+     "seen_utc": "2026-12-17T08:29:32Z"
+    },
+    {
+     "book": "unibet_nl",
+     "odds": {
+      "Detroit Red Wings": 3.7,
+      "Washington Capitals": 1.78,
+      "Draw": 4.6
+     },
+     "seen_utc": "2026-12-17T08:29:00Z"
+    },
+    {
+     "book": "unibet_se",
+     "odds": {
+      "Detroit Red Wings": 3.8,
+      "Washington Capitals": 1.81,
+      "Draw": 4.7
+     },
+     "seen_utc": "2026-12-17T08:29:15Z"
+    },
+    {
+     "book": "leovegas_se",
+     "odds": {
+      "Detroit Red Wings": 3.8,
+      "Washington Capitals": 1.81,
+      "Draw": 4.7
+     },
+     "seen_utc": "2026-12-17T08:28:53Z"
+    },
+    {
+     "book": "tipico_de",
+     "odds": {
+      "Detroit Red Wings": 3.5,
+      "Washington Capitals": 1.8,
+      "Draw": 4.4
+     },
+     "seen_utc": "2026-12-17T08:29:41Z"
+    },
+    {
+     "book": "winamax_fr",
+     "odds": {
+      "Detroit Red Wings": 3.15,
+      "Washington Capitals": 1.74,
+      "Draw": 4.1
+     },
+     "seen_utc": "2026-12-17T08:29:42Z"
+    },
+    {
+     "book": "winamax_de",
+     "odds": {
+      "Detroit Red Wings": 3.3,
+      "Washington Capitals": 1.8,
+      "Draw": 4.3
+     },
+     "seen_utc": "2026-12-17T08:28:55Z"
+    },
+    {
+     "book": "coolbet",
+     "odds": {
+      "Detroit Red Wings": 3.58,
+      "Washington Capitals": 1.85,
+      "Draw": 4.4
+     },
+     "seen_utc": "2026-12-17T08:28:56Z"
+    }
+   ],
+   "totals 5.5 regulation": [
+    {
+     "book": "onexbet",
+     "odds": {
+      "Over 5.5": 1.72,
+      "Under 5.5": 2.22
+     },
+     "seen_utc": "2026-12-17T08:29:32Z"
+    }
+   ],
+   "totals 6.5 regulation": [
+    {
+     "book": "marathonbet",
+     "odds": {
+      "Over 6.5": 2.27,
+      "Under 6.5": 1.64
+     },
+     "seen_utc": "2026-12-17T08:29:41Z"
+    },
+    {
+     "book": "unibet_nl",
+     "odds": {
+      "Over 6.5": 2.23,
+      "Under 6.5": 1.66
+     },
+     "seen_utc": "2026-12-17T08:29:00Z"
+    },
+    {
+     "book": "unibet_se",
+     "odds": {
+      "Over 6.5": 2.23,
+      "Under 6.5": 1.67
+     },
+     "seen_utc": "2026-12-17T08:29:15Z"
+    },
+    {
+     "book": "leovegas_se",
+     "odds": {
+      "Over 6.5": 2.23,
+      "Under 6.5": 1.67
+     },
+     "seen_utc": "2026-12-17T08:28:53Z"
+    },
+    {
+     "book": "tipico_de",
+     "odds": {
+      "Over 6.5": 2.2,
+      "Under 6.5": 1.6
+     },
+     "seen_utc": "2026-12-17T08:29:41Z"
+    },
+    {
+     "book": "coolbet",
+     "odds": {
+      "Over 6.5": 2.21,
+      "Under 6.5": 1.67
+     },
+     "seen_utc": "2026-12-17T08:28:56Z"
+    }
+   ],
+   "totals 6.5": [
+    {
+     "book": "sport888",
+     "odds": {
+      "Over 6.5": 2.0,
+      "Under 6.5": 1.8
+     },
+     "seen_utc": "2026-12-17T08:29:08Z"
+    },
+    {
+     "book": "williamhill",
+     "odds": {
+      "Over 6.5": 2.0,
+      "Under 6.5": 1.8
+     },
+     "seen_utc": "2026-12-17T08:29:32Z"
+    },
+    {
+     "book": "betonlineag",
+     "odds": {
+      "Over 6.5": 2.02,
+      "Under 6.5": 1.85
+     },
+     "seen_utc": "2026-12-17T08:29:53Z"
+    },
+    {
+     "book": "gtbets",
+     "odds": {
+      "Over 6.5": 2.0,
+      "Under 6.5": 1.83
+     },
+     "seen_utc": "2026-12-17T08:29:16Z"
+    },
+    {
+     "book": "pinnacle",
+     "odds": {
+      "Over 6.5": 2.04,
+      "Under 6.5": 1.84
+     },
+     "seen_utc": "2026-12-17T08:29:40Z"
+    },
+    {
+     "book": "matchbook",
+     "odds": {
+      "Over 6.5": 1.91,
+      "Under 6.5": 1.76
+     },
+     "seen_utc": "2026-12-17T08:29:40Z"
+    },
+    {
+     "book": "betanysports",
+     "odds": {
+      "Over 6.5": 2.0,
+      "Under 6.5": 1.83
+     },
+     "seen_utc": "2026-12-17T08:29:00Z"
+    },
+    {
+     "book": "everygame",
+     "odds": {
+      "Over 6.5": 2.0,
+      "Under 6.5": 1.83
+     },
+     "seen_utc": "2026-12-17T08:28:54Z"
+    }
+   ],
+   "totals 6": [
+    {
+     "book": "mybookieag",
+     "odds": {
+      "Over 6": 1.8,
+      "Under 6": 2.02
+     },
+     "seen_utc": "2026-12-17T08:28:47Z"
+    }
+   ]
+  }
+ },
+ {
+  "competition": "icehockey_nhl",
+  "home": "Pittsburgh Penguins",
+  "away": "Los Angeles Kings",
+  "kickoff_utc": "2026-12-18T00:10:00Z",
+  "markets": {
+   "h2h": [
+    {
+     "book": "betsson",
+     "odds": {
+      "Los Angeles Kings": 2.0,
+      "Pittsburgh Penguins": 1.81
+     },
+     "seen_utc": "2026-12-17T08:28:53Z"
+    },
+    {
+     "book": "nordicbet",
+     "odds": {
+      "Los Angeles Kings": 2.0,
+      "Pittsburgh Penguins": 1.81
+     },
+     "seen_utc": "2026-12-17T08:29:08Z"
+    },
+    {
+     "book": "sport888",
+     "odds": {
+      "Los Angeles Kings": 2.0,
+      "Pittsburgh Penguins": 1.8
+     },
+     "seen_utc": "2026-12-17T08:29:08Z"
+    },
+    {
+     "book": "williamhill",
+     "odds": {
+      "Los Angeles Kings": 2.0,
+      "Pittsburgh Penguins": 1.8
+     },
+     "seen_utc": "2026-12-17T08:29:32Z"
+    },
+    {
+     "book": "betonlineag",
+     "odds": {
+      "Los Angeles Kings": 2.01,
+      "Pittsburgh Penguins": 1.87
+     },
+     "seen_utc": "2026-12-17T08:29:53Z"
+    },
+    {
+     "book": "gtbets",
+     "odds": {
+      "Los Angeles Kings": 2.0,
+      "Pittsburgh Penguins": 1.83
+     },
+     "seen_utc": "2026-12-17T08:29:16Z"
+    },
+    {
+     "book": "pinnacle",
+     "odds": {
+      "Los Angeles Kings": 2.07,
+      "Pittsburgh Penguins": 1.85
+     },
+     "seen_utc": "2026-12-17T08:29:40Z"
+    },
+    {
+     "book": "matchbook",
+     "odds": {
+      "Los Angeles Kings": 2.08,
+      "Pittsburgh Penguins": 1.86
+     },
+     "seen_utc": "2026-12-17T08:29:40Z"
+    },
+    {
+     "book": "mybookieag",
+     "odds": {
+      "Los Angeles Kings": 2.0,
+      "Pittsburgh Penguins": 1.82
+     },
+     "seen_utc": "2026-12-17T08:28:47Z"
+    },
+    {
+     "book": "betanysports",
+     "odds": {
+      "Los Angeles Kings": 2.05,
+      "Pittsburgh Penguins": 1.8
+     },
+     "seen_utc": "2026-12-17T08:29:00Z"
+    },
+    {
+     "book": "everygame",
+     "odds": {
+      "Los Angeles Kings": 2.05,
+      "Pittsburgh Penguins": 1.8
+     },
+     "seen_utc": "2026-12-17T08:28:54Z"
+    }
+   ],
+   "h2h regulation": [
+    {
+     "book": "onexbet",
+     "odds": {
+      "Los Angeles Kings": 2.69,
+      "Pittsburgh Penguins": 2.35,
+      "Draw": 4.29
+     },
+     "seen_utc": "2026-12-17T08:29:32Z"
+    },
+    {
+     "book": "marathonbet",
+     "odds": {
+      "Los Angeles Kings": 2.63,
+      "Pittsburgh Penguins": 2.3,
+      "Draw": 4.2
+     },
+     "seen_utc": "2026-12-17T08:29:41Z"
+    },
+    {
+     "book": "betclic_fr",
+     "odds": {
+      "Los Angeles Kings": 2.55,
+      "Pittsburgh Penguins": 2.25,
+      "Draw": 4.0
+     },
+     "seen_utc": "2026-12-17T08:23:04Z"
+    },
+    {
+     "book": "unibet_fr",
+     "odds": {
+      "Los Angeles Kings": 2.5,
+      "Pittsburgh Penguins": 2.2,
+      "Draw": 3.9
+     },
+     "seen_utc": "2026-12-17T08:29:32Z"
+    },
+    {
+     "book": "codere_it",
+     "odds": {
+      "Los Angeles Kings": 2.5,
+      "Pittsburgh Penguins": 2.26,
+      "Draw": 4.0
+     },
+     "seen_utc": "2026-12-17T08:29:32Z"
+    },
+    {
+     "book": "unibet_nl",
+     "odds": {
+      "Los Angeles Kings": 2.55,
+      "Pittsburgh Penguins": 2.35,
+      "Draw": 4.25
+     },
+     "seen_utc": "2026-12-17T08:29:00Z"
+    },
+    {
+     "book": "unibet_se",
+     "odds": {
+      "Los Angeles Kings": 2.6,
+      "Pittsburgh Penguins": 2.4,
+      "Draw": 4.35
+     },
+     "seen_utc": "2026-12-17T08:29:15Z"
+    },
+    {
+     "book": "leovegas_se",
+     "odds": {
+      "Los Angeles Kings": 2.6,
+      "Pittsburgh Penguins": 2.4,
+      "Draw": 4.35
+     },
+     "seen_utc": "2026-12-17T08:28:53Z"
+    },
+    {
+     "book": "tipico_de",
+     "odds": {
+      "Los Angeles Kings": 2.65,
+      "Pittsburgh Penguins": 2.3,
+      "Draw": 3.9
+     },
+     "seen_utc": "2026-12-17T08:29:41Z"
+    },
+    {
+     "book": "winamax_fr",
+     "odds": {
+      "Los Angeles Kings": 2.4,
+      "Pittsburgh Penguins": 2.15,
+      "Draw": 3.9
+     },
+     "seen_utc": "2026-12-17T08:29:42Z"
+    },
+    {
+     "book": "winamax_de",
+     "odds": {
+      "Los Angeles Kings": 2.5,
+      "Pittsburgh Penguins": 2.25,
+      "Draw": 4.1
+     },
+     "seen_utc": "2026-12-17T08:28:55Z"
+    },
+    {
+     "book": "coolbet",
+     "odds": {
+      "Los Angeles Kings": 2.63,
+      "Pittsburgh Penguins": 2.35,
+      "Draw": 4.2
+     },
+     "seen_utc": "2026-12-17T08:28:56Z"
+    }
+   ],
+   "totals 5.5 regulation": [
+    {
+     "book": "onexbet",
+     "odds": {
+      "Over 5.5": 1.72,
+      "Under 5.5": 2.22
+     },
+     "seen_utc": "2026-12-17T08:29:32Z"
+    },
+    {
+     "book": "marathonbet",
+     "odds": {
+      "Over 5.5": 1.66,
+      "Under 5.5": 2.23
+     },
+     "seen_utc": "2026-12-17T08:29:41Z"
+    },
+    {
+     "book": "unibet_nl",
+     "odds": {
+      "Over 5.5": 1.7,
+      "Under 5.5": 2.15
+     },
+     "seen_utc": "2026-12-17T08:29:00Z"
+    },
+    {
+     "book": "unibet_se",
+     "odds": {
+      "Over 5.5": 1.71,
+      "Under 5.5": 2.17
+     },
+     "seen_utc": "2026-12-17T08:29:15Z"
+    },
+    {
+     "book": "leovegas_se",
+     "odds": {
+      "Over 5.5": 1.71,
+      "Under 5.5": 2.17
+     },
+     "seen_utc": "2026-12-17T08:28:53Z"
+    },
+    {
+     "book": "tipico_de",
+     "odds": {
+      "Over 5.5": 1.57,
+      "Under 5.5": 2.25
+     },
+     "seen_utc": "2026-12-17T08:29:41Z"
+    },
+    {
+     "book": "coolbet",
+     "odds": {
+      "Over 5.5": 1.62,
+      "Under 5.5": 2.32
+     },
+     "seen_utc": "2026-12-17T08:28:56Z"
+    }
+   ],
+   "totals 6.5": [
+    {
+     "book": "sport888",
+     "odds": {
+      "Over 6.5": 2.0,
+      "Under 6.5": 1.8
+     },
+     "seen_utc": "2026-12-17T08:29:08Z"
+    },
+    {
+     "book": "williamhill",
+     "odds": {
+      "Over 6.5": 2.0,
+      "Under 6.5": 1.8
+     },
+     "seen_utc": "2026-12-17T08:29:32Z"
+    },
+    {
+     "book": "gtbets",
+     "odds": {
+      "Over 6.5": 2.0,
+      "Under 6.5": 1.83
+     },
+     "seen_utc": "2026-12-17T08:29:16Z"
+    },
+    {
+     "book": "pinnacle",
+     "odds": {
+      "Over 6.5": 2.03,
+      "Under 6.5": 1.85
+     },
+     "seen_utc": "2026-12-17T08:29:40Z"
+    },
+    {
+     "book": "matchbook",
+     "odds": {
+      "Over 6.5": 1.91,
+      "Under 6.5": 1.77
+     },
+     "seen_utc": "2026-12-17T08:29:40Z"
+    },
+    {
+     "book": "mybookieag",
+     "odds": {
+      "Over 6.5": 2.01,
+      "Under 6.5": 1.81
+     },
+     "seen_utc": "2026-12-17T08:28:47Z"
+    }
+   ],
+   "totals 6": [
+    {
+     "book": "betonlineag",
+     "odds": {
+      "Over 6": 1.81,
+      "Under 6": 2.07
+     },
+     "seen_utc": "2026-12-17T08:29:53Z"
+    },
+    {
+     "book": "betanysports",
+     "odds": {
+      "Over 6": 1.8,
+      "Under 6": 2.05
+     },
+     "seen_utc": "2026-12-17T08:29:00Z"
+    },
+    {
+     "book": "everygame",
+     "odds": {
+      "Over 6": 1.83,
+      "Under 6": 2.0
+     },
+     "seen_utc": "2026-12-17T08:28:54Z"
+    }
+   ]
+  }
+ },
+ {
+  "competition": "icehockey_nhl",
+  "home": "New Jersey Devils",
+  "away": "Toronto Maple Leafs",
+  "kickoff_utc": "2026-12-18T00:40:00Z",
+  "markets": {
+   "h2h": [
+    {
+     "book": "betsson",
+     "odds": {
+      "New Jersey Devils": 1.44,
+      "Toronto Maple Leafs": 2.81
+     },
+     "seen_utc": "2026-12-17T08:28:53Z"
+    },
+    {
+     "book": "nordicbet",
+     "odds": {
+      "New Jersey Devils": 1.44,
+      "Toronto Maple Leafs": 2.81
+     },
+     "seen_utc": "2026-12-17T08:29:08Z"
+    },
+    {
+     "book": "sport888",
+     "odds": {
+      "New Jersey Devils": 1.44,
+      "Toronto Maple Leafs": 2.75
+     },
+     "seen_utc": "2026-12-17T08:29:08Z"
+    },
+    {
+     "book": "williamhill",
+     "odds": {
+      "New Jersey Devils": 1.44,
+      "Toronto Maple Leafs": 2.75
+     },
+     "seen_utc": "2026-12-17T08:29:32Z"
+    },
+    {
+     "book": "betonlineag",
+     "odds": {
+      "New Jersey Devils": 1.48,
+      "Toronto Maple Leafs": 2.83
+     },
+     "seen_utc": "2026-12-17T08:29:53Z"
+    },
+    {
+     "book": "gtbets",
+     "odds": {
+      "New Jersey Devils": 1.43,
+      "Toronto Maple Leafs": 2.9
+     },
+     "seen_utc": "2026-12-17T08:29:16Z"
+    },
+    {
+     "book": "pinnacle",
+     "odds": {
+      "New Jersey Devils": 1.45,
+      "Toronto Maple Leafs": 2.97
+     },
+     "seen_utc": "2026-12-17T08:29:40Z"
+    },
+    {
+     "book": "mybookieag",
+     "odds": {
+      "New Jersey Devils": 1.45,
+      "Toronto Maple Leafs": 2.78
+     },
+     "seen_utc": "2026-12-17T08:28:47Z"
+    },
+    {
+     "book": "matchbook",
+     "odds": {
+      "New Jersey Devils": 1.49,
+      "Toronto Maple Leafs": 2.94
+     },
+     "seen_utc": "2026-12-17T08:29:40Z"
+    },
+    {
+     "book": "betanysports",
+     "odds": {
+      "New Jersey Devils": 1.44,
+      "Toronto Maple Leafs": 2.85
+     },
+     "seen_utc": "2026-12-17T08:29:00Z"
+    },
+    {
+     "book": "everygame",
+     "odds": {
+      "New Jersey Devils": 1.45,
+      "Toronto Maple Leafs": 2.8
+     },
+     "seen_utc": "2026-12-17T08:28:54Z"
+    }
+   ],
+   "h2h regulation": [
+    {
+     "book": "onexbet",
+     "odds": {
+      "New Jersey Devils": 1.76,
+      "Toronto Maple Leafs": 4.02,
+      "Draw": 4.64
+     },
+     "seen_utc": "2026-12-17T08:29:32Z"
+    },
+    {
+     "book": "marathonbet",
+     "odds": {
+      "New Jersey Devils": 1.73,
+      "Toronto Maple Leafs": 3.94,
+      "Draw": 4.55
+     },
+     "seen_utc": "2026-12-17T08:29:41Z"
+    },
+    {
+     "book": "betclic_fr",
+     "odds": {
+      "New Jersey Devils": 1.7,
+      "Toronto Maple Leafs": 3.7,
+      "Draw": 4.25
+     },
+     "seen_utc": "2026-12-17T08:23:04Z"
+    },
+    {
+     "book": "unibet_fr",
+     "odds": {
+      "New Jersey Devils": 1.69,
+      "Toronto Maple Leafs": 3.6,
+      "Draw": 4.15
+     },
+     "seen_utc": "2026-12-17T08:29:32Z"
+    },
+    {
+     "book": "codere_it",
+     "odds": {
+      "New Jersey Devils": 1.71,
+      "Toronto Maple Leafs": 3.7,
+      "Draw": 4.3
+     },
+     "seen_utc": "2026-12-17T08:29:32Z"
+    },
+    {
+     "book": "unibet_nl",
+     "odds": {
+      "New Jersey Devils": 1.71,
+      "Toronto Maple Leafs": 3.9,
+      "Draw": 4.8
+     },
+     "seen_utc": "2026-12-17T08:29:00Z"
+    },
+    {
+     "book": "unibet_se",
+     "odds": {
+      "New Jersey Devils": 1.74,
+      "Toronto Maple Leafs": 3.95,
+      "Draw": 4.9
+     },
+     "seen_utc": "2026-12-17T08:29:15Z"
+    },
+    {
+     "book": "leovegas_se",
+     "odds": {
+      "New Jersey Devils": 1.74,
+      "Toronto Maple Leafs": 3.95,
+      "Draw": 4.9
+     },
+     "seen_utc": "2026-12-17T08:28:53Z"
+    },
+    {
+     "book": "tipico_de",
+     "odds": {
+      "New Jersey Devils": 1.7,
+      "Toronto Maple Leafs": 3.9,
+      "Draw": 4.5
+     },
+     "seen_utc": "2026-12-17T08:29:41Z"
+    },
+    {
+     "book": "winamax_fr",
+     "odds": {
+      "New Jersey Devils": 1.64,
+      "Toronto Maple Leafs": 3.45,
+      "Draw": 4.2
+     },
+     "seen_utc": "2026-12-17T08:29:42Z"
+    },
+    {
+     "book": "winamax_de",
+     "odds": {
+      "New Jersey Devils": 1.7,
+      "Toronto Maple Leafs": 3.65,
+      "Draw": 4.4
+     },
+     "seen_utc": "2026-12-17T08:28:55Z"
+    },
+    {
+     "book": "coolbet",
+     "odds": {
+      "New Jersey Devils": 1.75,
+      "Toronto Maple Leafs": 3.9,
+      "Draw": 4.6
+     },
+     "seen_utc": "2026-12-17T08:28:56Z"
+    }
+   ],
+   "totals 5.5 regulation": [
+    {
+     "book": "onexbet",
+     "odds": {
+      "Over 5.5": 1.7,
+      "Under 5.5": 2.25
+     },
+     "seen_utc": "2026-12-17T08:29:32Z"
+    }
+   ],
+   "totals 6.5 regulation": [
+    {
+     "book": "marathonbet",
+     "odds": {
+      "Over 6.5": 2.23,
+      "Under 6.5": 1.66
+     },
+     "seen_utc": "2026-12-17T08:29:41Z"
+    },
+    {
+     "book": "unibet_nl",
+     "odds": {
+      "Over 6.5": 2.15,
+      "Under 6.5": 1.7
+     },
+     "seen_utc": "2026-12-17T08:29:00Z"
+    },
+    {
+     "book": "unibet_se",
+     "odds": {
+      "Over 6.5": 2.16,
+      "Under 6.5": 1.72
+     },
+     "seen_utc": "2026-12-17T08:29:15Z"
+    },
+    {
+     "book": "leovegas_se",
+     "odds": {
+      "Over 6.5": 2.16,
+      "Under 6.5": 1.72
+     },
+     "seen_utc": "2026-12-17T08:28:53Z"
+    },
+    {
+     "book": "tipico_de",
+     "odds": {
+      "Over 6.5": 2.15,
+      "Under 6.5": 1.62
+     },
+     "seen_utc": "2026-12-17T08:29:41Z"
+    },
+    {
+     "book": "coolbet",
+     "odds": {
+      "Over 6.5": 2.12,
+      "Under 6.5": 1.73
+     },
+     "seen_utc": "2026-12-17T08:28:56Z"
+    }
+   ],
+   "totals 6.5": [
+    {
+     "book": "sport888",
+     "odds": {
+      "Over 6.5": 2.0,
+      "Under 6.5": 1.8
+     },
+     "seen_utc": "2026-12-17T08:29:08Z"
+    },
+    {
+     "book": "williamhill",
+     "odds": {
+      "Over 6.5": 2.0,
+      "Under 6.5": 1.8
+     },
+     "seen_utc": "2026-12-17T08:29:32Z"
+    },
+    {
+     "book": "gtbets",
+     "odds": {
+      "Over 6.5": 2.0,
+      "Under 6.5": 1.83
+     },
+     "seen_utc": "2026-12-17T08:29:16Z"
+    },
+    {
+     "book": "pinnacle",
+     "odds": {
+      "Over 6.5": 2.01,
+      "Under 6.5": 1.87
+     },
+     "seen_utc": "2026-12-17T08:29:40Z"
+    },
+    {
+     "book": "mybookieag",
+     "odds": {
+      "Over 6.5": 2.0,
+      "Under 6.5": 1.81
+     },
+     "seen_utc": "2026-12-17T08:28:47Z"
+    },
+    {
+     "book": "matchbook",
+     "odds": {
+      "Over 6.5": 1.89,
+      "Under 6.5": 1.78
+     },
+     "seen_utc": "2026-12-17T08:29:40Z"
+    },
+    {
+     "book": "betanysports",
+     "odds": {
+      "Over 6.5": 2.0,
+      "Under 6.5": 1.83
+     },
+     "seen_utc": "2026-12-17T08:29:00Z"
+    }
+   ],
+   "totals 6": [
+    {
+     "book": "betonlineag",
+     "odds": {
+      "Over 6": 1.84,
+      "Under 6": 2.03
+     },
+     "seen_utc": "2026-12-17T08:29:53Z"
+    },
+    {
+     "book": "everygame",
+     "odds": {
+      "Over 6": 1.83,
+      "Under 6": 2.0
+     },
+     "seen_utc": "2026-12-17T08:28:54Z"
+    }
+   ]
+  }
+ },
+ {
+  "competition": "icehockey_nhl",
+  "home": "Edmonton Oilers",
+  "away": "Dallas Stars",
+  "kickoff_utc": "2026-12-18T01:10:00Z",
+  "markets": {
+   "h2h": [
+    {
+     "book": "betsson",
+     "odds": {
+      "Dallas Stars": 1.9,
+      "Edmonton Oilers": 1.9
+     },
+     "seen_utc": "2026-12-17T08:28:53Z"
+    },
+    {
+     "book": "nordicbet",
+     "odds": {
+      "Dallas Stars": 1.9,
+      "Edmonton Oilers": 1.9
+     },
+     "seen_utc": "2026-12-17T08:29:08Z"
+    },
+    {
+     "book": "williamhill",
+     "odds": {
+      "Dallas Stars": 1.91,
+      "Edmonton Oilers": 1.91
+     },
+     "seen_utc": "2026-12-17T08:29:32Z"
+    },
+    {
+     "book": "sport888",
+     "odds": {
+      "Dallas Stars": 1.91,
+      "Edmonton Oilers": 1.91
+     },
+     "seen_utc": "2026-12-17T08:29:08Z"
+    },
+    {
+     "book": "betonlineag",
+     "odds": {
+      "Dallas Stars": 1.93,
+      "Edmonton Oilers": 1.93
+     },
+     "seen_utc": "2026-12-17T08:29:53Z"
+    },
+    {
+     "book": "gtbets",
+     "odds": {
+      "Dallas Stars": 1.91,
+      "Edmonton Oilers": 1.91
+     },
+     "seen_utc": "2026-12-17T08:29:16Z"
+    },
+    {
+     "book": "pinnacle",
+     "odds": {
+      "Dallas Stars": 1.95,
+      "Edmonton Oilers": 1.95
+     },
+     "seen_utc": "2026-12-17T08:29:40Z"
+    },
+    {
+     "book": "mybookieag",
+     "odds": {
+      "Dallas Stars": 1.88,
+      "Edmonton Oilers": 1.93
+     },
+     "seen_utc": "2026-12-17T08:28:47Z"
+    },
+    {
+     "book": "matchbook",
+     "odds": {
+      "Dallas Stars": 1.95,
+      "Edmonton Oilers": 1.98
+     },
+     "seen_utc": "2026-12-17T08:29:40Z"
+    },
+    {
+     "book": "betanysports",
+     "odds": {
+      "Dallas Stars": 1.91,
+      "Edmonton Oilers": 1.91
+     },
+     "seen_utc": "2026-12-17T08:29:00Z"
+    },
+    {
+     "book": "everygame",
+     "odds": {
+      "Dallas Stars": 1.91,
+      "Edmonton Oilers": 1.91
+     },
+     "seen_utc": "2026-12-17T08:28:54Z"
+    }
+   ],
+   "h2h regulation": [
+    {
+     "book": "onexbet",
+     "odds": {
+      "Dallas Stars": 2.53,
+      "Edmonton Oilers": 2.54,
+      "Draw": 4.13
+     },
+     "seen_utc": "2026-12-17T08:29:32Z"
+    },
+    {
+     "book": "marathonbet",
+     "odds": {
+      "Dallas Stars": 2.48,
+      "Edmonton Oilers": 2.49,
+      "Draw": 4.05
+     },
+     "seen_utc": "2026-12-17T08:29:42Z"
+    },
+    {
+     "book": "betclic_fr",
+     "odds": {
+      "Dallas Stars": 2.38,
+      "Edmonton Oilers": 2.45,
+      "Draw": 3.85
+     },
+     "seen_utc": "2026-12-17T08:23:04Z"
+    },
+    {
+     "book": "unibet_fr",
+     "odds": {
+      "Dallas Stars": 2.35,
+      "Edmonton Oilers": 2.4,
+      "Draw": 3.75
+     },
+     "seen_utc": "2026-12-17T08:29:32Z"
+    },
+    {
+     "book": "codere_it",
+     "odds": {
+      "Dallas Stars": 2.38,
+      "Edmonton Oilers": 2.44,
+      "Draw": 3.85
+     },
+     "seen_utc": "2026-12-17T08:29:32Z"
+    },
+    {
+     "book": "unibet_nl",
+     "odds": {
+      "Dallas Stars": 2.5,
+      "Edmonton Oilers": 2.4,
+      "Draw": 4.25
+     },
+     "seen_utc": "2026-12-17T08:29:00Z"
+    },
+    {
+     "book": "unibet_se",
+     "odds": {
+      "Dallas Stars": 2.55,
+      "Edmonton Oilers": 2.45,
+      "Draw": 4.35
+     },
+     "seen_utc": "2026-12-17T08:29:15Z"
+    },
+    {
+     "book": "leovegas_se",
+     "odds": {
+      "Dallas Stars": 2.55,
+      "Edmonton Oilers": 2.45,
+      "Draw": 4.35
+     },
+     "seen_utc": "2026-12-17T08:28:53Z"
+    },
+    {
+     "book": "tipico_de",
+     "odds": {
+      "Dallas Stars": 2.5,
+      "Edmonton Oilers": 2.4,
+      "Draw": 4.0
+     },
+     "seen_utc": "2026-12-17T08:29:41Z"
+    },
+    {
+     "book": "winamax_fr",
+     "odds": {
+      "Dallas Stars": 2.25,
+      "Edmonton Oilers": 2.3,
+      "Draw": 3.8
+     },
+     "seen_utc": "2026-12-17T08:29:42Z"
+    },
+    {
+     "book": "winamax_de",
+     "odds": {
+      "Dallas Stars": 2.35,
+      "Edmonton Oilers": 2.4,
+      "Draw": 4.0
+     },
+     "seen_utc": "2026-12-17T08:28:55Z"
+    },
+    {
+     "book": "coolbet",
+     "odds": {
+      "Dallas Stars": 2.5,
+      "Edmonton Oilers": 2.5,
+      "Draw": 4.05
+     },
+     "seen_utc": "2026-12-17T08:28:56Z"
+    }
+   ],
+   "totals 5.5 regulation": [
+    {
+     "book": "onexbet",
+     "odds": {
+      "Over 5.5": 1.97,
+      "Under 5.5": 1.91
+     },
+     "seen_utc": "2026-12-17T08:29:32Z"
+    },
+    {
+     "book": "marathonbet",
+     "odds": {
+      "Over 5.5": 1.9,
+      "Under 5.5": 1.91
+     },
+     "seen_utc": "2026-12-17T08:29:42Z"
+    },
+    {
+     "book": "unibet_nl",
+     "odds": {
+      "Over 5.5": 1.87,
+      "Under 5.5": 1.93
+     },
+     "seen_utc": "2026-12-17T08:29:00Z"
+    },
+    {
+     "book": "unibet_se",
+     "odds": {
+      "Over 5.5": 1.88,
+      "Under 5.5": 1.94
+     },
+     "seen_utc": "2026-12-17T08:29:15Z"
+    },
+    {
+     "book": "leovegas_se",
+     "odds": {
+      "Over 5.5": 1.88,
+      "Under 5.5": 1.94
+     },
+     "seen_utc": "2026-12-17T08:28:53Z"
+    },
+    {
+     "book": "tipico_de",
+     "odds": {
+      "Over 5.5": 1.77,
+      "Under 5.5": 1.93
+     },
+     "seen_utc": "2026-12-17T08:29:41Z"
+    },
+    {
+     "book": "coolbet",
+     "odds": {
+      "Over 5.5": 1.88,
+      "Under 5.5": 1.93
+     },
+     "seen_utc": "2026-12-17T08:28:56Z"
+    }
+   ],
+   "totals 5.5": [
+    {
+     "book": "williamhill",
+     "odds": {
+      "Over 5.5": 1.91,
+      "Under 5.5": 1.91
+     },
+     "seen_utc": "2026-12-17T08:29:32Z"
+    },
+    {
+     "book": "sport888",
+     "odds": {
+      "Over 5.5": 1.91,
+      "Under 5.5": 1.91
+     },
+     "seen_utc": "2026-12-17T08:29:08Z"
+    },
+    {
+     "book": "betonlineag",
+     "odds": {
+      "Over 5.5": 1.96,
+      "Under 5.5": 1.89
+     },
+     "seen_utc": "2026-12-17T08:29:53Z"
+    },
+    {
+     "book": "gtbets",
+     "odds": {
+      "Over 5.5": 1.91,
+      "Under 5.5": 1.91
+     },
+     "seen_utc": "2026-12-17T08:29:16Z"
+    },
+    {
+     "book": "pinnacle",
+     "odds": {
+      "Over 5.5": 1.91,
+      "Under 5.5": 1.96
+     },
+     "seen_utc": "2026-12-17T08:29:40Z"
+    },
+    {
+     "book": "mybookieag",
+     "odds": {
+      "Over 5.5": 1.86,
+      "Under 5.5": 1.94
+     },
+     "seen_utc": "2026-12-17T08:28:47Z"
+    },
+    {
+     "book": "matchbook",
+     "odds": {
+      "Over 5.5": 1.82,
+      "Under 5.5": 1.86
+     },
+     "seen_utc": "2026-12-17T08:29:40Z"
+    },
+    {
+     "book": "betanysports",
+     "odds": {
+      "Over 5.5": 1.91,
+      "Under 5.5": 1.91
+     },
+     "seen_utc": "2026-12-17T08:29:00Z"
+    },
+    {
+     "book": "everygame",
+     "odds": {
+      "Over 5.5": 1.91,
+      "Under 5.5": 1.91
+     },
+     "seen_utc": "2026-12-17T08:28:54Z"
+    }
+   ]
+  }
+ },
+ {
+  "competition": "icehockey_nhl",
+  "home": "Utah Mammoth",
+  "away": "Carolina Hurricanes",
+  "kickoff_utc": "2026-12-18T02:10:00Z",
+  "markets": {
+   "h2h regulation": [
+    {
+     "book": "onexbet",
+     "odds": {
+      "Carolina Hurricanes": 1.89,
+      "Utah Mammoth": 3.55,
+      "Draw": 4.54
+     },
+     "seen_utc": "2026-12-17T08:29:32Z"
+    },
+    {
+     "book": "marathonbet",
+     "odds": {
+      "Carolina Hurricanes": 1.85,
+      "Utah Mammoth": 3.48,
+      "Draw": 4.45
+     },
+     "seen_utc": "2026-12-17T08:29:42Z"
+    },
+    {
+     "book": "betclic_fr",
+     "odds": {
+      "Carolina Hurricanes": 1.82,
+      "Utah Mammoth": 3.3,
+      "Draw": 4.25
+     },
+     "seen_utc": "2026-12-17T08:23:04Z"
+    },
+    {
+     "book": "unibet_fr",
+     "odds": {
+      "Carolina Hurricanes": 1.79,
+      "Utah Mammoth": 3.25,
+      "Draw": 4.15
+     },
+     "seen_utc": "2026-12-17T08:29:33Z"
+    },
+    {
+     "book": "codere_it",
+     "odds": {
+      "Carolina Hurricanes": 1.81,
+      "Utah Mammoth": 3.3,
+      "Draw": 4.2
+     },
+     "seen_utc": "2026-12-17T08:29:32Z"
+    },
+    {
+     "book": "tipico_de",
+     "odds": {
+      "Carolina Hurricanes": 1.8,
+      "Utah Mammoth": 3.5,
+      "Draw": 4.4
+     },
+     "seen_utc": "2026-12-17T08:29:41Z"
+    },
+    {
+     "book": "unibet_nl",
+     "odds": {
+      "Carolina Hurricanes": 1.77,
+      "Utah Mammoth": 3.7,
+      "Draw": 4.6
+     },
+     "seen_utc": "2026-12-17T08:29:00Z"
+    },
+    {
+     "book": "leovegas_se",
+     "odds": {
+      "Carolina Hurricanes": 1.8,
+      "Utah Mammoth": 3.8,
+      "Draw": 4.7
+     },
+     "seen_utc": "2026-12-17T08:28:53Z"
+    },
+    {
+     "book": "unibet_se",
+     "odds": {
+      "Carolina Hurricanes": 1.8,
+      "Utah Mammoth": 3.8,
+      "Draw": 4.7
+     },
+     "seen_utc": "2026-12-17T08:29:15Z"
+    },
+    {
+     "book": "winamax_fr",
+     "odds": {
+      "Carolina Hurricanes": 1.74,
+      "Utah Mammoth": 3.1,
+      "Draw": 4.1
+     },
+     "seen_utc": "2026-12-17T08:29:42Z"
+    },
+    {
+     "book": "winamax_de",
+     "odds": {
+      "Carolina Hurricanes": 1.8,
+      "Utah Mammoth": 3.25,
+      "Draw": 4.4
+     },
+     "seen_utc": "2026-12-17T08:28:55Z"
+    },
+    {
+     "book": "coolbet",
+     "odds": {
+      "Carolina Hurricanes": 1.82,
+      "Utah Mammoth": 3.58,
+      "Draw": 4.5
+     },
+     "seen_utc": "2026-12-17T08:28:56Z"
+    }
+   ],
+   "h2h": [
+    {
+     "book": "betsson",
+     "odds": {
+      "Carolina Hurricanes": 1.52,
+      "Utah Mammoth": 2.55
+     },
+     "seen_utc": "2026-12-17T08:28:53Z"
+    },
+    {
+     "book": "nordicbet",
+     "odds": {
+      "Carolina Hurricanes": 1.52,
+      "Utah Mammoth": 2.55
+     },
+     "seen_utc": "2026-12-17T08:29:08Z"
+    },
+    {
+     "book": "sport888",
+     "odds": {
+      "Carolina Hurricanes": 1.53,
+      "Utah Mammoth": 2.5
+     },
+     "seen_utc": "2026-12-17T08:29:08Z"
+    },
+    {
+     "book": "williamhill",
+     "odds": {
+      "Carolina Hurricanes": 1.53,
+      "Utah Mammoth": 2.5
+     },
+     "seen_utc": "2026-12-17T08:29:32Z"
+    },
+    {
+     "book": "betonlineag",
+     "odds": {
+      "Carolina Hurricanes": 1.51,
+      "Utah Mammoth": 2.71
+     },
+     "seen_utc": "2026-12-17T08:29:53Z"
+    },
+    {
+     "book": "gtbets",
+     "odds": {
+      "Carolina Hurricanes": 1.51,
+      "Utah Mammoth": 2.65
+     },
+     "seen_utc": "2026-12-17T08:29:16Z"
+    },
+    {
+     "book": "pinnacle",
+     "odds": {
+      "Carolina Hurricanes": 1.51,
+      "Utah Mammoth": 2.74
+     },
+     "seen_utc": "2026-12-17T08:29:40Z"
+    },
+    {
+     "book": "mybookieag",
+     "odds": {
+      "Carolina Hurricanes": 1.52,
+      "Utah Mammoth": 2.54
+     },
+     "seen_utc": "2026-12-17T08:28:47Z"
+    },
+    {
+     "book": "matchbook",
+     "odds": {
+      "Carolina Hurricanes": 1.52,
+      "Utah Mammoth": 2.78
+     },
+     "seen_utc": "2026-12-17T08:29:40Z"
+    },
+    {
+     "book": "betanysports",
+     "odds": {
+      "Carolina Hurricanes": 1.51,
+      "Utah Mammoth": 2.65
+     },
+     "seen_utc": "2026-12-17T08:29:00Z"
+    },
+    {
+     "book": "everygame",
+     "odds": {
+      "Carolina Hurricanes": 1.5,
+      "Utah Mammoth": 2.7
+     },
+     "seen_utc": "2026-12-17T08:28:54Z"
+    }
+   ],
+   "totals 6.5 regulation": [
+    {
+     "book": "onexbet",
+     "odds": {
+      "Over 6.5": 2.18,
+      "Under 6.5": 1.75
+     },
+     "seen_utc": "2026-12-17T08:29:32Z"
+    },
+    {
+     "book": "marathonbet",
+     "odds": {
+      "Over 6.5": 2.1,
+      "Under 6.5": 1.74
+     },
+     "seen_utc": "2026-12-17T08:29:42Z"
+    },
+    {
+     "book": "tipico_de",
+     "odds": {
+      "Over 6.5": 2.05,
+      "Under 6.5": 1.67
+     },
+     "seen_utc": "2026-12-17T08:29:41Z"
+    },
+    {
+     "book": "unibet_nl",
+     "odds": {
+      "Over 6.5": 2.12,
+      "Under 6.5": 1.73
+     },
+     "seen_utc": "2026-12-17T08:29:00Z"
+    },
+    {
+     "book": "leovegas_se",
+     "odds": {
+      "Over 6.5": 2.12,
+      "Under 6.5": 1.74
+     },
+     "seen_utc": "2026-12-17T08:28:53Z"
+    },
+    {
+     "book": "unibet_se",
+     "odds": {
+      "Over 6.5": 2.12,
+      "Under 6.5": 1.74
+     },
+     "seen_utc": "2026-12-17T08:29:15Z"
+    },
+    {
+     "book": "coolbet",
+     "odds": {
+      "Over 6.5": 2.14,
+      "Under 6.5": 1.72
+     },
+     "seen_utc": "2026-12-17T08:28:56Z"
+    }
+   ],
+   "totals 6.5": [
+    {
+     "book": "sport888",
+     "odds": {
+      "Over 6.5": 1.91,
+      "Under 6.5": 1.91
+     },
+     "seen_utc": "2026-12-17T08:29:08Z"
+    },
+    {
+     "book": "williamhill",
+     "odds": {
+      "Over 6.5": 1.91,
+      "Under 6.5": 1.91
+     },
+     "seen_utc": "2026-12-17T08:29:32Z"
+    },
+    {
+     "book": "betonlineag",
+     "odds": {
+      "Over 6.5": 1.91,
+      "Under 6.5": 1.94
+     },
+     "seen_utc": "2026-12-17T08:29:53Z"
+    },
+    {
+     "book": "gtbets",
+     "odds": {
+      "Over 6.5": 1.91,
+      "Under 6.5": 1.91
+     },
+     "seen_utc": "2026-12-17T08:29:16Z"
+    },
+    {
+     "book": "pinnacle",
+     "odds": {
+      "Over 6.5": 1.89,
+      "Under 6.5": 1.98
+     },
+     "seen_utc": "2026-12-17T08:29:40Z"
+    },
+    {
+     "book": "mybookieag",
+     "odds": {
+      "Over 6.5": 1.88,
+      "Under 6.5": 1.93
+     },
+     "seen_utc": "2026-12-17T08:28:47Z"
+    },
+    {
+     "book": "matchbook",
+     "odds": {
+      "Over 6.5": 1.8,
+      "Under 6.5": 1.88
+     },
+     "seen_utc": "2026-12-17T08:29:40Z"
+    },
+    {
+     "book": "betanysports",
+     "odds": {
+      "Over 6.5": 1.91,
+      "Under 6.5": 1.91
+     },
+     "seen_utc": "2026-12-17T08:29:00Z"
+    },
+    {
+     "book": "everygame",
+     "odds": {
+      "Over 6.5": 1.91,
+      "Under 6.5": 1.91
+     },
+     "seen_utc": "2026-12-17T08:28:54Z"
+    }
+   ]
+  }
+ },
+ {
+  "competition": "soccer_spain_copa_del_rey",
+  "home": "Andorra CF",
+  "away": "Tenerife",
+  "kickoff_utc": "2026-12-17T18:00:00Z",
+  "markets": {
+   "h2h": [
+    {
+     "book": "pinnacle",
+     "odds": {
+      "Andorra CF": 1.97,
+      "Tenerife": 4.09,
+      "Draw": 3.39
+     },
+     "seen_utc": "2026-12-17T08:29:33Z"
+    },
+    {
+     "book": "williamhill",
+     "odds": {
+      "Andorra CF": 1.91,
+      "Tenerife": 3.7,
+      "Draw": 3.2
+     },
+     "seen_utc": "2026-12-17T08:29:44Z"
+    },
+    {
+     "book": "tipico_de",
+     "odds": {
+      "Andorra CF": 1.83,
+      "Tenerife": 4.0,
+      "Draw": 3.3
+     },
+     "seen_utc": "2026-12-17T08:29:23Z"
+    },
+    {
+     "book": "winamax_fr",
+     "odds": {
+      "Andorra CF": 1.92,
+      "Tenerife": 3.45,
+      "Draw": 3.25
+     },
+     "seen_utc": "2026-12-17T08:29:34Z"
+    },
+    {
+     "book": "sport888",
+     "odds": {
+      "Andorra CF": 1.91,
+      "Tenerife": 3.6,
+      "Draw": 3.1
+     },
+     "seen_utc": "2026-12-17T08:29:42Z"
+    },
+    {
+     "book": "betclic_fr",
+     "odds": {
+      "Andorra CF": 1.96,
+      "Tenerife": 3.7,
+      "Draw": 3.33
+     },
+     "seen_utc": "2026-12-17T08:28:29Z"
+    },
+    {
+     "book": "unibet_fr",
+     "odds": {
+      "Andorra CF": 1.88,
+      "Tenerife": 3.55,
+      "Draw": 3.2
+     },
+     "seen_utc": "2026-12-17T08:29:24Z"
+    },
+    {
+     "book": "onexbet",
+     "odds": {
+      "Andorra CF": 2.01,
+      "Tenerife": 3.83,
+      "Draw": 3.52
+     },
+     "seen_utc": "2026-12-17T08:29:23Z"
+    },
+    {
+     "book": "winamax_de",
+     "odds": {
+      "Andorra CF": 1.96,
+      "Tenerife": 3.5,
+      "Draw": 3.35
+     },
+     "seen_utc": "2026-12-17T08:29:08Z"
+    },
+    {
+     "book": "codere_it",
+     "odds": {
+      "Andorra CF": 2.01,
+      "Tenerife": 3.75,
+      "Draw": 3.3
+     },
+     "seen_utc": "2026-12-17T08:29:42Z"
+    },
+    {
+     "book": "leovegas_se",
+     "odds": {
+      "Andorra CF": 1.91,
+      "Tenerife": 3.65,
+      "Draw": 3.25
+     },
+     "seen_utc": "2026-12-17T08:29:08Z"
+    },
+    {
+     "book": "unibet_se",
+     "odds": {
+      "Andorra CF": 1.97,
+      "Tenerife": 3.8,
+      "Draw": 3.4
+     },
+     "seen_utc": "2026-12-17T08:29:53Z"
+    },
+    {
+     "book": "unibet_nl",
+     "odds": {
+      "Andorra CF": 1.97,
+      "Tenerife": 3.8,
+      "Draw": 3.4
+     },
+     "seen_utc": "2026-12-17T08:29:17Z"
+    },
+    {
+     "book": "betfair_ex_eu",
+     "odds": {
+      "Andorra CF": 1.99,
+      "Tenerife": 4.2,
+      "Draw": 3.6
+     },
+     "seen_utc": "2026-12-17T08:29:53Z"
+    }
+   ],
+   "totals 2.5": [
+    {
+     "book": "tipico_de",
+     "odds": {
+      "Over 2.5": 1.93,
+      "Under 2.5": 1.72
+     },
+     "seen_utc": "2026-12-17T08:29:23Z"
+    },
+    {
+     "book": "onexbet",
+     "odds": {
+      "Over 2.5": 2.09,
+      "Under 2.5": 1.75
+     },
+     "seen_utc": "2026-12-17T08:29:23Z"
+    },
+    {
+     "book": "codere_it",
+     "odds": {
+      "Over 2.5": 2.04,
+      "Under 2.5": 1.7
+     },
+     "seen_utc": "2026-12-17T08:29:42Z"
+    },
+    {
+     "book": "leovegas_se",
+     "odds": {
+      "Over 2.5": 2.0,
+      "Under 2.5": 1.71
+     },
+     "seen_utc": "2026-12-17T08:29:08Z"
+    },
+    {
+     "book": "unibet_se",
+     "odds": {
+      "Over 2.5": 2.0,
+      "Under 2.5": 1.71
+     },
+     "seen_utc": "2026-12-17T08:29:53Z"
+    },
+    {
+     "book": "unibet_nl",
+     "odds": {
+      "Over 2.5": 2.0,
+      "Under 2.5": 1.71
+     },
+     "seen_utc": "2026-12-17T08:29:17Z"
+    }
+   ]
+  }
+ },
+ {
+  "competition": "soccer_spain_copa_del_rey",
+  "home": "C\u00e1diz CF",
+  "away": "Sporting Gij\u00f3n",
+  "kickoff_utc": "2026-12-17T18:00:00Z",
+  "markets": {
+   "h2h": [
+    {
+     "book": "pinnacle",
+     "odds": {
+      "C\u00e1diz CF": 2.7,
+      "Sporting Gij\u00f3n": 2.72,
+      "Draw": 3.23
+     },
+     "seen_utc": "2026-12-17T08:29:33Z"
+    },
+    {
+     "book": "williamhill",
+     "odds": {
+      "C\u00e1diz CF": 2.5,
+      "Sporting Gij\u00f3n": 2.5,
+      "Draw": 3.1
+     },
+     "seen_utc": "2026-12-17T08:29:44Z"
+    },
+    {
+     "book": "tipico_de",
+     "odds": {
+      "C\u00e1diz CF": 2.65,
+      "Sporting Gij\u00f3n": 2.45,
+      "Draw": 3.2
+     },
+     "seen_utc": "2026-12-17T08:29:23Z"
+    },
+    {
+     "book": "winamax_fr",
+     "odds": {
+      "C\u00e1diz CF": 2.4,
+      "Sporting Gij\u00f3n": 2.4,
+      "Draw": 3.05
+     },
+     "seen_utc": "2026-12-17T08:29:34Z"
+    },
+    {
+     "book": "sport888",
+     "odds": {
+      "C\u00e1diz CF": 2.5,
+      "Sporting Gij\u00f3n": 2.5,
+      "Draw": 3.1
+     },
+     "seen_utc": "2026-12-17T08:29:42Z"
+    },
+    {
+     "book": "onexbet",
+     "odds": {
+      "C\u00e1diz CF": 2.7,
+      "Sporting Gij\u00f3n": 2.6,
+      "Draw": 3.44
+     },
+     "seen_utc": "2026-12-17T08:29:23Z"
+    },
+    {
+     "book": "winamax_de",
+     "odds": {
+      "C\u00e1diz CF": 2.5,
+      "Sporting Gij\u00f3n": 2.5,
+      "Draw": 3.2
+     },
+     "seen_utc": "2026-12-17T08:29:08Z"
+    },
+    {
+     "book": "codere_it",
+     "odds": {
+      "C\u00e1diz CF": 2.65,
+      "Sporting Gij\u00f3n": 2.65,
+      "Draw": 3.15
+     },
+     "seen_utc": "2026-12-17T08:29:42Z"
+    },
+    {
+     "book": "unibet_nl",
+     "odds": {
+      "C\u00e1diz CF": 2.65,
+      "Sporting Gij\u00f3n": 2.55,
+      "Draw": 3.35
+     },
+     "seen_utc": "2026-12-17T08:29:17Z"
+    },
+    {
+     "book": "leovegas_se",
+     "odds": {
+      "C\u00e1diz CF": 2.55,
+      "Sporting Gij\u00f3n": 2.48,
+      "Draw": 3.25
+     },
+     "seen_utc": "2026-12-17T08:29:08Z"
+    },
+    {
+     "book": "unibet_se",
+     "odds": {
+      "C\u00e1diz CF": 2.65,
+      "Sporting Gij\u00f3n": 2.55,
+      "Draw": 3.35
+     },
+     "seen_utc": "2026-12-17T08:29:53Z"
+    },
+    {
+     "book": "pmu_fr",
+     "odds": {
+      "C\u00e1diz CF": 2.5,
+      "Sporting Gij\u00f3n": 2.43,
+      "Draw": 3.15
+     },
+     "seen_utc": "2026-12-17T08:29:43Z"
+    },
+    {
+     "book": "betfair_ex_eu",
+     "odds": {
+      "C\u00e1diz CF": 2.72,
+      "Sporting Gij\u00f3n": 2.8,
+      "Draw": 3.4
+     },
+     "seen_utc": "2026-12-17T08:29:53Z"
+    }
+   ],
+   "totals 2.5": [
+    {
+     "book": "pinnacle",
+     "odds": {
+      "Over 2.5": 2.08,
+      "Under 2.5": 1.81
+     },
+     "seen_utc": "2026-12-17T08:29:33Z"
+    },
+    {
+     "book": "tipico_de",
+     "odds": {
+      "Over 2.5": 1.87,
+      "Under 2.5": 1.77
+     },
+     "seen_utc": "2026-12-17T08:29:23Z"
+    },
+    {
+     "book": "onexbet",
+     "odds": {
+      "Over 2.5": 1.98,
+      "Under 2.5": 1.84
+     },
+     "seen_utc": "2026-12-17T08:29:23Z"
+    },
+    {
+     "book": "codere_it",
+     "odds": {
+      "Over 2.5": 1.96,
+      "Under 2.5": 1.75
+     },
+     "seen_utc": "2026-12-17T08:29:42Z"
+    },
+    {
+     "book": "unibet_nl",
+     "odds": {
+      "Over 2.5": 1.82,
+      "Under 2.5": 1.85
+     },
+     "seen_utc": "2026-12-17T08:29:17Z"
+    },
+    {
+     "book": "leovegas_se",
+     "odds": {
+      "Over 2.5": 1.82,
+      "Under 2.5": 1.85
+     },
+     "seen_utc": "2026-12-17T08:29:08Z"
+    },
+    {
+     "book": "unibet_se",
+     "odds": {
+      "Over 2.5": 1.82,
+      "Under 2.5": 1.85
+     },
+     "seen_utc": "2026-12-17T08:29:53Z"
+    },
+    {
+     "book": "pmu_fr",
+     "odds": {
+      "Over 2.5": 1.74,
+      "Under 2.5": 1.78
+     },
+     "seen_utc": "2026-12-17T08:29:43Z"
+    }
+   ]
+  }
+ },
+ {
+  "competition": "soccer_spain_copa_del_rey",
+  "home": "Granada CF",
+  "away": "Athletic Bilbao",
+  "kickoff_utc": "2026-12-17T20:00:00Z",
+  "markets": {
+   "h2h": [
+    {
+     "book": "pinnacle",
+     "odds": {
+      "Athletic Bilbao": 1.67,
+      "Granada CF": 5.19,
+      "Draw": 3.92
+     },
+     "seen_utc": "2026-12-17T08:29:33Z"
+    },
+    {
+     "book": "williamhill",
+     "odds": {
+      "Athletic Bilbao": 1.65,
+      "Granada CF": 4.6,
+      "Draw": 3.6
+     },
+     "seen_utc": "2026-12-17T08:29:44Z"
+    },
+    {
+     "book": "tipico_de",
+     "odds": {
+      "Athletic Bilbao": 1.57,
+      "Granada CF": 5.2,
+      "Draw": 3.7
+     },
+     "seen_utc": "2026-12-17T08:29:23Z"
+    },
+    {
+     "book": "sport888",
+     "odds": {
+      "Athletic Bilbao": 1.65,
+      "Granada CF": 4.5,
+      "Draw": 3.6
+     },
+     "seen_utc": "2026-12-17T08:29:42Z"
+    },
+    {
+     "book": "unibet_fr",
+     "odds": {
+      "Athletic Bilbao": 1.56,
+      "Granada CF": 4.7,
+      "Draw": 3.65
+     },
+     "seen_utc": "2026-12-17T08:29:24Z"
+    },
+    {
+     "book": "onexbet",
+     "odds": {
+      "Athletic Bilbao": 1.7,
+      "Granada CF": 4.82,
+      "Draw": 4.05
+     },
+     "seen_utc": "2026-12-17T08:29:23Z"
+    },
+    {
+     "book": "winamax_de",
+     "odds": {
+      "Athletic Bilbao": 1.58,
+      "Granada CF": 4.7,
+      "Draw": 3.9
+     },
+     "seen_utc": "2026-12-17T08:29:08Z"
+    },
+    {
+     "book": "codere_it",
+     "odds": {
+      "Athletic Bilbao": 1.63,
+      "Granada CF": 5.2,
+      "Draw": 3.8
+     },
+     "seen_utc": "2026-12-17T08:29:42Z"
+    },
+    {
+     "book": "unibet_nl",
+     "odds": {
+      "Athletic Bilbao": 1.67,
+      "Granada CF": 4.6,
+      "Draw": 3.95
+     },
+     "seen_utc": "2026-12-17T08:29:17Z"
+    },
+    {
+     "book": "leovegas_se",
+     "odds": {
+      "Athletic Bilbao": 1.63,
+      "Granada CF": 4.4,
+      "Draw": 3.8
+     },
+     "seen_utc": "2026-12-17T08:29:08Z"
+    },
+    {
+     "book": "unibet_se",
+     "odds": {
+      "Athletic Bilbao": 1.67,
+      "Granada CF": 4.6,
+      "Draw": 3.95
+     },
+     "seen_utc": "2026-12-17T08:29:53Z"
+    },
+    {
+     "book": "betfair_ex_eu",
+     "odds": {
+      "Athletic Bilbao": 1.71,
+      "Granada CF": 5.5,
+      "Draw": 4.0
+     },
+     "seen_utc": "2026-12-17T08:29:53Z"
+    }
+   ],
+   "totals 2.5": [
+    {
+     "book": "pinnacle",
+     "odds": {
+      "Over 2.5": 1.83,
+      "Under 2.5": 2.05
+     },
+     "seen_utc": "2026-12-17T08:29:33Z"
+    },
+    {
+     "book": "tipico_de",
+     "odds": {
+      "Over 2.5": 1.7,
+      "Under 2.5": 1.97
+     },
+     "seen_utc": "2026-12-17T08:29:23Z"
+    },
+    {
+     "book": "onexbet",
+     "odds": {
+      "Over 2.5": 1.81,
+      "Under 2.5": 2.01
+     },
+     "seen_utc": "2026-12-17T08:29:23Z"
+    },
+    {
+     "book": "codere_it",
+     "odds": {
+      "Over 2.5": 1.8,
+      "Under 2.5": 1.91
+     },
+     "seen_utc": "2026-12-17T08:29:42Z"
+    },
+    {
+     "book": "unibet_nl",
+     "odds": {
+      "Over 2.5": 1.7,
+      "Under 2.5": 2.0
+     },
+     "seen_utc": "2026-12-17T08:29:17Z"
+    },
+    {
+     "book": "leovegas_se",
+     "odds": {
+      "Over 2.5": 1.7,
+      "Under 2.5": 2.0
+     },
+     "seen_utc": "2026-12-17T08:29:08Z"
+    },
+    {
+     "book": "unibet_se",
+     "odds": {
+      "Over 2.5": 1.7,
+      "Under 2.5": 2.0
+     },
+     "seen_utc": "2026-12-17T08:29:53Z"
+    }
+   ]
+  }
+ },
+ {
+  "competition": "soccer_spain_copa_del_rey",
+  "home": "Real \u00c1vila",
+  "away": "Real Madrid",
+  "kickoff_utc": "2026-12-17T20:00:00Z",
+  "markets": {
+   "h2h": [
+    {
+     "book": "pinnacle",
+     "odds": {
+      "Real Madrid": 1.03,
+      "Real \u00c1vila": 42.61,
+      "Draw": 27.24
+     },
+     "seen_utc": "2026-12-17T08:29:33Z"
+    },
+    {
+     "book": "winamax_de",
+     "odds": {
+      "Real Madrid": 1.02,
+      "Real \u00c1vila": 32.0,
+      "Draw": 15.0
+     },
+     "seen_utc": "2026-12-17T08:29:08Z"
+    },
+    {
+     "book": "unibet_fr",
+     "odds": {
+      "Real Madrid": 1.02,
+      "Real \u00c1vila": 29.0,
+      "Draw": 11.0
+     },
+     "seen_utc": "2026-12-17T08:29:24Z"
+    },
+    {
+     "book": "williamhill",
+     "odds": {
+      "Real Madrid": 1.03,
+      "Real \u00c1vila": 36.0,
+      "Draw": 21.0
+     },
+     "seen_utc": "2026-12-17T08:29:44Z"
+    },
+    {
+     "book": "sport888",
+     "odds": {
+      "Real Madrid": 1.03,
+      "Real \u00c1vila": 36.0,
+      "Draw": 21.0
+     },
+     "seen_utc": "2026-12-17T08:29:42Z"
+    },
+    {
+     "book": "winamax_fr",
+     "odds": {
+      "Real Madrid": 1.01,
+      "Real \u00c1vila": 26.0,
+      "Draw": 12.0
+     },
+     "seen_utc": "2026-12-17T08:29:33Z"
+    },
+    {
+     "book": "onexbet",
+     "odds": {
+      "Real Madrid": 1.03,
+      "Real \u00c1vila": 50.0,
+      "Draw": 23.0
+     },
+     "seen_utc": "2026-12-17T08:29:23Z"
+    },
+    {
+     "book": "betclic_fr",
+     "odds": {
+      "Real Madrid": 1.02,
+      "Real \u00c1vila": 43.0,
+      "Draw": 13.5
+     },
+     "seen_utc": "2026-12-17T08:28:29Z"
+    },
+    {
+     "book": "betfair_ex_eu",
+     "odds": {
+      "Real Madrid": 1.05,
+      "Real \u00c1vila": 55.0,
+      "Draw": 30.0
+     },
+     "seen_utc": "2026-12-17T08:29:53Z"
+    },
+    {
+     "book": "codere_it",
+     "odds": {
+      "Real Madrid": 1.02,
+      "Real \u00c1vila": 50.0,
+      "Draw": 14.0
+     },
+     "seen_utc": "2026-12-17T08:29:42Z"
+    },
+    {
+     "book": "leovegas_se",
+     "odds": {
+      "Real Madrid": 1.01,
+      "Real \u00c1vila": 34.0,
+      "Draw": 16.0
+     },
+     "seen_utc": "2026-12-17T08:29:08Z"
+    },
+    {
+     "book": "unibet_se",
+     "odds": {
+      "Real Madrid": 1.03,
+      "Real \u00c1vila": 46.0,
+      "Draw": 19.0
+     },
+     "seen_utc": "2026-12-17T08:29:53Z"
+    }
+   ],
+   "totals 4.5": [
+    {
+     "book": "onexbet",
+     "odds": {
+      "Over 4.5": 1.83,
+      "Under 4.5": 1.99
+     },
+     "seen_utc": "2026-12-17T08:29:23Z"
+    },
+    {
+     "book": "codere_it",
+     "odds": {
+      "Over 4.5": 1.74,
+      "Under 4.5": 1.98
+     },
+     "seen_utc": "2026-12-17T08:29:42Z"
+    },
+    {
+     "book": "leovegas_se",
+     "odds": {
+      "Over 4.5": 1.83,
+      "Under 4.5": 1.85
+     },
+     "seen_utc": "2026-12-17T08:29:08Z"
+    },
+    {
+     "book": "unibet_se",
+     "odds": {
+      "Over 4.5": 1.83,
+      "Under 4.5": 1.85
+     },
+     "seen_utc": "2026-12-17T08:29:53Z"
+    },
+    {
+     "book": "pmu_fr",
+     "odds": {
+      "Over 4.5": 1.75,
+      "Under 4.5": 1.77
+     },
+     "seen_utc": "2026-12-17T08:29:43Z"
+    },
+    {
+     "book": "tipico_de",
+     "odds": {
+      "Over 4.5": 1.7,
+      "Under 4.5": 1.97
+     },
+     "seen_utc": "2026-12-17T08:29:23Z"
+    }
+   ]
+  }
+ }
+]
