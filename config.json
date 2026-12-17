@@ -1,0 +1,20 @@
+{
+  "min_odds": 1.70,
+  "max_slips": 3,
+  "max_legs": 3,
+  "min_leg_odds": 1.20,
+  "max_leg_odds": 2.20,
+  "min_ev": 0.01,
+  "max_ev": 0.10,
+  "window_hours": 24,
+  "max_odds_age_min": 120,
+  "min_books": 4,
+  "min_books_with_sim": 2,
+  "min_sources": 2,
+  "max_news_up": 0.02,
+  "max_news_down": 0.10,
+  "exchange_commission": 0.05,
+  "my_books": [],
+  "sharp_books": ["pinnacle", "betfair_ex_eu", "betfair_ex_uk", "betfair_ex_au", "matchbook", "smarkets"],
+  "backtest_leagues": ["E0", "E1", "E2", "E3", "SP1", "SP2", "D1", "D2", "I1", "I2", "F1", "F2", "N1", "B1", "P1", "T1", "G1", "SC0"]
+}
